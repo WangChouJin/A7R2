@@ -1,0 +1,199 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha15_unpacked_unpacked\\beaune\\firmware.bin",
+  "scanned_files": 1,
+  "skipped_large_files": 0,
+  "totals": {
+    "tenbit": 0,
+    "formats": 0,
+    "h264": 0,
+    "codec": 30
+  },
+  "files": [
+    {
+      "path": "firmware.bin",
+      "size": 2953492,
+      "hits": [
+        {
+          "category": "codec",
+          "offset": 1886556,
+          "text": "encoder",
+          "context": "lease/Beaune/PIS/Spu/build                    \\n.../../Spu/control/Audio/encoder/aenc_ctrl.h.rel_mpf(1, (VP)ptr) == E_OK.get_mpf(1, (VP*)&ptr) == E_OK.."
+        },
+        {
+          "category": "codec",
+          "offset": 1886565,
+          "text": "enc",
+          "context": "une/PIS/Spu/build                    \\n.../../Spu/control/Audio/encoder/aenc_ctrl.h.rel_mpf(1, (VP)ptr) == E_OK.get_mpf(1, (VP*)&ptr) == E_OK...../."
+        },
+        {
+          "category": "codec",
+          "offset": 1915876,
+          "text": "Enc",
+          "context": "rel_mpf(1, (VP)ptr) == E_OK.get_mpf(1, (VP*)&ptr) == E_OK...Video::VideoEnc::InitVideoEnc1::VEncCodecMPEG2 == m_codec_type..cmd_adaptor_venc.cxx..."
+        },
+        {
+          "category": "codec",
+          "offset": 1915890,
+          "text": "Enc",
+          "context": ")ptr) == E_OK.get_mpf(1, (VP*)&ptr) == E_OK...Video::VideoEnc::InitVideoEnc1::VEncCodecMPEG2 == m_codec_type..cmd_adaptor_venc.cxx....Video::VideoE"
+        },
+        {
+          "category": "codec",
+          "offset": 1915897,
+          "text": "Enc",
+          "context": "= E_OK.get_mpf(1, (VP*)&ptr) == E_OK...Video::VideoEnc::InitVideoEnc1::VEncCodecMPEG2 == m_codec_type..cmd_adaptor_venc.cxx....Video::VideoEnc::Ini"
+        },
+        {
+          "category": "codec",
+          "offset": 1915941,
+          "text": "enc",
+          "context": "::VideoEnc::InitVideoEnc1::VEncCodecMPEG2 == m_codec_type..cmd_adaptor_venc.cxx....Video::VideoEnc::InitVideoEnc1::VEncCodecAVC == m_codec_type...."
+        },
+        {
+          "category": "codec",
+          "offset": 1915964,
+          "text": "Enc",
+          "context": "c1::VEncCodecMPEG2 == m_codec_type..cmd_adaptor_venc.cxx....Video::VideoEnc::InitVideoEnc1::VEncCodecAVC == m_codec_type....../../../../../../../.."
+        },
+        {
+          "category": "codec",
+          "offset": 1915978,
+          "text": "Enc",
+          "context": "PEG2 == m_codec_type..cmd_adaptor_venc.cxx....Video::VideoEnc::InitVideoEnc1::VEncCodecAVC == m_codec_type....../../../../../../../../Src/Common/li"
+        },
+        {
+          "category": "codec",
+          "offset": 1915985,
+          "text": "Enc",
+          "context": " m_codec_type..cmd_adaptor_venc.cxx....Video::VideoEnc::InitVideoEnc1::VEncCodecAVC == m_codec_type....../../../../../../../../Src/Common/lib/Messa"
+        },
+        {
+          "category": "codec",
+          "offset": 1915993,
+          "text": "AVC",
+          "context": "_type..cmd_adaptor_venc.cxx....Video::VideoEnc::InitVideoEnc1::VEncCodecAVC == m_codec_type....../../../../../../../../Src/Common/lib/Message/1.02/"
+        },
+        {
+          "category": "codec",
+          "offset": 1918662,
+          "text": "enc",
+          "context": "./../../../../Src/Common/lib/MemoryManager/2.00/include/MemMgr.h..esif_aenc_drv.cxx...\u0004|ø....\u0004|¤....\u0004|¤....\u0004|¤....\u0004|¤....\u0004|¤....\u0004|¤....\u0004|¤."
+        },
+        {
+          "category": "codec",
+          "offset": 1919650,
+          "text": "enc",
+          "context": "== E_OK...\u0004¤....\u0004¤....\u0004¤....\u0004¤....\u0004h....\u0004¤....\u0004h....esif_venc_drv.cxx...../../../../../../../../Src/Common/lib/Message/1.02/include/m"
+        },
+        {
+          "category": "codec",
+          "offset": 1929236,
+          "text": "enc",
+          "context": "ager/2.00/include/MemHandleBase.h...event_ctrl_step.h...event_ctrl_stillenc.cxx.../../../../../../../../Src/Common/lib/MemoryManager/2.00/include/M"
+        },
+        {
+          "category": "codec",
+          "offset": 1929344,
+          "text": "enc",
+          "context": "Common/lib/MemoryManager/2.00/include/MemHandleBase.h...event_ctrl_stillenc.h...disp_frame_ctrl_fast_dec.cxx....../../../../../../../../Src/Common/"
+        },
+        {
+          "category": "codec",
+          "offset": 1934086,
+          "text": "enc",
+          "context": "d....\u0006d....\u0006X....\u0006X....\u0006ä....\u0006l....\u0006ä....\u0006Ø....esif_bbi_aenc_drv.cxx...../../../../../../../../Src/Common/lib/Message/1.02/include/m"
+        },
+        {
+          "category": "codec",
+          "offset": 1934434,
+          "text": "enc",
+          "context": "./../../../../Src/Common/lib/Message/1.02/include/message.h...esif_bbi_venc_drv.cxx...rel_mpf(1, (VP)ptr) == E_OK.get_mpf(1, (VP*)&ptr) == E_OK...w"
+        },
+        {
+          "category": "codec",
+          "offset": 1937728,
+          "text": "enc",
+          "context": "\u0007a´....\u0007dh....\u0007d¨....\u0007d¨....\u0007d¨....\u0007e´....\u0007eô....\u0007eô....\u0007eô....enc_time_limit.cxx..etl_output_ready_vdo.cxx....\u0007}È....\u0007|ø....\u0007|ø....\u0007~"
+        },
+        {
+          "category": "codec",
+          "offset": 1938408,
+          "text": "enc",
+          "context": "_stl/1.01/include/buffer.h..etl_stc_converter.cxx...time_condition.cxx..enc_time_limit_bbi.cxx..\by ....\by ....\by ....\by....\by....\by ....\u0007¸"
+        },
+        {
+          "category": "codec",
+          "offset": 1944340,
+          "text": "enc",
+          "context": "\btÌ....\btÔ....\btà....\bvØ....\bvØ....\bvØ....\bv....\bv....\bvØ....enc_time_limit_base.cxx.\bw@\bwð\bx(\bw¤\bw¤\by ....\by\\....\by\\....\by\\..."
+        },
+        {
+          "category": "codec",
+          "offset": 1944521,
+          "text": "enc",
+          "context": "\b{¼....\b{¼....\b{¼....\b{¼......\u000f¤..\u0013..\u0013..\u0012À..\u000f¤..\u000f ..\t`..\u0007Ò..\u0007Ðmute_enc_ctrl.cxx...\bø....\bÔ....\bÔ....\bÔ....\bÔ....\bÔ....\bT....\b¬"
+        },
+        {
+          "category": "codec",
+          "offset": 1944909,
+          "text": "enc",
+          "context": "mMgr.h.rel_mpf(1, (VP)ptr) == E_OK.get_mpf(1, (VP*)&ptr) == E_OK...mute_enc_factory.cxx....mute_enc_xavc_lpcm.cxx..wai_sem(m_sem) == E_OK..sig_sem("
+        },
+        {
+          "category": "codec",
+          "offset": 1944933,
+          "text": "enc",
+          "context": "r) == E_OK.get_mpf(1, (VP*)&ptr) == E_OK...mute_enc_factory.cxx....mute_enc_xavc_lpcm.cxx..wai_sem(m_sem) == E_OK..sig_sem(m_sem) == E_OK..../../.."
+        },
+        {
+          "category": "codec",
+          "offset": 1944937,
+          "text": "xavc",
+          "context": "= E_OK.get_mpf(1, (VP*)&ptr) == E_OK...mute_enc_factory.cxx....mute_enc_xavc_lpcm.cxx..wai_sem(m_sem) == E_OK..sig_sem(m_sem) == E_OK..../../../../."
+        },
+        {
+          "category": "codec",
+          "offset": 1954763,
+          "text": "Avchd",
+          "context": "lbyAc3 || audio_codec == AudioCodecMpeg4Aac || audio_codec == AudioCodecAvchdLpcm || audio_codec == AudioCodecXavcLpcm...fs <= AudioFsIdxUnknown.vide"
+        },
+        {
+          "category": "codec",
+          "offset": 1954801,
+          "text": "Xavc",
+          "context": "g4Aac || audio_codec == AudioCodecAvchdLpcm || audio_codec == AudioCodecXavcLpcm...fs <= AudioFsIdxUnknown.video_codec == VideoCodecMpeg4Avc || vide"
+        },
+        {
+          "category": "codec",
+          "offset": 1954866,
+          "text": "Avc",
+          "context": "ioCodecXavcLpcm...fs <= AudioFsIdxUnknown.video_codec == VideoCodecMpeg4Avc || video_codec == VideoCodecMpeg2Video....wai_sem(m_sem) == E_OK..sig_s"
+        },
+        {
+          "category": "codec",
+          "offset": 1956579,
+          "text": "enc",
+          "context": ".rel_mpf(1, (VP)ptr) == E_OK.VAU_MAX_ELEMENT_NUM <= size.../../include/venc_buf_if.h.include/aaugi_creator.h.sizeof(Augi) == augi_container.mh.byte"
+        },
+        {
+          "category": "codec",
+          "offset": 1963272,
+          "text": "avc",
+          "context": "\u000b«<\u000b«<\u000b«4\u000b«<\u000b«<\u000b«<\u000b«<\u000b«<\u000b«<\u000b«<\u000b«<\u000b«D\u000b«L(0) != slice_hdr....avcdec_frame.cxx....IsValid && t.isValid()..../../../../../../../../../../S"
+        },
+        {
+          "category": "codec",
+          "offset": 1963929,
+          "text": "avc",
+          "context": "./../Src/Common/lib/MemoryManager/2.00/include/MemHandleBase.h.vdec_mng_avc.cxx....../../../../../../../../../../Src/Common/lib/MemoryManager/2.00/"
+        },
+        {
+          "category": "codec",
+          "offset": 1966222,
+          "text": "Enc",
+          "context": "/lib/MemoryManager/2.00/include/MemMgr.h..../../../../Spu/control/Video/Enc/common/gop_ctrl.cxx...../../../../../../../../Src/Common/lib/Message/1."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha3_unpacked_unpacked\\av-cam.bin",
+  "scanned_files": 1,
+  "skipped_large_files": 0,
+  "totals": {
+    "ccm": 30,
+    "panel": 0,
+    "rgbmatrix": 11
+  },
+  "files": [
+    {
+      "path": "av-cam.bin",
+      "size": 13386980,
+      "hits": [
+        {
+          "category": "ccm",
+          "offset": 1646052,
+          "text": "ccm",
+          "context": "ð\b÷\u0001F F¨G0àÅh F[nU\u0019\u0001=)FG)F#¨ðüö&$¨ðøö#¨$©ð\u0013õ.(\f¿\u0002%\u0001%\u0019àoKûX\u001bxS±.@òccmHmInJxDyDzD\u0004ðaôOðî0.!cJ@òdcð\u0019ó.%.à\u0002%\u001e¨Û÷#ú\u0001-\u001eÑ\u0003à\u001e¨Û÷\u001dú¬àHF!F2Fÿ÷íù\u0005F.(/"
+        },
+        {
+          "category": "ccm",
+          "offset": 2463047,
+          "text": "CcM",
+          "context": "ðÉú`p\\rð¾ú.# pãq£q\u0005ð¾ü`q\\rðíú q\u0002à.#\u001aFÊçG°ð½n\u000f¦.(\t¦.\u001d\t¦.È^..ªú.Û\b¦.Î\b¦.-éøCcMdK}DdJëX¬X{\u0002++ÑâãB\tÒ´øv\u0010Oô.vã\u001a\u0018¤øv .à.&´øn ãã´øv\u0010¤øV Bã<¿¤øv "
+        },
+        {
+          "category": "ccm",
+          "offset": 8207124,
+          "text": "cCm",
+          "context": " State %x\\n.[ADF][IN STATE]AvioStartCmd NoResCb \\n.[ADF][IN STATE]Avio ProcCmd State %x\\n.[ADF][IN STATE]Exe Non->Res\\n.[ADF][IN STATE]Exe Res->Res\\n.[A"
+        },
+        {
+          "category": "ccm",
+          "offset": 8223436,
+          "text": "cCm",
+          "context": "erStatusMgrWriteLpcm0.[ADF][ERR] ProcTimeKeeperExtCodec::ClearStockedExecCmd err %x.[ADF][ERR] ProcTimeKeeperExtCodec::CmdExec %x.[ADF][ERR] ProcTi"
+        },
+        {
+          "category": "ccm",
+          "offset": 8223657,
+          "text": "cCm",
+          "context": ":ExecFixedTime NG %x %x.[ADF][ERR] ProcTimeKeeperExtCodec::GetStockedExecCmd err %x, %x.[ADF][ERR] ProcTimeKeeperExtCodec::SysvExecute Stock Error "
+        },
+        {
+          "category": "ccm",
+          "offset": 8239360,
+          "text": "cCm",
+          "context": "KeeperAudioAc3Stop::Set Err %x\\n.[ADF]ProcTimeKeeperAudio0::GetStockedExecCmd err %x\\n.[ADF]ProcTimeKeeperAudio0::ClearStockedExecCmdOptionNone err %"
+        },
+        {
+          "category": "ccm",
+          "offset": 8239415,
+          "text": "cCm",
+          "context": "o0::GetStockedExecCmd err %x\\n.[ADF]ProcTimeKeeperAudio0::ClearStockedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio0::ClearStockedExecCmdOption"
+        },
+        {
+          "category": "ccm",
+          "offset": 8239480,
+          "text": "cCm",
+          "context": "ckedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio0::ClearStockedExecCmdOptionFree err %x\\n.20ProcTimeKeeperAudio0.[ADF]ProcTimeKeeperAudio0Down"
+        },
+        {
+          "category": "ccm",
+          "offset": 8239574,
+          "text": "cCm",
+          "context": ".20ProcTimeKeeperAudio0.[ADF]ProcTimeKeeperAudio0DownConv::GetStockedExecCmd err %x\\n.[ADF]Don't call ProcTimeKeeperAudio0DownConv::Init.[ADF]ProcTi"
+        },
+        {
+          "category": "ccm",
+          "offset": 8239688,
+          "text": "cCm",
+          "context": "rAudio0DownConv::Init.[ADF]ProcTimeKeeperAudio0DownConv::ClearStockedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio0DownConv::ClearStockedExecC"
+        },
+        {
+          "category": "ccm",
+          "offset": 8239761,
+          "text": "cCm",
+          "context": "CmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio0DownConv::ClearStockedExecCmdOptionFree err %x\\n.[ADF]ProcTimeKeeperAudio0DownConv::InitDownConv.28Pr"
+        },
+        {
+          "category": "ccm",
+          "offset": 8239983,
+          "text": "cCm",
+          "context": "dio0Free::CmdExec err %x\\n.[ADF]ProcTimeKeeperAudio0Free::ClearStockedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio0Free::ClearStockedExecCmdOp"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240052,
+          "text": "cCm",
+          "context": "ExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio0Free::ClearStockedExecCmdOptionFree err %x\\n.[ADF]ProcTimeKeeperAudio0Free::GetStockedExecCmd err"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240119,
+          "text": "cCm",
+          "context": "edExecCmdOptionFree err %x\\n.[ADF]ProcTimeKeeperAudio0Free::GetStockedExecCmd err %x\\n.[ADF]ProcTimeKeeperAudio0Lp::ClearStockedExecCmdOptionNone err"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240176,
+          "text": "cCm",
+          "context": "::GetStockedExecCmd err %x\\n.[ADF]ProcTimeKeeperAudio0Lp::ClearStockedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio0Lp::ClearStockedExecCmdOpti"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240243,
+          "text": "cCm",
+          "context": "edExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio0Lp::ClearStockedExecCmdOptionFree err %x\\n.[ADF]ProcTimeKeeperAudio0Lp::GetStockedExecCmd err %"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240308,
+          "text": "cCm",
+          "context": "ckedExecCmdOptionFree err %x\\n.[ADF]ProcTimeKeeperAudio0Lp::GetStockedExecCmd err %x\\n.22ProcTimeKeeperAudio0Lp.26ProcTimeKeeperAudio0LpFree.[ADF]Pro"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240472,
+          "text": "cCm",
+          "context": "LpFree::CmdExec err %x\\n.[ADF]ProcTimeKeeperAudio0LpFree::ClearStockedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio0LpFree::ClearStockedExecCmd"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240543,
+          "text": "cCm",
+          "context": "ecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio0LpFree::ClearStockedExecCmdOptionFree err %x\\n.[ADF]ProcTimeKeeperAudio0LpFree::GetStockedExecCmd e"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240612,
+          "text": "cCm",
+          "context": "ExecCmdOptionFree err %x\\n.[ADF]ProcTimeKeeperAudio0LpFree::GetStockedExecCmd err %x\\n.[ADF]ProcTimeKeeperAudio1::GetStockedExecCmd err %x\\n.[ADF]Proc"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240665,
+          "text": "cCm",
+          "context": "Free::GetStockedExecCmd err %x\\n.[ADF]ProcTimeKeeperAudio1::GetStockedExecCmd err %x\\n.[ADF]ProcTimeKeeperAudio1::ClearStockedExecCmdOptionNone err %"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240720,
+          "text": "cCm",
+          "context": "o1::GetStockedExecCmd err %x\\n.[ADF]ProcTimeKeeperAudio1::ClearStockedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio1::ClearStockedExecCmdOption"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240785,
+          "text": "cCm",
+          "context": "ckedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio1::ClearStockedExecCmdOptionFree err %x\\n.20ProcTimeKeeperAudio1.28ProcTimeKeeperAudio1DownCon"
+        },
+        {
+          "category": "ccm",
+          "offset": 8240910,
+          "text": "cCm",
+          "context": "imeKeeperAudio1DownConv.[ADF]ProcTimeKeeperAudio1DownConv::GetStockedExecCmd err %x\\n.[ADF]Don't call ProcTimeKeeperAudio1DownConv::Init.[ADF]ProcTi"
+        },
+        {
+          "category": "ccm",
+          "offset": 8241024,
+          "text": "cCm",
+          "context": "rAudio1DownConv::Init.[ADF]ProcTimeKeeperAudio1DownConv::ClearStockedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio1DownConv::ClearStockedExecC"
+        },
+        {
+          "category": "ccm",
+          "offset": 8241097,
+          "text": "cCm",
+          "context": "CmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio1DownConv::ClearStockedExecCmdOptionFree err %x\\n.[ADF]ProcTimeKeeperAudio1DownConv::InitDownConv.[ADF"
+        },
+        {
+          "category": "ccm",
+          "offset": 8241261,
+          "text": "cCm",
+          "context": "dio1Free::CmdExec err %x\\n.[ADF]ProcTimeKeeperAudio1Free::ClearStockedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio1Free::ClearStockedExecCmdOp"
+        },
+        {
+          "category": "ccm",
+          "offset": 8241330,
+          "text": "cCm",
+          "context": "ExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio1Free::ClearStockedExecCmdOptionFree err %x\\n.[ADF]ProcTimeKeeperAudio1Free::GetStockedExecCmd err"
+        },
+        {
+          "category": "ccm",
+          "offset": 8241397,
+          "text": "cCm",
+          "context": "edExecCmdOptionFree err %x\\n.[ADF]ProcTimeKeeperAudio1Free::GetStockedExecCmd err %x\\n.24ProcTimeKeeperAudio1Free.[ADF]ProcTimeKeeperAudio1Lp::ClearS"
+        },
+        {
+          "category": "ccm",
+          "offset": 8241481,
+          "text": "cCm",
+          "context": ".24ProcTimeKeeperAudio1Free.[ADF]ProcTimeKeeperAudio1Lp::ClearStockedExecCmdOptionNone err %x\\n.[ADF]ProcTimeKeeperAudio1Lp::ClearStockedExecCmdOpti"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8917394,
+          "text": "RGBMatrix",
+          "context": "CheckErr@%s[ColorDepthYellow] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixRR] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixRG] cur:%d req:%d"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8917449,
+          "text": "RGBMatrix",
+          "context": "amCheckErr@%s[ss_RGBMatrixRR] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixRG] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixRB] cur:%d req:%d"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8917504,
+          "text": "RGBMatrix",
+          "context": "amCheckErr@%s[ss_RGBMatrixRG] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixRB] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixGR] cur:%d req:%d"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8917559,
+          "text": "RGBMatrix",
+          "context": "amCheckErr@%s[ss_RGBMatrixRB] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixGR] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixGG] cur:%d req:%d"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8917614,
+          "text": "RGBMatrix",
+          "context": "amCheckErr@%s[ss_RGBMatrixGR] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixGG] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixGB] cur:%d req:%d"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8917669,
+          "text": "RGBMatrix",
+          "context": "amCheckErr@%s[ss_RGBMatrixGG] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixGB] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixBR] cur:%d req:%d"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8917724,
+          "text": "RGBMatrix",
+          "context": "amCheckErr@%s[ss_RGBMatrixGB] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixBR] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixBG] cur:%d req:%d"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8917779,
+          "text": "RGBMatrix",
+          "context": "amCheckErr@%s[ss_RGBMatrixBR] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixBG] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixBB] cur:%d req:%d"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8917834,
+          "text": "RGBMatrix",
+          "context": "amCheckErr@%s[ss_RGBMatrixBG] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixBB] cur:%d req:%d.LiroSeq ParamCheckErr@%s[RGBMatrixSW] cur:%d req:%d.Li"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8917886,
+          "text": "RGBMatrix",
+          "context": "ParamCheckErr@%s[ss_RGBMatrixBB] cur:%d req:%d.LiroSeq ParamCheckErr@%s[RGBMatrixSW] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ForceCapLevelOn] cur:%d req:%"
+        },
+        {
+          "category": "rgbmatrix",
+          "offset": 8922797,
+          "text": "RGBMatrix",
+          "context": "ckSetIrisDriveMode.CheckSetAntiBlinkMode.CheckSetPowerOffDetect.CheckSetRGBMatrix.CheckSetStrobePopup.CheckSetBackgroundDefocusControl.CheckSetEzoomOn.Ch"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "substring": "VdfDisplayVphDrvCall.cpp",
+    "occurrences": 1,
+    "string_blocks": [
+      {
+        "substring": "VdfDisplayVphDrvCall.cpp",
+        "string_offset": 8683406,
+        "string_length": 24,
+        "string": "VdfDisplayVphDrvCall.cpp",
+        "pointer_offsets": [],
+        "code_references": []
+      }
+    ]
+  },
+  {
+    "substring": "VphSetColorTemperatureCall",
+    "occurrences": 1,
+    "string_blocks": [
+      {
+        "substring": "VphSetColorTemperatureCall",
+        "string_offset": 8698959,
+        "string_length": 128,
+        "string": "VDF::VDF_ERR VDF::VdfDisplayCmdSetPanelOut::VphSetColorTemperatureCall(VPH_ENUM_ONXOFF, VDF::VDF_SEL, VDF::SubsystemAccessorIf*)",
+        "pointer_offsets": [],
+        "code_references": []
+      }
+    ]
+  },
+  {
+    "substring": "VphSetPanelBrightnessCall",
+    "occurrences": 1,
+    "string_blocks": [
+      {
+        "substring": "VphSetPanelBrightnessCall",
+        "string_offset": 8699945,
+        "string_length": 134,
+        "string": "VDF::VDF_ERR VDF::VdfDisplayCmdSetPanelOut::VphSetPanelBrightnessCall(VPH_ENUM_ONXOFF, VDF::MsgAccessorIf*, VDF::SubsystemAccessorIf*)",
+        "pointer_offsets": [],
+        "code_references": []
+      }
+    ]
+  },
+  {
+    "substring": "VphSetLineOutVbidCall",
+    "occurrences": 1,
+    "string_blocks": [
+      {
+        "substring": "VphSetLineOutVbidCall",
+        "string_offset": 8683469,
+        "string_length": 87,
+        "string": "VDF::VDF_ERR VDF::VphSetLineOutVbidCall(VDF::SubsystemAccessorIf*, VDF::EoPanelDevice*)",
+        "pointer_offsets": [],
+        "code_references": []
+      }
+    ]
+  },
+  {
+    "substring": "VphSetPanelDepthCall",
+    "occurrences": 1,
+    "string_blocks": [
+      {
+        "substring": "VphSetPanelDepthCall",
+        "string_offset": 8699201,
+        "string_length": 105,
+        "string": "VDF::VDF_ERR VDF::VdfDisplayCmdSetPanelOut::VphSetPanelDepthCall(VDF::VDF_SEL, VDF::SubsystemAccessorIf*)",
+        "pointer_offsets": [],
+        "code_references": []
+      }
+    ]
+  },
+  {
+    "substring": "VdfInputVphDrvCall.cpp",
+    "occurrences": 1,
+    "string_blocks": [
+      {
+        "substring": "VdfInputVphDrvCall.cpp",
+        "string_offset": 8685081,
+        "string_length": 22,
+        "string": "VdfInputVphDrvCall.cpp",
+        "pointer_offsets": [],
+        "code_references": []
+      }
+    ]
+  }
+]

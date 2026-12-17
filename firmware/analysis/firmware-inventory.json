@@ -1,0 +1,620 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a",
+  "partitions": [
+    {
+      "device": "/dev/nflasha1",
+      "start": "0x00040000",
+      "size": "0x00600000",
+      "type": 1,
+      "flags": "0xffffffff",
+      "size_mb": "6",
+      "description": "System Group  SYSTEM (Updater)  /dev/nflasha1  "
+    },
+    {
+      "device": "/dev/nflasha2",
+      "start": "0x00640000",
+      "size": "0x00d00000",
+      "type": 1,
+      "flags": "0xffffffff",
+      "size_mb": "13",
+      "description": "System Group  SYSTEM (Setting)  /dev/nflasha2  "
+    },
+    {
+      "device": "/dev/nflasha3",
+      "start": "0x01340000",
+      "size": "0x01400000",
+      "type": 3,
+      "flags": "0xffffffff",
+      "size_mb": "20",
+      "description": "System Group  SYSTEM (Main)  /dev/nflasha3  "
+    },
+    {
+      "device": "/dev/nflasha4",
+      "start": "0x02740000",
+      "size": "0x00a00000",
+      "type": 0,
+      "flags": "0xffffffff",
+      "size_mb": "10",
+      "description": "System Group  MPR Flash Backup  /dev/nflasha4  "
+    },
+    {
+      "device": "/dev/nflasha5",
+      "start": "0x03140000",
+      "size": "0x03c00000",
+      "type": 2,
+      "flags": "0xffffffff",
+      "size_mb": "60",
+      "description": "System Group  Warm Boot Image  /dev/nflasha5  "
+    },
+    {
+      "device": "/dev/nflasha6",
+      "start": "0x06d40000",
+      "size": "0x00500000",
+      "type": 1,
+      "flags": "0xffffffff",
+      "size_mb": "5",
+      "description": "System Group  Jiritsu  /dev/nflasha6  "
+    },
+    {
+      "device": "/dev/nflasha7",
+      "start": "0x07240000",
+      "size": "0x00400000",
+      "type": 3,
+      "flags": "0xffffffff",
+      "size_mb": "4",
+      "description": "System Group  Rootfs  /dev/nflasha7  "
+    },
+    {
+      "device": "/dev/nflasha8",
+      "start": "0x07640000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha9",
+      "start": "0x07640000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha10",
+      "start": "0x07640000",
+      "size": "0x00a00000",
+      "type": 1,
+      "flags": "0xffffffff",
+      "size_mb": "10",
+      "description": "Work Group  Work  /dev/nflasha10  "
+    },
+    {
+      "device": "/dev/nflasha11",
+      "start": "0x08040000",
+      "size": "0x00600000",
+      "type": 1,
+      "flags": "0xffffffff",
+      "size_mb": "6",
+      "description": "Work Group  Log  /dev/nflasha11  "
+    },
+    {
+      "device": "/dev/nflasha12",
+      "start": "0x08640000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha13",
+      "start": "0x08640000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha14",
+      "start": "0x08640000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha15",
+      "start": "0x08640000",
+      "size": "0x06400000",
+      "type": 3,
+      "flags": "0xffffffff",
+      "size_mb": "100",
+      "description": "User Group  User(cramfs)  /dev/nflasha15  "
+    },
+    {
+      "device": "/dev/nflasha16",
+      "start": "0x0ea40000",
+      "size": "0x052c0000",
+      "type": 3,
+      "flags": "0xffffffff",
+      "size_mb": "82.75",
+      "description": "User Group  Android(system)  /dev/nflasha16  "
+    },
+    {
+      "device": "/dev/nflasha17",
+      "start": "0x13d00000",
+      "size": "0x063c0000",
+      "type": 1,
+      "flags": "0xffffffff",
+      "size_mb": "99.75",
+      "description": "User Group  Android(data)  /dev/nflasha17  "
+    },
+    {
+      "device": "/dev/nflasha18",
+      "start": "0x1a0c0000",
+      "size": "0x01400000",
+      "type": 1,
+      "flags": "0xffffffff",
+      "size_mb": "20",
+      "description": "User Group  LensData  /dev/nflasha18  "
+    },
+    {
+      "device": "/dev/nflasha19",
+      "start": "0x1b4c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha20",
+      "start": "0x1b4c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha21",
+      "start": "0x1b4c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha22",
+      "start": "0x1b4c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha23",
+      "start": "0x1b4c0000",
+      "size": "0x00200000",
+      "type": 1,
+      "flags": "0xffffffff",
+      "size_mb": "2",
+      "description": "Customer Group  PMBP  /dev/nflasha23  "
+    },
+    {
+      "device": "/dev/nflasha24",
+      "start": "0x1b6c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha25",
+      "start": "0x1b6c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha26",
+      "start": "0x1b6c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha27",
+      "start": "0x1b6c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha28",
+      "start": "0x1b6c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha29",
+      "start": "0x1b6c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    },
+    {
+      "device": "/dev/nflasha30",
+      "start": "0x1b6c0000",
+      "size": "0x00000000",
+      "type": 0,
+      "flags": "0x00000000"
+    }
+  ],
+  "elf_summary": {
+    "EM_ARM/32/little": 694
+  },
+  "key_files": [
+    {
+      "path": "firmware.tar_unpacked/0640_darwin/darwin_core.bin",
+      "size": 182956,
+      "sha256": "7aa3e9061fc2de56a56b921a7a8d6b9d1bbda878955958dd896a712ec14701a4",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0641_darwin_sum/darwin.sum",
+      "size": 80,
+      "sha256": "3fd4d655d90aecfcc3e9b036cdeff69c16b2921a1fc11f2ca4e5cb08ca78e041",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/beaune/firmware.bin",
+      "size": 2953492,
+      "sha256": "a57aa8b4b717f9040dc9d761aa0ae92da4121a2a52b866669c5f73d58d49c504",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/beaune/ipl.bin",
+      "size": 18892,
+      "sha256": "acdd031e508b90aa6054ca2dbb42d5ea08d61eda017aa42716149e4855a8bbb6",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/bin/scenario.elf",
+      "size": 5368,
+      "sha256": "e9da850470c45fc9332384658c6fff9c9c08bf09e9c4650357fcd8cedd23d0fe",
+      "format": "elf",
+      "class": 32,
+      "data": "little",
+      "machine": "EM_ARM",
+      "type": "ET_EXEC",
+      "entry": "0x88b9",
+      "section_count": 27
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/bin/udtrbody.bin",
+      "size": 143360,
+      "sha256": "06e2f5a4ff32830980f1dad5a477af40e90a2e888bd7dff3779e416c4e106830",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/bin/udtrbody.bin_unpacked/bin/loader_writer.sh",
+      "size": 1977,
+      "sha256": "2f38d367c14ac5a0755e05fc06011a256c5cd5f0e234a899cf54ee11fff1b885",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/bin/udtrbody.bin_unpacked/bodylib/libupdaterbody.so",
+      "size": 106056,
+      "sha256": "4c9a61bcb9582928d60d7b49655db54d732ed3a798a872af2b4842525814e86e",
+      "format": "elf",
+      "class": 32,
+      "data": "little",
+      "machine": "EM_ARM",
+      "type": "ET_DYN",
+      "entry": "0xe0fc",
+      "section_count": 26
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/kmod/beaune_drv.ko",
+      "size": 11592,
+      "sha256": "fd7578c2c1d180c150099bc7eff624a4f3915982d337af438e1aa17e60d3f9ed",
+      "format": "elf",
+      "class": 32,
+      "data": "little",
+      "machine": "EM_ARM",
+      "type": "ET_REL",
+      "entry": "0x0",
+      "section_count": 28,
+      "sections": [
+        {
+          "name": "",
+          "type": "SHT_NULL",
+          "address": "0x0",
+          "offset": 0,
+          "size": 0
+        },
+        {
+          "name": ".text",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 52,
+          "size": 3464
+        },
+        {
+          "name": ".rel.text",
+          "type": "SHT_REL",
+          "address": "0x0",
+          "offset": 10176,
+          "size": 880
+        },
+        {
+          "name": ".devinit.text",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 3516,
+          "size": 152
+        },
+        {
+          "name": ".rel.devinit.text",
+          "type": "SHT_REL",
+          "address": "0x0",
+          "offset": 11056,
+          "size": 64
+        },
+        {
+          "name": ".devexit.text",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 3668,
+          "size": 116
+        },
+        {
+          "name": ".rel.devexit.text",
+          "type": "SHT_REL",
+          "address": "0x0",
+          "offset": 11120,
+          "size": 88
+        },
+        {
+          "name": ".init.text",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 3784,
+          "size": 148
+        },
+        {
+          "name": ".rel.init.text",
+          "type": "SHT_REL",
+          "address": "0x0",
+          "offset": 11208,
+          "size": 112
+        },
+        {
+          "name": ".exit.text",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 3932,
+          "size": 148
+        },
+        {
+          "name": ".rel.exit.text",
+          "type": "SHT_REL",
+          "address": "0x0",
+          "offset": 11320,
+          "size": 80
+        },
+        {
+          "name": ".rodata",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 4080,
+          "size": 49
+        },
+        {
+          "name": "__param",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 4132,
+          "size": 80
+        },
+        {
+          "name": ".rel__param",
+          "type": "SHT_REL",
+          "address": "0x0",
+          "offset": 11400,
+          "size": 120
+        },
+        {
+          "name": ".modinfo",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 4212,
+          "size": 295
+        },
+        {
+          "name": ".rodata.str1.1",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 4507,
+          "size": 1554
+        },
+        {
+          "name": ".data",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 6064,
+          "size": 216
+        },
+        {
+          "name": ".rel.data",
+          "type": "SHT_REL",
+          "address": "0x0",
+          "offset": 11520,
+          "size": 56
+        },
+        {
+          "name": ".gnu.linkonce.this_module",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 6280,
+          "size": 300
+        },
+        {
+          "name": ".rel.gnu.linkonce.this_module",
+          "type": "SHT_REL",
+          "address": "0x0",
+          "offset": 11576,
+          "size": 16
+        },
+        {
+          "name": ".note.gnu.build-id",
+          "type": "SHT_NOTE",
+          "address": "0x0",
+          "offset": 6580,
+          "size": 36
+        },
+        {
+          "name": ".bss",
+          "type": "SHT_NOBITS",
+          "address": "0x0",
+          "offset": 6616,
+          "size": 80
+        },
+        {
+          "name": ".note.GNU-stack",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 6616,
+          "size": 0
+        },
+        {
+          "name": ".ARM.attributes",
+          "type": "SHT_ARM_ATTRIBUTES",
+          "address": "0x0",
+          "offset": 6616,
+          "size": 47
+        },
+        {
+          "name": ".comment",
+          "type": "SHT_PROGBITS",
+          "address": "0x0",
+          "offset": 6663,
+          "size": 329
+        },
+        {
+          "name": ".shstrtab",
+          "type": "SHT_STRTAB",
+          "address": "0x0",
+          "offset": 6992,
+          "size": 252
+        },
+        {
+          "name": ".symtab",
+          "type": "SHT_SYMTAB",
+          "address": "0x0",
+          "offset": 8364,
+          "size": 1008
+        },
+        {
+          "name": ".strtab",
+          "type": "SHT_STRTAB",
+          "address": "0x0",
+          "offset": 9372,
+          "size": 803
+        }
+      ]
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_avcd_compatible_zma.bin",
+      "size": 86532,
+      "sha256": "465ea10633b624d412345629d6e20fa1a7c32f03983c80e1e359edafeabcb63b",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_avcd_performance_zma.bin",
+      "size": 68100,
+      "sha256": "99d2d7d89dc053bab3180b40240d99557fe43f4b4bc19ae890e887f55a019d45",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_avce_performance_plus_zma.bin",
+      "size": 228228,
+      "sha256": "d4159cf1d988f369b0d8ac47f9ef89f6f5e3ed19596360c47a5cce276848ade9",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_avce_performance_zma.bin",
+      "size": 227332,
+      "sha256": "684732c76afabe09a0b496ea686509e4217985d903d0312ceb10f1f3b2864f48",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_avce_quality_zma.bin",
+      "size": 231044,
+      "sha256": "e723dbce0b223f3689f9c50e445ae2cc88b8c0b08a8935e30da75df8b9ec5653",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_defect.bin",
+      "size": 37124,
+      "sha256": "133ad79712a56dd838a2602161d4319426569200e6cd3d0375899375b364aed5",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_dfdet.bin",
+      "size": 155780,
+      "sha256": "0eff036e94811608d51bcab3ab54bb79eab1223f6935683f4294fb878403a00e",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_frc2.bin",
+      "size": 62084,
+      "sha256": "229501e4df2c04358a7800a3427f4a3f0d6a6fe17203eaa64086d01150902a94",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_smod.bin",
+      "size": 79364,
+      "sha256": "1527e3b48bde5008e29b0885f6c718874266b1897a2b901bcb9534e2fa8263c1",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_spica.bin",
+      "size": 23300,
+      "sha256": "c003744f5c6047356a8adbce63fe885832a448a6b67887cc8bb7fd032671d23a",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked_unpacked/sabin/sa_star.bin",
+      "size": 471940,
+      "sha256": "dee364c3224c341f56e49f69a5ae0d92cc4229023b0b5737eb5f217e747df2b2",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha3_unpacked_unpacked/av-cam.bin",
+      "size": 13386980,
+      "sha256": "a7ba80fca928a77c47d6b99c8f64660992d9f59f4a0852ead1d715aaa1e8b417",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha3_unpacked_unpacked/sabin/sa_dfdet.bin",
+      "size": 155780,
+      "sha256": "0eff036e94811608d51bcab3ab54bb79eab1223f6935683f4294fb878403a00e",
+      "format": "non-elf"
+    },
+    {
+      "path": "firmware.tar_unpacked/0700_part_image/dev/nflasha3_unpacked_unpacked/vmlinux.bin",
+      "size": 3955840,
+      "sha256": "7bd6240cc295c81f042e66f1d471916d4039cfed3e0435c706afbd88a0780c81",
+      "format": "non-elf"
+    },
+    {
+      "path": "updater.img_unpacked/bin/loader_writer.sh",
+      "size": 1977,
+      "sha256": "2f38d367c14ac5a0755e05fc06011a256c5cd5f0e234a899cf54ee11fff1b885",
+      "format": "non-elf"
+    },
+    {
+      "path": "updater.img_unpacked/bodylib/libupdaterbody.so",
+      "size": 106056,
+      "sha256": "4c9a61bcb9582928d60d7b49655db54d732ed3a798a872af2b4842525814e86e",
+      "format": "elf",
+      "class": 32,
+      "data": "little",
+      "machine": "EM_ARM",
+      "type": "ET_DYN",
+      "entry": "0xe0fc",
+      "section_count": 26
+    }
+  ]
+}

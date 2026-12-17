@@ -1,0 +1,2967 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha15_unpacked_unpacked",
+  "scanned_files": 686,
+  "skipped_large_files": 0,
+  "totals": {
+    "ten_bit": 15,
+    "ten_bit_formats": 9,
+    "deep_color": 57,
+    "oversampling": 22,
+    "video_size": 334,
+    "chroma": 2
+  },
+  "files": [
+    {
+      "path": "bin/orb-server",
+      "size": 4956256,
+      "hits": [
+        {
+          "category": "oversampling",
+          "offset": 4601990,
+          "text": "scaling",
+          "context": "sor\t: ....read_times..uv_cpu_info./sys/devices/system/cpu/cpu%u/cpufreq/scaling_cur_freq../proc/cpuinfo...clock_ticks != (unsigned long) -1.../home/900"
+        }
+      ]
+    },
+    {
+      "path": "bin/ramdisk.img_unpacked",
+      "size": 134656,
+      "hits": [
+        {
+          "category": "oversampling",
+          "offset": 118583,
+          "text": "scaling",
+          "context": "r all CPUs\\n    chown system system /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq\\n    chmod 0660 /sys/devices/system/cpu/cpu0/cpufreq/scaling_ma"
+        },
+        {
+          "category": "oversampling",
+          "offset": 118652,
+          "text": "scaling",
+          "context": "eq/scaling_max_freq\\n    chmod 0660 /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq\\n\\n    chown system system /sys/class/timed_output/vibrator/enab"
+        }
+      ]
+    },
+    {
+      "path": "bin/ramdisk.img_unpacked_unpacked/init.rc",
+      "size": 18527,
+      "hits": [
+        {
+          "category": "oversampling",
+          "offset": 11819,
+          "text": "scaling",
+          "context": "r all CPUs\\n    chown system system /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq\\n    chmod 0660 /sys/devices/system/cpu/cpu0/cpufreq/scaling_ma"
+        },
+        {
+          "category": "oversampling",
+          "offset": 11888,
+          "text": "scaling",
+          "context": "eq/scaling_max_freq\\n    chmod 0660 /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq\\n\\n    chown system system /sys/class/timed_output/vibrator/enab"
+        }
+      ]
+    },
+    {
+      "path": "bin/sdmon.elf",
+      "size": 205152,
+      "hits": [
+        {
+          "category": "deep_color",
+          "offset": 43435,
+          "text": "COLOR_DEPTH",
+          "context": "LAR_CAMERA_PATCH_DATA_RGB_MATRIX.SD_EVENT_INFO_SCALAR_CAMERA_PATCH_DATA_COLOR_DEPTH.SD_EVENT_INFO_SCALAR_CAMERA_PATCH_DATA_PICTURE_CONTROL_EV_SHIFT.SD_EVEN"
+        },
+        {
+          "category": "deep_color",
+          "offset": 71068,
+          "text": "COLOR_DEPTH",
+          "context": ".MSG_PARAM_ID_CAMERA_PARAMETER_RGB_MATRIX.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_RED.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_GREEN.MSG_PARAM_ID_CAMERA"
+        },
+        {
+          "category": "deep_color",
+          "offset": 71114,
+          "text": "COLOR_DEPTH",
+          "context": "PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_RED.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_GREEN.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_BLUE.MSG_PARAM_ID_CAMER"
+        },
+        {
+          "category": "deep_color",
+          "offset": 71162,
+          "text": "COLOR_DEPTH",
+          "context": "RAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_GREEN.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_BLUE.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_CYAN.MSG_PARAM_ID_CAMERA"
+        },
+        {
+          "category": "deep_color",
+          "offset": 71209,
+          "text": "COLOR_DEPTH",
+          "context": "ARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_BLUE.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_CYAN.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_MAGENTA.MSG_PARAM_ID_CAM"
+        },
+        {
+          "category": "deep_color",
+          "offset": 71256,
+          "text": "COLOR_DEPTH",
+          "context": "ARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_CYAN.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_MAGENTA.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_YELLOW.MSG_PARAM_ID_C"
+        },
+        {
+          "category": "deep_color",
+          "offset": 71306,
+          "text": "COLOR_DEPTH",
+          "context": "M_ID_CAMERA_PARAMETER_COLOR_DEPTH_MAGENTA.MSG_PARAM_ID_CAMERA_PARAMETER_COLOR_DEPTH_YELLOW.MSG_PARAM_ID_CAMERA_PARAMETER_PICTURE_CONTROL_EXPOSURE_SHIFT.MSG"
+        },
+        {
+          "category": "deep_color",
+          "offset": 81799,
+          "text": "COLOR_DEPTH",
+          "context": "ARAMETERS_RGB_MATRIX_SUPPORTED.MSG_PARAM_ID_CAMERA_SUPPORTED_PARAMETERS_COLOR_DEPTH_TYPES.MSG_PARAM_ID_CAMERA_SUPPORTED_PARAMETERS_MAX_COLOR_DEPTH_RED.MSG_"
+        },
+        {
+          "category": "video_size",
+          "offset": 33620,
+          "text": "QFHD",
+          "context": "NT_INFO_SCALAR_PB_RET_RECORD_STILL_IMAGE.SDEVENT_INFO_SCALAR_PB_RET_SET_QFHD_PB_MODE.SDEVENT_INFO_SCALAR_PB_RET_AUDIO_DEC_OPEN.SDEVENT_INFO_SCALAR_P"
+        },
+        {
+          "category": "video_size",
+          "offset": 54681,
+          "text": "QFHD",
+          "context": "PLAY_SCREEN_GAIN_CONTROL.MSGID_DISPLAY_SET_OSD_OUTPUT.MSGID_DISPLAY_SET_QFHD_PB_MODE.MSGID_DISPLAY_SET_POWER_EXCLUSION.MSGID_DISPLAY_EVENT_START_ORI"
+        },
+        {
+          "category": "video_size",
+          "offset": 88233,
+          "text": "QFHD",
+          "context": "SIZE_LIST.PARAMID_SYS_RET_RECORD_STILL_IMAGE_RESULT.PARAMID_SYS_RET_SET_QFHD_PB_MODE_TRANSACTION_ID.PARAMID_SYS_RET_SET_QFHD_PB_MODE_RESULT.PARAMID_"
+        },
+        {
+          "category": "video_size",
+          "offset": 88281,
+          "text": "QFHD",
+          "context": "ULT.PARAMID_SYS_RET_SET_QFHD_PB_MODE_TRANSACTION_ID.PARAMID_SYS_RET_SET_QFHD_PB_MODE_RESULT.PARAMID_SYS_RET_AUDIO_DEC_OPEN_TRANSACTION_ID.PARAMID_SY"
+        },
+        {
+          "category": "video_size",
+          "offset": 88803,
+          "text": "QFHD",
+          "context": "ACTION_ID.PARAMID_SYS_RET_AUDIO_CHANGE_SPEED_RESULT.PARAMID_SYS_RET_SET_QFHD_PB_MODE_QFHD_PB_MODE.PARAMID_SYS_RET_MOVIE_PB_CONFIG_TRANSACTION_ID.PAR"
+        },
+        {
+          "category": "video_size",
+          "offset": 88816,
+          "text": "QFHD",
+          "context": "AMID_SYS_RET_AUDIO_CHANGE_SPEED_RESULT.PARAMID_SYS_RET_SET_QFHD_PB_MODE_QFHD_PB_MODE.PARAMID_SYS_RET_MOVIE_PB_CONFIG_TRANSACTION_ID.PARAMID_SYS_RET_"
+        },
+        {
+          "category": "video_size",
+          "offset": 125577,
+          "text": "QFHD",
+          "context": "ME_RATE_HD.PARAMID_BKUP_VIEW_FRAME_RATE_SD.PARAMID_BKUP_VIEW_FRAME_RATE_QFHD.PARAMID_BKUP_GPS_INFO.PARAMID_BKUP_PLAYBACK_VIEW_MODE.PARAMID_BKUP_IS_T"
+        },
+        {
+          "category": "video_size",
+          "offset": 127282,
+          "text": "QFHD",
+          "context": "ING.PARAMID_LOCAL_SIRCS_SETTING.PARAMID_LOCAL_GPS_SETTING.PARAMID_LOCAL_QFHD_PB_MODE.PARAMID_LOCAL_MIC_LV.PARAMID_LOCAL_BEEP_TYPE.PARAMID_LOCAL_DATA"
+        }
+      ]
+    },
+    {
+      "path": "kmod/hdmi.ko",
+      "size": 178096,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 79138,
+          "text": "1920x1080",
+          "context": " 60hz.720x576i wide 50hz.720x480p 60hz.720x576p 50hz.720x480p wide 60hz.1920x1080i 60hz.1920x1080i 50hz.1280x720p 60hz.1920x1080p 60hz.1920x1080p 50hz.Re"
+        },
+        {
+          "category": "video_size",
+          "offset": 79154,
+          "text": "1920x1080",
+          "context": "ide 50hz.720x480p 60hz.720x576p 50hz.720x480p wide 60hz.1920x1080i 60hz.1920x1080i 50hz.1280x720p 60hz.1920x1080p 60hz.1920x1080p 50hz.Refer to Stream He"
+        },
+        {
+          "category": "video_size",
+          "offset": 79185,
+          "text": "1920x1080",
+          "context": " 50hz.720x480p wide 60hz.1920x1080i 60hz.1920x1080i 50hz.1280x720p 60hz.1920x1080p 60hz.1920x1080p 50hz.Refer to Stream Header.32kHz.44.1KHz(CD).48KHz.88"
+        },
+        {
+          "category": "video_size",
+          "offset": 79201,
+          "text": "1920x1080",
+          "context": "ide 60hz.1920x1080i 60hz.1920x1080i 50hz.1280x720p 60hz.1920x1080p 60hz.1920x1080p 50hz.Refer to Stream Header.32kHz.44.1KHz(CD).48KHz.88.2KHz.96KHz.176."
+        },
+        {
+          "category": "video_size",
+          "offset": 124986,
+          "text": "qfhd",
+          "context": "ode.hdmi_core_notify_sbs_mode.hdmi_core_notify_fp_mode.hdmi_core_notify_qfhd_30_mode.hdmi_core_notify_qfhd_25_mode.hdmi_core_notify_qfhd_24_mode.hdm"
+        },
+        {
+          "category": "video_size",
+          "offset": 125016,
+          "text": "qfhd",
+          "context": "hdmi_core_notify_fp_mode.hdmi_core_notify_qfhd_30_mode.hdmi_core_notify_qfhd_25_mode.hdmi_core_notify_qfhd_24_mode.hdmi_core_notify_sony_sbs_mode.hd"
+        },
+        {
+          "category": "video_size",
+          "offset": 125046,
+          "text": "qfhd",
+          "context": "core_notify_qfhd_30_mode.hdmi_core_notify_qfhd_25_mode.hdmi_core_notify_qfhd_24_mode.hdmi_core_notify_sony_sbs_mode.hdmi_core_notify_sony_fp_mode.hd"
+        },
+        {
+          "category": "video_size",
+          "offset": 125172,
+          "text": "qfhd",
+          "context": "notify_sony_fp_mode.hdmi_core_notify_sony_2d_mode.hdmi_core_notify_sony_qfhd_30_mode.hdmi_core_notify_sony_qfhd_25_mode.hdmi_core_notify_sony_qfhd_2"
+        },
+        {
+          "category": "chroma",
+          "offset": 76473,
+          "text": "4:2:2",
+          "context": "on No.= %d\\n.UnderScan   = %s\\n.Audio       = %s\\n.YCbCr 4:4:4 = %s\\n.YCbCr 4:2:2 = %s\\n.\\n----- Audio Data Block -----\\n.---------------------------------\\n"
+        }
+      ]
+    },
+    {
+      "path": "lib/CautionConfig.so",
+      "size": 3503476,
+      "hits": [
+        {
+          "category": "ten_bit",
+          "offset": 859738,
+          "text": "High10",
+          "context": "istDriveModeSingle3pt0EV5Image2SecMR.cmnViewSettingPropertiesDriveModeWBHigh10SecMR.cmnViewSettingPropertyListDriveModeWBHigh10SecMR.cmnViewSettingPro"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 859787,
+          "text": "High10",
+          "context": "ngPropertiesDriveModeWBHigh10SecMR.cmnViewSettingPropertyListDriveModeWBHigh10SecMR.cmnViewSettingPropertiesDriveModeWBHigh5SecMR.cmnViewSettingProper"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 860301,
+          "text": "High10",
+          "context": "ingPropertyListDriveModeWBLow2SecMR.cmnViewSettingPropertiesDriveModeDROHigh10SecMR.cmnViewSettingPropertyListDriveModeDROHigh10SecMR.cmnViewSettingPr"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 860351,
+          "text": "High10",
+          "context": "PropertiesDriveModeDROHigh10SecMR.cmnViewSettingPropertyListDriveModeDROHigh10SecMR.cmnViewSettingPropertiesDriveModeDROHigh5SecMR.cmnViewSettingPrope"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 861542,
+          "text": "High10",
+          "context": "cmnViewSettingNodeDROadvBracketDROLow.cmnViewSettingNodeDROadvBracketDROHigh10SecMR.cmnViewSettingNodeDROadvBracketDROHigh5SecMR.cmnViewSettingNodeDRO"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 861905,
+          "text": "High10",
+          "context": "acketWBLow.cmnViewSettingNodeWBbracketWBWB.cmnViewSettingNodeWBbracketWBHigh10SecMR.cmnViewSettingNodeWBbracketWBHigh5SecMR.cmnViewSettingNodeWBbracke"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 990070,
+          "text": "High10",
+          "context": "ductHighAuto.cmnViewSettingPropertiesISOSensitivityMultiFrameNoiseReductHigh100.cmnViewSettingPropertyListISOSensitivityMultiFrameNoiseReductHigh100.c"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 990139,
+          "text": "High10",
+          "context": "uctHigh100.cmnViewSettingPropertyListISOSensitivityMultiFrameNoiseReductHigh100.cmnViewSettingPropertiesISOSensitivityMultiFrameNoiseReductHigh200.cmn"
+        },
+        {
+          "category": "deep_color",
+          "offset": 911508,
+          "text": "ColorDepth",
+          "context": "ttingNodeAfTrackingDurationNormal.cmnViewSettingPropertiesPictureProfileColorDepthRoot.cmnViewSettingPropertyListPictureProfileColorDepthRoot.cmnViewSetti"
+        },
+        {
+          "category": "deep_color",
+          "offset": 911563,
+          "text": "ColorDepth",
+          "context": "iesPictureProfileColorDepthRoot.cmnViewSettingPropertyListPictureProfileColorDepthRoot.cmnViewSettingPropertiesPictureProfileColorDepthPage1.cmnViewSettin"
+        },
+        {
+          "category": "deep_color",
+          "offset": 911616,
+          "text": "ColorDepth",
+          "context": "yListPictureProfileColorDepthRoot.cmnViewSettingPropertiesPictureProfileColorDepthPage1.cmnViewSettingPropertyListPictureProfileColorDepthPage1.cmnViewSet"
+        },
+        {
+          "category": "deep_color",
+          "offset": 911672,
+          "text": "ColorDepth",
+          "context": "esPictureProfileColorDepthPage1.cmnViewSettingPropertyListPictureProfileColorDepthPage1.cmnViewSettingPropertiesPictureProfileColorDepthR.cmnViewSettingPr"
+        },
+        {
+          "category": "deep_color",
+          "offset": 911726,
+          "text": "ColorDepth",
+          "context": "ListPictureProfileColorDepthPage1.cmnViewSettingPropertiesPictureProfileColorDepthR.cmnViewSettingPropertyListPictureProfileColorDepthR.cmnViewSettingProp"
+        },
+        {
+          "category": "deep_color",
+          "offset": 911778,
+          "text": "ColorDepth",
+          "context": "ertiesPictureProfileColorDepthR.cmnViewSettingPropertyListPictureProfileColorDepthR.cmnViewSettingPropertiesPictureProfileColorDepthG.cmnViewSettingProper"
+        },
+        {
+          "category": "deep_color",
+          "offset": 911828,
+          "text": "ColorDepth",
+          "context": "ertyListPictureProfileColorDepthR.cmnViewSettingPropertiesPictureProfileColorDepthG.cmnViewSettingPropertyListPictureProfileColorDepthG.cmnViewSettingProp"
+        },
+        {
+          "category": "deep_color",
+          "offset": 911880,
+          "text": "ColorDepth",
+          "context": "ertiesPictureProfileColorDepthG.cmnViewSettingPropertyListPictureProfileColorDepthG.cmnViewSettingPropertiesPictureProfileColorDepthB.cmnViewSettingProper"
+        },
+        {
+          "category": "video_size",
+          "offset": 1095155,
+          "text": "1920x1080",
+          "context": "eRecordingSetting100_p_60M.cmnViewSettingPropertiesMovieRecordingSetting1920x1080_60_p_28M.cmnViewSettingPropertyListMovieRecordingSetting1920x1080_60_p_"
+        },
+        {
+          "category": "video_size",
+          "offset": 1095221,
+          "text": "1920x1080",
+          "context": "etting1920x1080_60_p_28M.cmnViewSettingPropertyListMovieRecordingSetting1920x1080_60_p_28M.cmnViewSettingPropertiesMovieRecordingSetting1920x1080_50_p_28"
+        },
+        {
+          "category": "video_size",
+          "offset": 1095285,
+          "text": "1920x1080",
+          "context": "gSetting1920x1080_60_p_28M.cmnViewSettingPropertiesMovieRecordingSetting1920x1080_50_p_28M.cmnViewSettingPropertyListMovieRecordingSetting1920x1080_50_p_"
+        },
+        {
+          "category": "video_size",
+          "offset": 1095351,
+          "text": "1920x1080",
+          "context": "etting1920x1080_50_p_28M.cmnViewSettingPropertyListMovieRecordingSetting1920x1080_50_p_28M.cmnViewSettingPropertiesMovieRecordingSetting1920x1080_30_p_16"
+        },
+        {
+          "category": "video_size",
+          "offset": 1095415,
+          "text": "1920x1080",
+          "context": "gSetting1920x1080_50_p_28M.cmnViewSettingPropertiesMovieRecordingSetting1920x1080_30_p_16M.cmnViewSettingPropertyListMovieRecordingSetting1920x1080_30_p_"
+        },
+        {
+          "category": "video_size",
+          "offset": 1095481,
+          "text": "1920x1080",
+          "context": "etting1920x1080_30_p_16M.cmnViewSettingPropertyListMovieRecordingSetting1920x1080_30_p_16M.cmnViewSettingPropertiesMovieRecordingSetting1920x1080_25_p_16"
+        },
+        {
+          "category": "video_size",
+          "offset": 1095545,
+          "text": "1920x1080",
+          "context": "gSetting1920x1080_30_p_16M.cmnViewSettingPropertiesMovieRecordingSetting1920x1080_25_p_16M.cmnViewSettingPropertyListMovieRecordingSetting1920x1080_25_p_"
+        },
+        {
+          "category": "video_size",
+          "offset": 1095611,
+          "text": "1920x1080",
+          "context": "etting1920x1080_25_p_16M.cmnViewSettingPropertyListMovieRecordingSetting1920x1080_25_p_16M.cmnViewSettingPropertiesMovieRecordingSetting1280x720_30_p_6M."
+        }
+      ]
+    },
+    {
+      "path": "lib/libInfraHdmi.so",
+      "size": 368268,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 77177,
+          "text": "QFHD",
+          "context": "3D_MODEC2Ev._ZN4HDMI21MSG_PARAM_SET_3D_MODEC1Ev._ZN4HDMI23MSG_PARAM_SET_QFHD_MODE4InitEv._ZN4HDMI31MSG_PARAM_SET_OUTPUT_FRAME_RATE4InitEv._ZN4HDMI31"
+        },
+        {
+          "category": "video_size",
+          "offset": 77916,
+          "text": "QFHD",
+          "context": "4HDMI17OutputFrameRate_tC2Ehh._ZN4HDMI17OutputFrameRate_tC1Ehh._ZN4HDMI6QFHD_tC2Eh._ZN4HDMI6QFHD_tC1Eh._ZN4HDMI8Output_tC2Eh._ZN4HDMI8Output_tC1Eh._"
+        },
+        {
+          "category": "video_size",
+          "offset": 77936,
+          "text": "QFHD",
+          "context": "te_tC2Ehh._ZN4HDMI17OutputFrameRate_tC1Ehh._ZN4HDMI6QFHD_tC2Eh._ZN4HDMI6QFHD_tC1Eh._ZN4HDMI8Output_tC2Eh._ZN4HDMI8Output_tC1Eh._ZN4HDMI16VDF_SysClkD"
+        },
+        {
+          "category": "video_size",
+          "offset": 84607,
+          "text": "QFHD",
+          "context": "8SetOutputFrameRateENS_17OutputFrameRate_tEj._ZN4HDMI12StateWrapper11SetQFHDModeERKNS_6QFHD_tEj._ZN4HDMI12StateWrapper9SetOutputENS_8Output_tEj._ZN4"
+        },
+        {
+          "category": "video_size",
+          "offset": 84622,
+          "text": "QFHD",
+          "context": "RateENS_17OutputFrameRate_tEj._ZN4HDMI12StateWrapper11SetQFHDModeERKNS_6QFHD_tEj._ZN4HDMI12StateWrapper9SetOutputENS_8Output_tEj._ZN4HDMI12StateWrap"
+        },
+        {
+          "category": "video_size",
+          "offset": 88110,
+          "text": "QFHD",
+          "context": "_iteratorIPhSt6vectorIhSaIhEEEES7_j._ZN4HDMI7PAYLOADINS_23MSG_PARAM_SET_QFHD_MODEELt278ELt1EE4InitEv._ZN4HDMI7PAYLOADINS_23MSG_PARAM_SET_QFHD_MODEEL"
+        },
+        {
+          "category": "video_size",
+          "offset": 88175,
+          "text": "QFHD",
+          "context": "AM_SET_QFHD_MODEELt278ELt1EE4InitEv._ZN4HDMI7PAYLOADINS_23MSG_PARAM_SET_QFHD_MODEELt278ELt1EEC2Ev._ZN4HDMI7PAYLOADINS_23MSG_PARAM_SET_QFHD_MODEELt27"
+        },
+        {
+          "category": "video_size",
+          "offset": 88237,
+          "text": "QFHD",
+          "context": "PARAM_SET_QFHD_MODEELt278ELt1EEC2Ev._ZN4HDMI7PAYLOADINS_23MSG_PARAM_SET_QFHD_MODEELt278ELt1EEC1Ev._ZN4HDMI10ApiHandler20handle_set_qfhd_modeEN9__gnu"
+        }
+      ]
+    },
+    {
+      "path": "lib/libmintx.so",
+      "size": 1495120,
+      "hits": [
+        {
+          "category": "ten_bit",
+          "offset": 552289,
+          "text": "10Bit",
+          "context": "2IsSameSubnetEP24SmfxHttpServerConnection._ZN25SshlaContentStreamHandler10BitCheckerEj._ZN25SshlaContentStreamHandler18ChangeTransferModeEiPKc._ZN25S"
+        }
+      ]
+    },
+    {
+      "path": "lib/libmpr.so",
+      "size": 11038372,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 9581157,
+          "text": "1920x1080",
+          "context": "ation : .  Frame Rate     : .****** Title Total Time (90kHz)******.Real 1920x1080    : 0x.Real 1440x1080    : 0x.Real 1280x 720    : 0x.Real  720x XXX   "
+        },
+        {
+          "category": "video_size",
+          "offset": 9582136,
+          "text": "1920x1080",
+          "context": "le] ******.Title Set   : .****** Title ******.Real Total        : .Real 1920x1080    : .Real 1440x1080    : .Real 1280x 720    : .Real  720x XXX    : .Re"
+        },
+        {
+          "category": "video_size",
+          "offset": 9582265,
+          "text": "1920x1080",
+          "context": ".Real  720x XXX    : .Real  UNKNOWN     : .Virtual Total     : .Virtual 1920x1080 : .Virtual 1440x1080 : .Virtual 1280x 720 : .Virtual  720x XXX : .Virtu"
+        },
+        {
+          "category": "video_size",
+          "offset": 9582396,
+          "text": "1920x1080",
+          "context": "ual  720x XXX : .Virtual  UNKNOWN  : .Highlight Total      : .Highlight 1920x1080  : .Highlight 1440x1080  : .Highlight 1280x 720  : .Highlight  720x XXX"
+        },
+        {
+          "category": "video_size",
+          "offset": 10231697,
+          "text": "1920x1080",
+          "context": "ty 14 (P150MBPS).Quality 15 (P 50MBPS).Standard.Fine.1280x720.1440x1080.1920x1080.3840x2160.720x480.720x576.640x480.800x480.Normal( 4:3 ).Wide( 16:9 ).HF"
+        },
+        {
+          "category": "video_size",
+          "offset": 10231707,
+          "text": "3840x2160",
+          "context": "0MBPS).Quality 15 (P 50MBPS).Standard.Fine.1280x720.1440x1080.1920x1080.3840x2160.720x480.720x576.640x480.800x480.Normal( 4:3 ).Wide( 16:9 ).HFR( 15:9 )."
+        }
+      ]
+    },
+    {
+      "path": "lib/libmprctrl.so",
+      "size": 245132,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 166240,
+          "text": "1920x1080",
+          "context": "ize] [Aspect] [Quality] [CropType] [Scn]\\n.[Mode]:0(PbCap) [StillSize]:0(1920x1080)/1(640x360)/2(640x480) [Quality]:0(STD)/1(FINE)/2(EXFINE) [CropType]:0("
+        }
+      ]
+    },
+    {
+      "path": "lib/libnl-route-3.so.200.17.0",
+      "size": 200084,
+      "hits": [
+        {
+          "category": "oversampling",
+          "offset": 164863,
+          "text": "scaler",
+          "context": "gment2 %d tq\\n....    synchronisation jump width %d tq\\n...    bitrate prescaler %d\\n...    minimum tsig1 %d tq\\n....    maximum tsig1 %d tq\\n....    minim"
+        }
+      ]
+    },
+    {
+      "path": "lib/libObj.so",
+      "size": 17091184,
+      "hits": [
+        {
+          "category": "ten_bit",
+          "offset": 13361739,
+          "text": "10Bit",
+          "context": "id grm::bmp::BitmapImpl::getDimensions(short int*, short int*).N3grm3bmp10BitmapImplE.void grm::bmp::BitmapImpl::clockGetTargetTime(int, timespec*).B"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 13363338,
+          "text": "10Bit",
+          "context": "rm::bmp::ArenaLog::write(uint8_t, uint8_t, uint32_t, uint32_t).N3grm3bmp10BitmapBaseE.static void grm::bmp::BitmapBase::initialize().-1 != memFile.Bi"
+        },
+        {
+          "category": "deep_color",
+          "offset": 13067517,
+          "text": "COLOR_DEPTH",
+          "context": "VITY.PP_DETAIL_LVL.PP_DETAIL_VH.PP_DETAIL_BW.PP_DETAIL_HILIGHTDETAIL.PP_COLOR_DEPTH_R.PP_COLOR_DEPTH_G.PP_COLOR_DEPTH_B.PP_COLOR_DEPTH_C.PP_COLOR_DEPTH_M.P"
+        },
+        {
+          "category": "deep_color",
+          "offset": 13067534,
+          "text": "COLOR_DEPTH",
+          "context": "L.PP_DETAIL_VH.PP_DETAIL_BW.PP_DETAIL_HILIGHTDETAIL.PP_COLOR_DEPTH_R.PP_COLOR_DEPTH_G.PP_COLOR_DEPTH_B.PP_COLOR_DEPTH_C.PP_COLOR_DEPTH_M.PP_COLOR_DEPTH_Y.P"
+        },
+        {
+          "category": "deep_color",
+          "offset": 13067551,
+          "text": "COLOR_DEPTH",
+          "context": "_DETAIL_BW.PP_DETAIL_HILIGHTDETAIL.PP_COLOR_DEPTH_R.PP_COLOR_DEPTH_G.PP_COLOR_DEPTH_B.PP_COLOR_DEPTH_C.PP_COLOR_DEPTH_M.PP_COLOR_DEPTH_Y.PP_COLOR_SATURATIO"
+        },
+        {
+          "category": "deep_color",
+          "offset": 13067568,
+          "text": "COLOR_DEPTH",
+          "context": "AIL_HILIGHTDETAIL.PP_COLOR_DEPTH_R.PP_COLOR_DEPTH_G.PP_COLOR_DEPTH_B.PP_COLOR_DEPTH_C.PP_COLOR_DEPTH_M.PP_COLOR_DEPTH_Y.PP_COLOR_SATURATION.PP_COLOR_HUE.PP"
+        },
+        {
+          "category": "deep_color",
+          "offset": 13067585,
+          "text": "COLOR_DEPTH",
+          "context": ".PP_COLOR_DEPTH_R.PP_COLOR_DEPTH_G.PP_COLOR_DEPTH_B.PP_COLOR_DEPTH_C.PP_COLOR_DEPTH_M.PP_COLOR_DEPTH_Y.PP_COLOR_SATURATION.PP_COLOR_HUE.PP_NO.CUSTOM_NUMBER"
+        },
+        {
+          "category": "deep_color",
+          "offset": 13067602,
+          "text": "COLOR_DEPTH",
+          "context": ".PP_COLOR_DEPTH_G.PP_COLOR_DEPTH_B.PP_COLOR_DEPTH_C.PP_COLOR_DEPTH_M.PP_COLOR_DEPTH_Y.PP_COLOR_SATURATION.PP_COLOR_HUE.PP_NO.CUSTOM_NUMBER.SHUTTER_DRIVE_MO"
+        },
+        {
+          "category": "deep_color",
+          "offset": 13456079,
+          "text": "COLOR_DEPTH",
+          "context": "8x rgbMatrixSwAct=0x%08x.[M_SCALAR_CAMERAPATCH] %s() GetInfo: INFO_DATA_COLOR_DEPTH.[M_SCALAR_CAMERAPATCH] %s()  out: colorDepthRedSet=0x%08x colorDepthRed"
+        },
+        {
+          "category": "deep_color",
+          "offset": 13456125,
+          "text": "colorDepth",
+          "context": "] %s() GetInfo: INFO_DATA_COLOR_DEPTH.[M_SCALAR_CAMERAPATCH] %s()  out: colorDepthRedSet=0x%08x colorDepthRedAct=0x%08x.[M_SCALAR_CAMERAPATCH] %s()  out: "
+        },
+        {
+          "category": "oversampling",
+          "offset": 79092,
+          "text": "Scaling",
+          "context": "N15GEN_IconBalloon8setImageEjb._ZN8GEN_Icon8getImageEv._ZN8GEN_Icon14setScalingFlagEb._ZN8GEN_Icon16setContentMarginEtttt._ZN8GEN_Icon12setPosOffsetEff"
+        },
+        {
+          "category": "oversampling",
+          "offset": 86753,
+          "text": "Scaling",
+          "context": "Ei._ZN2ux6gfxeng6Sprite18setPatchImageCacheEb._ZN8GEN_Icon19setImageClipScalingEffffffff._ZNK2ux6wgtsys6Widget13calcFinalModeEv._ZN2ux4core8msec_nowEv."
+        },
+        {
+          "category": "oversampling",
+          "offset": 97030,
+          "text": "ScaleR",
+          "context": "etScaleNumEv._ZN14GEN_ButtonDrag11setDragableEb._ZN14GEN_ButtonDrag13getScaleRangeERtS0_._ZN10GEN_Button12setPushStateEb._ZN14GEN_ButtonDrag18setPress"
+        },
+        {
+          "category": "oversampling",
+          "offset": 97208,
+          "text": "ScaleR",
+          "context": "Drag8getScaleEv._ZN14GEN_ButtonDrag8setScaleEtb._ZN14GEN_ButtonDrag13setScaleRangeEttbb._ZN14GEN_ButtonDrag9moveScaleEsb._ZN14GEN_ButtonDragD1Ev._ZN14"
+        },
+        {
+          "category": "oversampling",
+          "offset": 13722438,
+          "text": "scaler",
+          "context": "NFRATP] event data(x, y)      = (%3d, %3d) = (0x%08X, 0x%08X).[INFRATP] scaler(width, height) = (%3d, %3d) = (0x%08X, 0x%08X).[INFRATP] direction(x, y"
+        },
+        {
+          "category": "oversampling",
+          "offset": 14286654,
+          "text": "SCALER",
+          "context": "..ChangeMsgFromAppMsg) p_ret_msg[0x%04x] L.%d .ExcBase) DIADEM.ExcBase) SCALER-A.ExcBase) ######## WARNING!!  InhFactor set Failed  : [0x%04x]..ExcBas"
+        },
+        {
+          "category": "video_size",
+          "offset": 12359866,
+          "text": "QFHD",
+          "context": "ugIfE.[ObjRenderer] ObjRenderer instance is not exist\\n.       Ex. MSGID_QFHD_PB_START_CMD (On) > renderer appcmd sync 2042 \\n.       Ex. MSGID_QFHD_P"
+        },
+        {
+          "category": "video_size",
+          "offset": 12359936,
+          "text": "QFHD",
+          "context": "D_QFHD_PB_START_CMD (On) > renderer appcmd sync 2042 \\n.       Ex. MSGID_QFHD_PB_STOP_CMD (Off) > renderer appcmd sync 2044 \\n.getParamErr is NG.\\n.[Ob"
+        },
+        {
+          "category": "video_size",
+          "offset": 12362731,
+          "text": "QFHD",
+          "context": "RENDERER22SequencePinDeliverProc13GuardIsCancelE.N11OBJRENDERER15GuardIsQFHDModeINS_22SequencePinDeliverProcEEE.N11OBJRENDERER22SequencePinDeliverPr"
+        },
+        {
+          "category": "video_size",
+          "offset": 12363277,
+          "text": "QFHD",
+          "context": "layOnINS_34SequenceHistOnceDetectInPinDeliverEEE.N11OBJRENDERER15GuardIsQFHDModeINS_34SequenceHistOnceDetectInPinDeliverEEE.N11OBJRENDERER24Sequence"
+        },
+        {
+          "category": "video_size",
+          "offset": 12366170,
+          "text": "Qfhd",
+          "context": "r]PRM_APP_WIDEZOOM_ON[%x].bool OBJRENDERER::SequenceFactoryComponent::IsQfhdMode().bool OBJRENDERER::SequenceFactoryComponent::IsHistOn(MWF::ObjMsg*"
+        },
+        {
+          "category": "video_size",
+          "offset": 12392765,
+          "text": "Qfhd",
+          "context": "ER29ExecCommandGetYuvReadStartCmpE.N11OBJRENDERER25State_ReqChgViewReso2QfhdE.[ObjRenderer][State_ReqChgViewReso2Qfhd] OnExit In.[ObjRenderer][State"
+        },
+        {
+          "category": "video_size",
+          "offset": 12392806,
+          "text": "Qfhd",
+          "context": "RENDERER25State_ReqChgViewReso2QfhdE.[ObjRenderer][State_ReqChgViewReso2Qfhd] OnExit In.[ObjRenderer][State_ReqChgViewReso2Qfhd] OnExit Out.[ObjRend"
+        },
+        {
+          "category": "video_size",
+          "offset": 12392857,
+          "text": "Qfhd",
+          "context": "State_ReqChgViewReso2Qfhd] OnExit In.[ObjRenderer][State_ReqChgViewReso2Qfhd] OnExit Out.[ObjRenderer][State_ReqChgViewReso2Qfhd] OnEntry In.State_R"
+        }
+      ]
+    },
+    {
+      "path": "lib/libScalarDaemon.so",
+      "size": 2101084,
+      "hits": [
+        {
+          "category": "deep_color",
+          "offset": 381744,
+          "text": "ColorDepth",
+          "context": "trixEiiiiiiiiii._ZN12SCALARDAEMON32SystemEventIssuerCameraParameter13setColorDepthEiiiiii._ZN12SCALARDAEMON32SystemEventIssuerCameraParameter24setPictureC"
+        },
+        {
+          "category": "deep_color",
+          "offset": 561424,
+          "text": "colorDepth",
+          "context": "_rgbMatrixBBE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters15s_colorDepthRedE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters19s_colorDept"
+        },
+        {
+          "category": "deep_color",
+          "offset": 561497,
+          "text": "colorDepth",
+          "context": "olorDepthRedE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters19s_colorDepthMagentaE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters18s_color"
+        },
+        {
+          "category": "deep_color",
+          "offset": 561574,
+          "text": "colorDepth",
+          "context": "DepthMagentaE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters18s_colorDepthYellowE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters17s_colorD"
+        },
+        {
+          "category": "deep_color",
+          "offset": 561650,
+          "text": "colorDepth",
+          "context": "rDepthYellowE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters17s_colorDepthGreenE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters16s_colorDe"
+        },
+        {
+          "category": "deep_color",
+          "offset": 561725,
+          "text": "colorDepth",
+          "context": "orDepthGreenE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters16s_colorDepthBlueE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters16s_colorDep"
+        },
+        {
+          "category": "deep_color",
+          "offset": 561799,
+          "text": "colorDepth",
+          "context": "lorDepthBlueE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters16s_colorDepthCyanE._ZN12SCALARDAEMON35CommandProcessorCameraSetParameters29s_pictureC"
+        },
+        {
+          "category": "deep_color",
+          "offset": 1649432,
+          "text": "COLOR_DEPTH",
+          "context": "LAR_CAMERA_PATCH_DATA_RGB_MATRIX.SD_EVENT_INFO_SCALAR_CAMERA_PATCH_DATA_COLOR_DEPTH.SD_EVENT_INFO_SCALAR_CAMERA_PATCH_DATA_PICTURE_CONTROL_EV_SHIFT.SD_EVEN"
+        },
+        {
+          "category": "video_size",
+          "offset": 412070,
+          "text": "Qfhd",
+          "context": "5createSAProgramEiPKc._ZN12SCALARDAEMON26SystemEventIssuerStillPlay13setQfhdPbModeEii._ZN12SCALARDAEMON26SystemEventIssuerStillPlay10detectFaceEii._"
+        },
+        {
+          "category": "video_size",
+          "offset": 816606,
+          "text": "Qfhd",
+          "context": "8CommandProcessorSetOsdOutputC1Ev._ZN12SCALARDAEMON29CommandProcessorSetQfhdPbModeC1Ev._ZN12SCALARDAEMON33CommandProcessorSetPowerExclusionC1Ev._ZN1"
+        },
+        {
+          "category": "video_size",
+          "offset": 823500,
+          "text": "Qfhd",
+          "context": "gnalEv._ZN12SCALARDAEMON25CommandProcessorGetStatus14AsyncProcessor22getQfhdFormatSupportedEv._ZN12SCALARDAEMON25CommandProcessorGetStatus14AsyncPro"
+        },
+        {
+          "category": "video_size",
+          "offset": 838658,
+          "text": "Qfhd",
+          "context": "SetPowerExclusion13SyncProcessorE._ZN12SCALARDAEMON29CommandProcessorSetQfhdPbMode14AsyncProcessorD2Ev._ZTVN12SCALARDAEMON29CommandProcessorSetQfhdP"
+        },
+        {
+          "category": "video_size",
+          "offset": 838729,
+          "text": "Qfhd",
+          "context": "tQfhdPbMode14AsyncProcessorD2Ev._ZTVN12SCALARDAEMON29CommandProcessorSetQfhdPbMode14AsyncProcessorE._ZN12SCALARDAEMON29CommandProcessorSetQfhdPbMode"
+        },
+        {
+          "category": "video_size",
+          "offset": 838795,
+          "text": "Qfhd",
+          "context": "sorSetQfhdPbMode14AsyncProcessorE._ZN12SCALARDAEMON29CommandProcessorSetQfhdPbMode14AsyncProcessorD1Ev._ZN12SCALARDAEMON29CommandProcessorSetQfhdPbM"
+        },
+        {
+          "category": "video_size",
+          "offset": 838864,
+          "text": "Qfhd",
+          "context": "SetQfhdPbMode14AsyncProcessorD1Ev._ZN12SCALARDAEMON29CommandProcessorSetQfhdPbMode14AsyncProcessorD0Ev._ZN12SCALARDAEMON29CommandProcessorSetQfhdPbM"
+        },
+        {
+          "category": "video_size",
+          "offset": 838933,
+          "text": "Qfhd",
+          "context": "SetQfhdPbMode14AsyncProcessorD0Ev._ZN12SCALARDAEMON29CommandProcessorSetQfhdPbMode13SyncProcessorD2Ev._ZTVN12SCALARDAEMON29CommandProcessorSetQfhdPb"
+        }
+      ]
+    },
+    {
+      "path": "lib/viewUnified2.so",
+      "size": 7969144,
+      "hits": [
+        {
+          "category": "ten_bit",
+          "offset": 5845777,
+          "text": "HIGH10",
+          "context": "3PT0EV5IMAGE10SECMR.SINGLE3PT0EV5IMAGE5SECMR.SINGLE3PT0EV5IMAGE2SECMR.WBHIGH10SECMR.WBHIGH5SECMR.WBHIGH2SECMR.WBLOW10SECMR.WBLOW5SECMR.WBLOW2SECMR.WBW"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 5845889,
+          "text": "HIGH10",
+          "context": "LOW10SECMR.WBLOW5SECMR.WBLOW2SECMR.WBWB10SECMR.WBWB5SECMR.WBWB2SECMR.DROHIGH10SECMR.DROHIGH5SECMR.DROHIGH2SECMR.DROLOW10SECMR.DROLOW5SECMR.DROLOW2SECM"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 5851215,
+          "text": "HIGH10",
+          "context": "R51200.ISOMFNR102400.ISOMFNR204800.ISOMFNR409600.ISOMFNRHIGHAUTO.ISOMFNRHIGH100.ISOMFNRHIGH200.ISOMFNRHIGH400.ISOMFNRHIGH800.ISOMFNRHIGH1600.ISOMFNRHI"
+        },
+        {
+          "category": "ten_bit",
+          "offset": 5851374,
+          "text": "HIGH10",
+          "context": "OMFNRHIGH6400.ISOMFNRHIGH12800.ISOMFNRHIGH25600.ISOMFNRHIGH51200.ISOMFNRHIGH102400.ISOMFNRHIGH204800.ISOMFNRHIGH409600.ISOAUTOMIN.ISOAUTOMIN64.ISOAUTO"
+        },
+        {
+          "category": "deep_color",
+          "offset": 5931306,
+          "text": "COLORDEPTH",
+          "context": "MODELEVEL_7.PICTUREPROFILECOLORMODELEVEL_8.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHR.PICTUREPROFILECOLORDEPTH_0.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHG.PR"
+        },
+        {
+          "category": "deep_color",
+          "offset": 5931332,
+          "text": "COLORDEPTH",
+          "context": "COLORMODELEVEL_8.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHR.PICTUREPROFILECOLORDEPTH_0.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHG.PROCDATA_VALUE_PICTUREPROFIL"
+        },
+        {
+          "category": "deep_color",
+          "offset": 5931374,
+          "text": "COLORDEPTH",
+          "context": "FILECOLORDEPTHR.PICTUREPROFILECOLORDEPTH_0.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHG.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHB.PROCDATA_VALUE_PICTUREPROFILE"
+        },
+        {
+          "category": "deep_color",
+          "offset": 5931415,
+          "text": "COLORDEPTH",
+          "context": "0.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHG.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHB.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHC.PROCDATA_VALUE_PICTUREPROFILE"
+        },
+        {
+          "category": "deep_color",
+          "offset": 5931456,
+          "text": "COLORDEPTH",
+          "context": "G.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHB.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHC.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHM.PROCDATA_VALUE_PICTUREPROFILE"
+        },
+        {
+          "category": "deep_color",
+          "offset": 5931497,
+          "text": "COLORDEPTH",
+          "context": "B.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHC.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHM.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTH.PICTUREPROFILECOLORDEPTH_MINUS"
+        },
+        {
+          "category": "deep_color",
+          "offset": 5931538,
+          "text": "COLORDEPTH",
+          "context": "C.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTHM.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTH.PICTUREPROFILECOLORDEPTH_MINUS_1.PICTUREPROFILECOLORDEPTH_MINUS_2.PICTU"
+        },
+        {
+          "category": "deep_color",
+          "offset": 5931563,
+          "text": "COLORDEPTH",
+          "context": "ROFILECOLORDEPTHM.PROCDATA_VALUE_PICTUREPROFILECOLORDEPTH.PICTUREPROFILECOLORDEPTH_MINUS_1.PICTUREPROFILECOLORDEPTH_MINUS_2.PICTUREPROFILECOLORDEPTH_MINUS"
+        },
+        {
+          "category": "oversampling",
+          "offset": 152680,
+          "text": "Scaling",
+          "context": "PAS_CtrlEvGraphical4castEPN2ux6wgtsys6WidgetE._ZN8GEN_Icon19setImageClipScalingEffffffff._ZN27PAS_BrightnessCustomSetting4castEPN2ux6wgtsys6WidgetE._Z3"
+        },
+        {
+          "category": "oversampling",
+          "offset": 154514,
+          "text": "ScaleR",
+          "context": "g8getScaleEv._ZN14GEN_ButtonDrag11getScaleNumEv._ZN14GEN_ButtonDrag13getScaleRangeERtS0_._ZN10GEN_Button9calcAlphaEhh._ZN2ux6wgtsys6Widget9resetDescEb"
+        },
+        {
+          "category": "oversampling",
+          "offset": 154764,
+          "text": "ScaleR",
+          "context": "efetchImagesEPjhh._ZSt20__throw_out_of_rangePKc._ZN14GEN_ButtonDrag13setScaleRangeEttbb._ZN14GEN_ButtonDragD1Ev._ZN14GEN_ButtonDragC1Ev._ZN14GEN_Butto"
+        },
+        {
+          "category": "oversampling",
+          "offset": 173482,
+          "text": "Scaling",
+          "context": "tSkinIdENS_6SkinIDE._ZN10GEN_Button19setHoverAnimeEnableEb._ZN15PAS_IconScaling4castEPN2ux6wgtsys6WidgetE._ZN8GEN_Icon16setContentMarginEtttt._ZN8GEN_I"
+        },
+        {
+          "category": "oversampling",
+          "offset": 173569,
+          "text": "Scaling",
+          "context": "2ux6wgtsys6WidgetE._ZN8GEN_Icon16setContentMarginEtttt._ZN8GEN_Icon14setScalingFlagEb._ZN20PAS_MenuSelectBeltFn4castEPN2ux6wgtsys6WidgetE._ZN20PAS_Menu"
+        },
+        {
+          "category": "oversampling",
+          "offset": 175762,
+          "text": "ScaleR",
+          "context": "._Z21Check_PAS_BarCtrlDialPN2ux6wgtsys6WidgetE._ZN15PAS_BarCtrlDial13getScaleRangeERtS0_._ZN15PAS_BarCtrlDial9moveScaleE17WGT_MoveDirectionbb._ZN15PAS"
+        },
+        {
+          "category": "oversampling",
+          "offset": 175930,
+          "text": "ScaleR",
+          "context": "aleEtbb._ZN15PAS_BarCtrlDial14setCursorImageEb._ZN15PAS_BarCtrlDial13setScaleRangeEttbbb._ZN15PAS_BarCtrlDial10setBalloonEtPj._ZN15PAS_BarCtrlDial15in"
+        },
+        {
+          "category": "oversampling",
+          "offset": 5793266,
+          "text": "Scaling",
+          "context": "IN10LkmBeepDef5MusicEEE.35PAS_MenuListDeviceListItemConverter.24PAS_IconScalingConverter.29PAS_IconTransmissionConverter.20PAS_EditBoxConverter.21PAS_B"
+        },
+        {
+          "category": "video_size",
+          "offset": 87182,
+          "text": "Super35",
+          "context": "iewSettingNodeRootNoOsdOutputThroughHdmi.cmnViewSettingNodeRootSetupAPSCSuper35.cmnViewSettingNodeRootSteadyShot.cmnViewSettingNodeRootSetupLCDBrightne"
+        },
+        {
+          "category": "video_size",
+          "offset": 5841947,
+          "text": "1920X1080",
+          "context": "NGSETTING100_P_100M.MOVIERECORDINGSETTING100_P_60M.MOVIERECORDINGSETTING1920X1080_60_P_28M.MOVIERECORDINGSETTING1920X1080_50_P_28M.MOVIERECORDINGSETTING1"
+        },
+        {
+          "category": "video_size",
+          "offset": 5841987,
+          "text": "1920X1080",
+          "context": "G100_P_60M.MOVIERECORDINGSETTING1920X1080_60_P_28M.MOVIERECORDINGSETTING1920X1080_50_P_28M.MOVIERECORDINGSETTING1920X1080_30_P_16M.MOVIERECORDINGSETTING1"
+        },
+        {
+          "category": "video_size",
+          "offset": 5842027,
+          "text": "1920X1080",
+          "context": "0_60_P_28M.MOVIERECORDINGSETTING1920X1080_50_P_28M.MOVIERECORDINGSETTING1920X1080_30_P_16M.MOVIERECORDINGSETTING1920X1080_25_P_16M.MOVIERECORDINGSETTING1"
+        },
+        {
+          "category": "video_size",
+          "offset": 5842067,
+          "text": "1920X1080",
+          "context": "0_50_P_28M.MOVIERECORDINGSETTING1920X1080_30_P_16M.MOVIERECORDINGSETTING1920X1080_25_P_16M.MOVIERECORDINGSETTING1280X720_30_P_6M.MOVIERECORDINGSETTING128"
+        }
+      ]
+    },
+    {
+      "path": "lib/viewUnified4.so",
+      "size": 1919208,
+      "hits": [
+        {
+          "category": "deep_color",
+          "offset": 65616,
+          "text": "ColorDepth",
+          "context": "SettingNodeRootPictureProfileColorPhase.cmnViewSettingNodePictureProfileColorDepthPage1R.cmnViewSettingNodePictureProfileColorDepthPage1G.cmnViewSettingNo"
+        },
+        {
+          "category": "deep_color",
+          "offset": 65665,
+          "text": "ColorDepth",
+          "context": "ttingNodePictureProfileColorDepthPage1R.cmnViewSettingNodePictureProfileColorDepthPage1G.cmnViewSettingNodePictureProfileColorDepthPage1B.cmnViewSettingNo"
+        },
+        {
+          "category": "deep_color",
+          "offset": 65714,
+          "text": "ColorDepth",
+          "context": "ttingNodePictureProfileColorDepthPage1G.cmnViewSettingNodePictureProfileColorDepthPage1B.cmnViewSettingNodePictureProfileColorDepthPage1C.cmnViewSettingNo"
+        },
+        {
+          "category": "deep_color",
+          "offset": 65763,
+          "text": "ColorDepth",
+          "context": "ttingNodePictureProfileColorDepthPage1B.cmnViewSettingNodePictureProfileColorDepthPage1C.cmnViewSettingNodePictureProfileColorDepthPage1M.cmnViewSettingNo"
+        },
+        {
+          "category": "deep_color",
+          "offset": 65812,
+          "text": "ColorDepth",
+          "context": "ttingNodePictureProfileColorDepthPage1C.cmnViewSettingNodePictureProfileColorDepthPage1M.cmnViewSettingNodePictureProfileColorDepthPage1Y.cmnViewSettingNo"
+        },
+        {
+          "category": "deep_color",
+          "offset": 65861,
+          "text": "ColorDepth",
+          "context": "ttingNodePictureProfileColorDepthPage1M.cmnViewSettingNodePictureProfileColorDepthPage1Y.cmnViewSettingNodePictureProfileDetailPage1Level.cmnViewSettingNo"
+        },
+        {
+          "category": "deep_color",
+          "offset": 66435,
+          "text": "ColorDepth",
+          "context": "ewSettingNodeRootPictureProfileKnee.cmnViewSettingNodeRootPictureProfileColorDepth.cmnViewSettingNodeRootPictureProfileDetail.cmnViewSettingNodeRootPictur"
+        },
+        {
+          "category": "oversampling",
+          "offset": 41393,
+          "text": "ScaleR",
+          "context": "wIroiroConDataMgr24setCurrentRangeIrisValueEii._ZN15PAS_BarCtrlDial13setScaleRangeEttbbb._ZN23CmnViewIroiroConDataMgr16assignImageResIdEiiPjPKj._ZN15P"
+        },
+        {
+          "category": "oversampling",
+          "offset": 44358,
+          "text": "ScaleR",
+          "context": "iewIroiroConDataMgr21setCameraRangeFNumberEiii._ZN15PAS_BarCtrlDial13getScaleRangeERtS0_._ZN19CmnViewBigModelUtil16isCameraDualSlotEv._ZN27CmnForUseMu"
+        }
+      ]
+    },
+    {
+      "path": "sabin/sa_bayes_tracker_edge.bin",
+      "size": 98180,
+      "hits": [
+        {
+          "category": "chroma",
+          "offset": 6253,
+          "text": "yuv422",
+          "context": "..@P\u0004.....`R...J.. J..@J..`J..`N..ÀV..À^..read_data_from_DRAM.compress_yuv422.api_binary_all...................................................\b..÷á>"
+        }
+      ]
+    },
+    {
+      "path": "share/app/area_check_data.dat",
+      "size": 448480,
+      "hits": [
+        {
+          "category": "deep_color",
+          "offset": 374121,
+          "text": "COLORDEPTH",
+          "context": ".STRID_FUNC_CLC_FILTER_GUIDE_STD.STRID_FUNC_CLEARIMAGEZOOM_I.STRID_FUNC_COLORDEPTH.STRID_FUNC_COLORDEPTH_B.STRID_FUNC_COLORDEPTH_C.STRID_FUNC_COLORDEPTH_G"
+        },
+        {
+          "category": "deep_color",
+          "offset": 374143,
+          "text": "COLORDEPTH",
+          "context": "_GUIDE_STD.STRID_FUNC_CLEARIMAGEZOOM_I.STRID_FUNC_COLORDEPTH.STRID_FUNC_COLORDEPTH_B.STRID_FUNC_COLORDEPTH_C.STRID_FUNC_COLORDEPTH_G.STRID_FUNC_COLORDEPTH"
+        },
+        {
+          "category": "deep_color",
+          "offset": 374167,
+          "text": "COLORDEPTH",
+          "context": "EARIMAGEZOOM_I.STRID_FUNC_COLORDEPTH.STRID_FUNC_COLORDEPTH_B.STRID_FUNC_COLORDEPTH_C.STRID_FUNC_COLORDEPTH_G.STRID_FUNC_COLORDEPTH_GUIDE.STRID_FUNC_COLORD"
+        },
+        {
+          "category": "deep_color",
+          "offset": 374191,
+          "text": "COLORDEPTH",
+          "context": "C_COLORDEPTH.STRID_FUNC_COLORDEPTH_B.STRID_FUNC_COLORDEPTH_C.STRID_FUNC_COLORDEPTH_G.STRID_FUNC_COLORDEPTH_GUIDE.STRID_FUNC_COLORDEPTH_GUIDE_B.STRID_FUNC_"
+        },
+        {
+          "category": "deep_color",
+          "offset": 374215,
+          "text": "COLORDEPTH",
+          "context": "COLORDEPTH_B.STRID_FUNC_COLORDEPTH_C.STRID_FUNC_COLORDEPTH_G.STRID_FUNC_COLORDEPTH_GUIDE.STRID_FUNC_COLORDEPTH_GUIDE_B.STRID_FUNC_COLORDEPTH_GUIDE_B_VALUE"
+        },
+        {
+          "category": "deep_color",
+          "offset": 374243,
+          "text": "COLORDEPTH",
+          "context": "RDEPTH_C.STRID_FUNC_COLORDEPTH_G.STRID_FUNC_COLORDEPTH_GUIDE.STRID_FUNC_COLORDEPTH_GUIDE_B.STRID_FUNC_COLORDEPTH_GUIDE_B_VALUE.STRID_FUNC_COLORDEPTH_GUIDE"
+        },
+        {
+          "category": "deep_color",
+          "offset": 374273,
+          "text": "COLORDEPTH",
+          "context": "_G.STRID_FUNC_COLORDEPTH_GUIDE.STRID_FUNC_COLORDEPTH_GUIDE_B.STRID_FUNC_COLORDEPTH_GUIDE_B_VALUE.STRID_FUNC_COLORDEPTH_GUIDE_C.STRID_FUNC_COLORDEPTH_GUIDE"
+        },
+        {
+          "category": "deep_color",
+          "offset": 374309,
+          "text": "COLORDEPTH",
+          "context": "_FUNC_COLORDEPTH_GUIDE_B.STRID_FUNC_COLORDEPTH_GUIDE_B_VALUE.STRID_FUNC_COLORDEPTH_GUIDE_C.STRID_FUNC_COLORDEPTH_GUIDE_C_VALUE.STRID_FUNC_COLORDEPTH_GUIDE"
+        },
+        {
+          "category": "video_size",
+          "offset": 367219,
+          "text": "SUPER35",
+          "context": "RDING_GUIDE_OFF.STRID_FUNC_APSC_SIZE_RECORDING_GUIDE_ON.STRID_FUNC_APSC_SUPER35MM.STRID_FUNC_APSC_SUPER35MM_GUIDE.STRID_FUNC_APSC_SUPER35MM_GUIDE_AUTO."
+        },
+        {
+          "category": "video_size",
+          "offset": 367245,
+          "text": "SUPER35",
+          "context": "_APSC_SIZE_RECORDING_GUIDE_ON.STRID_FUNC_APSC_SUPER35MM.STRID_FUNC_APSC_SUPER35MM_GUIDE.STRID_FUNC_APSC_SUPER35MM_GUIDE_AUTO.STRID_FUNC_APSC_SUPER35MM_"
+        },
+        {
+          "category": "video_size",
+          "offset": 367277,
+          "text": "SUPER35",
+          "context": "RID_FUNC_APSC_SUPER35MM.STRID_FUNC_APSC_SUPER35MM_GUIDE.STRID_FUNC_APSC_SUPER35MM_GUIDE_AUTO.STRID_FUNC_APSC_SUPER35MM_GUIDE_OFF.STRID_FUNC_APSC_SUPER3"
+        },
+        {
+          "category": "video_size",
+          "offset": 367314,
+          "text": "SUPER35",
+          "context": "SC_SUPER35MM_GUIDE.STRID_FUNC_APSC_SUPER35MM_GUIDE_AUTO.STRID_FUNC_APSC_SUPER35MM_GUIDE_OFF.STRID_FUNC_APSC_SUPER35MM_GUIDE_ON.STRID_FUNC_AP_EDIT_BTN.S"
+        },
+        {
+          "category": "video_size",
+          "offset": 367350,
+          "text": "SUPER35",
+          "context": "UPER35MM_GUIDE_AUTO.STRID_FUNC_APSC_SUPER35MM_GUIDE_OFF.STRID_FUNC_APSC_SUPER35MM_GUIDE_ON.STRID_FUNC_AP_EDIT_BTN.STRID_FUNC_AP_SETTINGS.STRID_FUNC_AP_"
+        }
+      ]
+    },
+    {
+      "path": "share/app/image_cmn_43.uxc",
+      "size": 28864372,
+      "hits": [
+        {
+          "category": "ten_bit_formats",
+          "offset": 3498687,
+          "text": "P010",
+          "context": "\u000e\u0011L\u0001$\u0004\u0003H\u0003.<\u0006.\u0010!B\u0011¾.\u0006\u000501\u0001``\u0003\u00100h.d\\nú@.\u0006`q 3:RP\u00100Öó\u0011J\"è¤\u001f.Ø è\u0001ä\u0010ú\u0007.X\u000b\u0001$P010p\u0010ð\u0002ÿð\u0002ð\u0002ð\u0002ð\u0002ð\u0002à\u0002S\u0018Ð\u0001ÿP\u0001P(Ð\u0002P\u0002P(Ð\u0001P\u0001P(ÿð\u0002ð\u0002ð\u0002ð\u0002ð\u0002ð\u0002Ð\u0002p\u0002¿·0Ð\u0010P&Ð\u0002p\u0002P0\u000f\u0013ú½"
+        },
+        {
+          "category": "ten_bit_formats",
+          "offset": 9977811,
+          "text": "P010",
+          "context": "Ým¾f\u0010\u0010\u0016\u0010x\u0012Ú\u0012\u0003P·À00\u0010\u0013h\\n.&\u0010\t \u0004¾\u0002.\u0012\u0010\\P\u0010\u0012â\u0010F.ê\u0001\u0010bMD¯ªn\u0002f\u0010Ê\u001b\u0011ÏÌÏÌo\u0010\u001a\u0010\bP010\t ¶p\u0001\\nð.¯ª\u0007$.Qp±.PðÆ\u000b.l\u0010ßÝ]\u0001À\u0010Ð\u000f0\u0010º0Ð\u0010ÏÌ\u001b\u0011Ø¯ª\t#H\u0010ø\\n!0sTýÐ0\u0007`1(\u0014,\u0010\u0004\u0010¢"
+        },
+        {
+          "category": "ten_bit_formats",
+          "offset": 9980062,
+          "text": "P010",
+          "context": "m\u0001&<Þ3\u0010\u0016\u0010x\u0012Ú\u0012\u0003PÀ0[0\u0010\u0013h\\n.&\u0010\t \u0004\u0002ß.\u0012\u0010\\P\u0010\u0012â\u0010F.ê\u0010b.MD¯ªnf\u0010Ê\u001b\u0011ÏÌÏÌ\u0010\u001a7\u0010\bP010\t ¶p\u0001\\n.x¯ª\u0007$.Qp±.Pð\u000bã.l\u0010ßÝ]\u0001\u0010Ð0\u0007\u0010º0Ð\u0010ÏÌ\u001b\u0011¯ìª\t#H\u0010ø\\n!0sTÐ0þ\u0007`1(\u0014,\u0010\u0004\u0010¢"
+        },
+        {
+          "category": "ten_bit_formats",
+          "offset": 9982340,
+          "text": "P010",
+          "context": "ßÝ|mf\u0010\u0010\u0016\u0010x\u0012Ú\u0012\u0003oPÀ00\u0010\u0013h\\n.&\u0010\t} \u0004\u0002.\u0012\u0010\\P\u0010\u0012â\u0010F#.ê\u0010bM\u0001¬nf\u0010Ê\u001b\u0011ÏÌÏÌ\u0010\u001a7\u0010\bP010\t ¶p\u0001\\n.x¯ª\u0007$.Qp±.Pð\u000bã.l\u0010ßÝ]\u0003¬\u0010Ð0\u0007\u0010º0Ð\u0010ÏÌ\u001b\u0011¯ìª\t#H\u0010ø\\n!0sTÐ0þ\u0007`1(\u0014,\u0010\u0004\u0010¢"
+        },
+        {
+          "category": "ten_bit_formats",
+          "offset": 9984592,
+          "text": "P010",
+          "context": "ßÝmf\u0010\u0010\u0016\u0010x\u0012Ú½\u0012\u0003PÀ00\u0010\u0013h\\n.&õ\u0010\t \u0004\u0002.\u0012\u0010\\P\u0010\u0012â\\r\u0010F.ê\u0010bMD\u0010¯ªnf\u0010Ê\u001b\u0011ÏxÌÏÌ\u0010\u001a\u0010\bP010\t ¶p\u0001\\n.¯ª\u0007$.7Qp±.Pð\u000b.l\u0010ßÝ~]\u0001¸\u0010Ð0\u0010º0Ð\u0010ÏÀÌ\u001b\u0011¯ª\t#H\u0010øî\\n!0sTÐ0\u0007`1(\u0014,Ï\u0010\u0004\u0010"
+        },
+        {
+          "category": "ten_bit_formats",
+          "offset": 9986861,
+          "text": "P010",
+          "context": "\u0010ßÝm.Ò<Þ3\u0010\u0016\u0010x\u0012Ú\u0012\u0003PÀ0[0\u0010\u0013h\\n.&\u0010\t \u0004\u0002ß.\u0012\u0010\\P\u0010\u0012â\u0010F.ê\u0010b.MD¯ªnfù\u0010Ê\u001b\u0011\u0011v\u0010\u001a\u0010\bP010\u0006\t ¶p\u0001\\n.¯ª\u0007o$.Qp±.Pð\u000b.l\u0010ßüÝ]\u0001Ü\u0010Ð0\u0010º0Ð\u0010ÏÌ\u001b\u0011¯ª\t#HÝ\u0010ø\\n!0sTÐ0\u0007`1(\u0014,\u0010\u0004\u0010"
+        },
+        {
+          "category": "ten_bit_formats",
+          "offset": 9989132,
+          "text": "P010",
+          "context": "Ým.Ü<3\u0010\u0016\u0010x{\u0012Ú\u0012\u0003PÀ00\u0010\u0013h\\në.&\u0010\t \u0004\u0002.\u0012\u0010\\P\u0010\u001b\u0012â\u0010F.ê\u0010bM D¯ªnf\u0010Ê\u001b\u0011ðÏÌÏÌ\u0010\u001a\u0010\bP010\u0006\t ¶p\u0001\\n.¯ª\u0007o$.Qp±.Pð\u000b.l\u0010ßüÝ]\u0003¬\u0010Ð0\u0010º0Ð\u0010ÏÌ\u001b\u0011¯ª\t#HÝ\u0010ø\\n!0sTÐ0\u0007`1(\u0014,\u0010\u0004\u0010"
+        },
+        {
+          "category": "ten_bit_formats",
+          "offset": 11571727,
+          "text": "P010",
+          "context": "@`°\u0004\u0011ü0pÿ0x0v\u0010`@\u0010BT R@ð@\u0018ÿ0¦@b \\n\u0010\u0014\u0010@0¤0¾0®ÿp4\u0010t\u0010¾@:2 \u000e0° ¦ÿ!:  \u000e0\u0010pÎ0LP010þ2@ò0.ta8 \u00180 `ÿ\u0010\u0010\"\u00100\b`²@l@¬@:ÿP 0°0Q.\u0010\u0010\u0004@P@XÿRLP\u0004QP\u001c RPb P°ß0~qH"
+        }
+      ]
+    },
+    {
+      "path": "share/app/image_DSC_Only_43.uxc",
+      "size": 5827720,
+      "hits": [
+        {
+          "category": "ten_bit_formats",
+          "offset": 187844,
+          "text": "P010",
+          "context": "@lþ\u0011l0F@T \u0016.\"@¤0vü.\u001fP0 p\u0010D0 \u001cPXÿ0 0ÖP~ \"`z\u00104P20ÿ \u001e.\u0010`&`\\n0¤P.A\u0006ahÿ\u0010ê0fP010 Ð``ø0Xÿ0Bâ`\u001cA°\u0010DÐj0PàÿP<À@a\u0018NP>Q&°(PÈÿPàp6PÈP\\nP\u0018\u0010Ô `¶ÿP\u0002p\f\"0ZP\u0002\u0010ü"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_arabic.uxc",
+      "size": 395636,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 373091,
+          "text": "1920x1080",
+          "context": " Ø¨ÙØ¬ÙÙØ¹ 25 Ø¥Ø·Ø§Ø± Ø¨Ø¯ÙØ© 1280x720 Ø¨Ø³Ø±Ø¹Ø© 3.5Mbps..Yù\u0004\u001eâª1920x1080 30p 16Mâ¬.Zù\u0004\u001eÙØ³Ø¬Ù Ø£ÙÙØ§ÙØ§ Ø¨ÙØ¸Ø§Ù Ø§ÙÙØ³Ø­ Ø§ÙØªØ¯Ø±Ù"
+        },
+        {
+          "category": "video_size",
+          "offset": 373339,
+          "text": "1920x1080",
+          "context": "¨ÙØ¸Ø§Ù Ø§ÙÙØ³Ø­ Ø§ÙØªØ¯Ø±ÙØ¬Ù Ø¨ÙØ¬ÙÙØ¹ 60 Ø¥Ø·Ø§Ø± Ø¨Ø¯ÙØ© 1920x1080 Ø¨Ø³Ø±Ø¹Ø© 28Mbps..\\ù\u0004\u001eØ²ÙÙ Ø°ÙÙ ÙÙØ·....]ù\u0004\u001eîÙØ¸Ø§Ù AF..^ù\u0004\u001e"
+        },
+        {
+          "category": "video_size",
+          "offset": 373543,
+          "text": "1920x1080",
+          "context": "¨ÙØ¸Ø§Ù Ø§ÙÙØ³Ø­ Ø§ÙØªØ¯Ø±ÙØ¬Ù Ø¨ÙØ¬ÙÙØ¹ 25 Ø¥Ø·Ø§Ø± Ø¨Ø¯ÙØ© 1920x1080 Ø¨Ø³Ø±Ø¹Ø© 16Mbps..`ù\u0004\u001eâª1280x720 25p 3.5Mâ¬.aù\u0004\u001eÙØ³ØªØ¹ÙÙ Ø§ÙØ²Ù"
+        },
+        {
+          "category": "video_size",
+          "offset": 373655,
+          "text": "1920x1080",
+          "context": "x720 25p 3.5Mâ¬.aù\u0004\u001eÙØ³ØªØ¹ÙÙ Ø§ÙØ²ÙÙ Ø§ÙØ°ÙÙ ÙÙØ·...bù\u0004\u001eâª1920x1080 60p 28Mâ¬.cù\u0004\u001eØªØ¨Ø§ÙÙ AF...dù\u0004\u001eÙÙÙØ¹ Ø§ÙÙØªØ§Ø­ Ø§ÙØºØ§ÙÙ Ø"
+        },
+        {
+          "category": "video_size",
+          "offset": 373791,
+          "text": "1920x1080",
+          "context": "Ø­ Ø§ÙØºØ§ÙÙ Ø¹ÙØ¯ Ø¹Ø¯Ù Ø¥Ø¯Ø®Ø§Ù Ø¨Ø·Ø§ÙØ© Ø°Ø§ÙØ±Ø©...eù\u0004\u001eâª1920x1080 50p 28Mâ¬.fù\u0004\u001eâª1920x1080 25p 16Mâ¬.gù\u0004\u001eÙØ§ ÙÙÙÙ ÙØªØ­ Ø§ÙØºØ"
+        },
+        {
+          "category": "video_size",
+          "offset": 373819,
+          "text": "1920x1080",
+          "context": " Ø¥Ø¯Ø®Ø§Ù Ø¨Ø·Ø§ÙØ© Ø°Ø§ÙØ±Ø©...eù\u0004\u001eâª1920x1080 50p 28Mâ¬.fù\u0004\u001eâª1920x1080 25p 16Mâ¬.gù\u0004\u001eÙØ§ ÙÙÙÙ ÙØªØ­ Ø§ÙØºØ§ÙÙ ÙØ£ÙÙ ÙÙ ÙØªÙ Ø"
+        },
+        {
+          "category": "video_size",
+          "offset": 374155,
+          "text": "1920x1080",
+          "context": "¨ÙØ¸Ø§Ù Ø§ÙÙØ³Ø­ Ø§ÙØªØ¯Ø±ÙØ¬Ù Ø¨ÙØ¬ÙÙØ¹ 30 Ø¥Ø·Ø§Ø± Ø¨Ø¯ÙØ© 1920x1080 Ø¨Ø³Ø±Ø¹Ø© 16Mbps..jù\u0004\u001eÙØ³Ø¬Ù Ø£ÙÙØ§ÙØ§ Ø¨ÙØ¸Ø§Ù Ø§ÙÙØ³Ø­ Ø§Ù"
+        },
+        {
+          "category": "video_size",
+          "offset": 374283,
+          "text": "1920x1080",
+          "context": "¨ÙØ¸Ø§Ù Ø§ÙÙØ³Ø­ Ø§ÙØªØ¯Ø±ÙØ¬Ù Ø¨ÙØ¬ÙÙØ¹ 50 Ø¥Ø·Ø§Ø± Ø¨Ø¯ÙØ© 1920x1080 Ø¨Ø³Ø±Ø¹Ø© 28Mbps..kù\u0004\u001eÙØªÙØ­ ÙØªØ­ Ø§ÙØºØ§ÙÙ Ø¹ÙØ¯ Ø¹Ø¯Ù Ø¥Ø¯Ø"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_brazilianportuguese.uxc",
+      "size": 265856,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 249664,
+          "text": "1920x1080",
+          "context": "Grava filmes com 25 quadros progressivos de 1280x720 em 3,5Mbps.....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eGrava filmes com 30 quadros progressivos de 1280x720 em 3"
+        },
+        {
+          "category": "video_size",
+          "offset": 249804,
+          "text": "1920x1080",
+          "context": "1280x720 em 3,5Mbps.....[ù\u0004\u001eGrava filmes com 60 quadros progressivos de 1920x1080 em 28Mbps.....\\ù\u0004\u001eZoom intelig. apenas....]ù\u0004\u001eîSistema AF...^ù\u0004\u001e1280x"
+        },
+        {
+          "category": "video_size",
+          "offset": 249948,
+          "text": "1920x1080",
+          "context": "^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eGrava filmes com 25 quadros progressivos de 1920x1080 em 16Mbps.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUtiliza somente zoom intelige"
+        },
+        {
+          "category": "video_size",
+          "offset": 250040,
+          "text": "1920x1080",
+          "context": "....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUtiliza somente zoom inteligente....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eAF de contraste.dù\u0004\u001eImpede que o obturador abra quando o "
+        },
+        {
+          "category": "video_size",
+          "offset": 250168,
+          "text": "1920x1080",
+          "context": " obturador abra quando o cartÃ£o de memÃ³ria nÃ£o estÃ¡ inserido....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNÃ£o pode abrir o obturador porqu"
+        },
+        {
+          "category": "video_size",
+          "offset": 250192,
+          "text": "1920x1080",
+          "context": " cartÃ£o de memÃ³ria nÃ£o estÃ¡ inserido....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNÃ£o pode abrir o obturador porque o\\ncartÃ£o de memÃ³ria "
+        },
+        {
+          "category": "video_size",
+          "offset": 250432,
+          "text": "1920x1080",
+          "context": "a nÃ£o estÃ¡ inserido...iù\u0004\u001eGrava filmes com 30 quadros progressivos de 1920x1080 em 16Mbps.....jù\u0004\u001eGrava filmes com 50 quadros progressivos de 1920x1080"
+        },
+        {
+          "category": "video_size",
+          "offset": 250504,
+          "text": "1920x1080",
+          "context": "1920x1080 em 16Mbps.....jù\u0004\u001eGrava filmes com 50 quadros progressivos de 1920x1080 em 28Mbps.....kù\u0004\u001ePermite que o obturador abra quando o cartÃ£o de memÃ"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_bulgarian.uxc",
+      "size": 417168,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 392304,
+          "text": "1920x1080",
+          "context": "Ð¾Ð²Ð¸ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¸ ÐºÐ»Ð¸Ð¿Ð¾Ð²Ðµ 1280x720 Ð½Ð° 3,5Mbps..Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eÐÐ°Ð¿Ð¸ÑÐ²Ð° 30-ÐºÐ°Ð´ÑÑÐ¾Ð²Ð¸ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¸"
+        },
+        {
+          "category": "video_size",
+          "offset": 392501,
+          "text": "1920x1080",
+          "context": "Ð°Ð¿Ð¸ÑÐ²Ð° 60-ÐºÐ°Ð´ÑÑÐ¾Ð²Ð¸ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¸ ÐºÐ»Ð¸Ð¿Ð¾Ð²Ðµ 1920x1080 Ð½Ð° 28Mbps..\\ù\u0004\u001eÐ¡Ð°Ð¼Ð¾ ÑÐ¼Ð°ÑÑ Ð·ÑÐ¼..]ù\u0004\u001eîAF Ð¡Ð¸ÑÑÐµÐ¼Ð°.."
+        },
+        {
+          "category": "video_size",
+          "offset": 392685,
+          "text": "1920x1080",
+          "context": "Ð°Ð¿Ð¸ÑÐ²Ð° 25-ÐºÐ°Ð´ÑÑÐ¾Ð²Ð¸ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¸ ÐºÐ»Ð¸Ð¿Ð¾Ð²Ðµ 1920x1080 Ð½Ð° 16Mbps..`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eÐÐ·Ð¿Ð¾Ð»Ð·Ð²Ð° ÑÐ°Ð¼Ð¾ ÑÐ¼"
+        },
+        {
+          "category": "video_size",
+          "offset": 392788,
+          "text": "1920x1080",
+          "context": "x720 25p 3.5M...aù\u0004\u001eÐÐ·Ð¿Ð¾Ð»Ð·Ð²Ð° ÑÐ°Ð¼Ð¾ ÑÐ¼Ð°ÑÑ Ð·ÑÐ¼.....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eÐÐ¾Ð½ÑÑÐ°ÑÑ AF.dù\u0004\u001eÐÑÐµÐ´Ð¾ÑÐ²ÑÐ°ÑÑÐ²Ð° Ð¾ÑÐ²"
+        },
+        {
+          "category": "video_size",
+          "offset": 392976,
+          "text": "1920x1080",
+          "context": " ÐºÐ¾Ð³Ð°ÑÐ¾ Ð½Ðµ Ðµ Ð¿Ð¾ÑÑÐ°Ð²ÐµÐ½Ð° ÐºÐ°ÑÑÐ°ÑÐ° Ð¿Ð°Ð¼ÐµÑ..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eÐÐµ Ð¼Ð¾Ð¶Ðµ Ð´Ð° Ð¾ÑÐ²Ð¾ÑÐ¸ Ð"
+        },
+        {
+          "category": "video_size",
+          "offset": 393000,
+          "text": "1920x1080",
+          "context": "Ð¾ÑÑÐ°Ð²ÐµÐ½Ð° ÐºÐ°ÑÑÐ°ÑÐ° Ð¿Ð°Ð¼ÐµÑ..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eÐÐµ Ð¼Ð¾Ð¶Ðµ Ð´Ð° Ð¾ÑÐ²Ð¾ÑÐ¸ Ð·Ð°ÑÐ²Ð¾ÑÐ°, Ð·Ð°ÑÐ¾Ñ"
+        },
+        {
+          "category": "video_size",
+          "offset": 393361,
+          "text": "1920x1080",
+          "context": "Ð°Ð¿Ð¸ÑÐ²Ð° 30-ÐºÐ°Ð´ÑÑÐ¾Ð²Ð¸ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¸ ÐºÐ»Ð¸Ð¿Ð¾Ð²Ðµ 1920x1080 Ð½Ð° 16Mbps..jù\u0004\u001eÐÐ°Ð¿Ð¸ÑÐ²Ð° 50-ÐºÐ°Ð´ÑÑÐ¾Ð²Ð¸ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð"
+        },
+        {
+          "category": "video_size",
+          "offset": 393461,
+          "text": "1920x1080",
+          "context": "Ð°Ð¿Ð¸ÑÐ²Ð° 50-ÐºÐ°Ð´ÑÑÐ¾Ð²Ð¸ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¸ ÐºÐ»Ð¸Ð¿Ð¾Ð²Ðµ 1920x1080 Ð½Ð° 28Mbps..kù\u0004\u001eÐÐ¾Ð·Ð²Ð¾Ð»ÑÐ²Ð° Ð½Ð° Ð·Ð°ÑÐ²Ð¾ÑÐ° Ð´Ð° ÑÐµ Ð¾ÑÐ"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_canadianfrench.uxc",
+      "size": 239316,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 234896,
+          "text": "1920x1080",
+          "context": "....Qù\u0004\u001e....Rù\u0004\u001e....Sù\u0004\u001e....Tù\u0004\u001e....Uù\u0004\u001e....Vù\u0004\u001e....Wù\u0004\u001e....Xù\u0004\u001e....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001e....[ù\u0004\u001e....\\ù\u0004\u001e....]ù\u0004\u001e....^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001e."
+        },
+        {
+          "category": "video_size",
+          "offset": 235016,
+          "text": "1920x1080",
+          "context": "....^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001e....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001e....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001e....dù\u0004\u001e....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M"
+        },
+        {
+          "category": "video_size",
+          "offset": 235056,
+          "text": "1920x1080",
+          "context": "1280x720 25p 3.5M...aù\u0004\u001e....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001e....dù\u0004\u001e....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001e....hù\u0004\u001e....iù\u0004\u001e....jù\u0004\u001e....kù\u0004\u001e."
+        },
+        {
+          "category": "video_size",
+          "offset": 235080,
+          "text": "1920x1080",
+          "context": "....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001e....dù\u0004\u001e....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001e....hù\u0004\u001e....iù\u0004\u001e....jù\u0004\u001e....kù\u0004\u001e....lù\u0004\u001eS: 11M..mù\u0004\u001eS: 9."
+        },
+        {
+          "category": "video_size",
+          "offset": 237678,
+          "text": "Super 35",
+          "context": "1234..Õù\u0004\u001e....Öù\u0004\u001e....Øù\u0004\u001e_${v1}1234..Ùù\u0004\u001e....Úù\u0004\u001e....Ûù\u0004\u001e....Üù\u0004\u001eAPS-C/Super 35mm....Ýù\u0004\u001e....Þù\u0004\u001e....ßù\u0004\u001e....àù\u0004\u001e....áù\u0004\u001e....âù\u0004\u001e....ãù\u0004\u001e${v1}...äù\u0004\u001e.."
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_croatian.uxc",
+      "size": 255116,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 239376,
+          "text": "1920x1080",
+          "context": "sivne videozapise od 25 sliÄica rezolucije 1280x720 pri 3,5Mbps....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eSnima progresivne videozapise od 30 sliÄica rezolucije 1"
+        },
+        {
+          "category": "video_size",
+          "offset": 239540,
+          "text": "1920x1080",
+          "context": " 3,5Mbps....[ù\u0004\u001eSnima progresivne videozapise od 60 sliÄica rezolucije 1920x1080 pri 28Mbps....\\ù\u0004\u001eSamo pametni zum....]ù\u0004\u001eîSustav AF-a..^ù\u0004\u001e1280x720 "
+        },
+        {
+          "category": "video_size",
+          "offset": 239692,
+          "text": "1920x1080",
+          "context": " 30p 3.5M..._ù\u0004\u001eSnima progresivne videozapise od 25 sliÄica rezolucije 1920x1080 pri 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eKoristi samo pametni zum....b"
+        },
+        {
+          "category": "video_size",
+          "offset": 239776,
+          "text": "1920x1080",
+          "context": "i 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eKoristi samo pametni zum....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eKontrast AF-a...dù\u0004\u001eSprjeÄava otvaranje zatvaraÄa ako m"
+        },
+        {
+          "category": "video_size",
+          "offset": 239896,
+          "text": "1920x1080",
+          "context": "eÄava otvaranje zatvaraÄa ako memorijska kartica nije umetnuta....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eZatvaraÄ se ne moÅ¾e otvoriti je"
+        },
+        {
+          "category": "video_size",
+          "offset": 239920,
+          "text": "1920x1080",
+          "context": "Äa ako memorijska kartica nije umetnuta....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eZatvaraÄ se ne moÅ¾e otvoriti jer\\nmemorijska kartica nij"
+        },
+        {
+          "category": "video_size",
+          "offset": 240160,
+          "text": "1920x1080",
+          "context": "a kartica...iù\u0004\u001eSnima progresivne videozapise od 30 sliÄica rezolucije 1920x1080 pri 16Mbps....jù\u0004\u001eSnima progresivne videozapise od 50 sliÄica rezoluci"
+        },
+        {
+          "category": "video_size",
+          "offset": 240244,
+          "text": "1920x1080",
+          "context": "i 16Mbps....jù\u0004\u001eSnima progresivne videozapise od 50 sliÄica rezolucije 1920x1080 pri 28Mbps....kù\u0004\u001eDopuÅ¡ta otvaranje zatvaraÄa ako memorijska kartica "
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_czech.uxc",
+      "size": 292848,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 276672,
+          "text": "1920x1080",
+          "context": "lmy se 25 progresivnÃ­mi snÃ­mky v rozliÅ¡enÃ­ 1280x720 v 3,5Mbps...Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eNahrÃ¡vÃ¡ filmy se 30 progresivnÃ­mi snÃ­mky v rozliÅ¡enÃ"
+        },
+        {
+          "category": "video_size",
+          "offset": 276839,
+          "text": "1920x1080",
+          "context": ",5Mbps...[ù\u0004\u001eNahrÃ¡vÃ¡ filmy se 60 progresivnÃ­mi snÃ­mky v rozliÅ¡enÃ­ 1920x1080 v 28Mbps...\\ù\u0004\u001ePouze intelig. zoom.]ù\u0004\u001eîSystÃ©m AF...^ù\u0004\u001e1280x720 30p"
+        },
+        {
+          "category": "video_size",
+          "offset": 276991,
+          "text": "1920x1080",
+          "context": "p 3.5M..._ù\u0004\u001eNahrÃ¡vÃ¡ filmy se 25 progresivnÃ­mi snÃ­mky v rozliÅ¡enÃ­ 1920x1080 v 16Mbps...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001ePouÅ¾ije pouze inteligentnÃ­ zoo"
+        },
+        {
+          "category": "video_size",
+          "offset": 277080,
+          "text": "1920x1080",
+          "context": "s...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001ePouÅ¾ije pouze inteligentnÃ­ zoom...bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eKontrast AF.dù\u0004\u001eZabrÃ¡nÃ­ otevÅenÃ­ zÃ¡vÄrky, kdyÅ¾ nen"
+        },
+        {
+          "category": "video_size",
+          "offset": 277196,
+          "text": "1920x1080",
+          "context": "Ã¡nÃ­ otevÅenÃ­ zÃ¡vÄrky, kdyÅ¾ nenÃ­ vloÅ¾ena pamÄÅ¥ovÃ¡ karta..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNelze otevÅÃ­t zÃ¡vÄrku, protoÅ"
+        },
+        {
+          "category": "video_size",
+          "offset": 277220,
+          "text": "1920x1080",
+          "context": "ky, kdyÅ¾ nenÃ­ vloÅ¾ena pamÄÅ¥ovÃ¡ karta..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNelze otevÅÃ­t zÃ¡vÄrku, protoÅ¾e nenÃ­\\nvloÅ¾ena pamÄÅ"
+        },
+        {
+          "category": "video_size",
+          "offset": 277471,
+          "text": "1920x1080",
+          "context": "karta....iù\u0004\u001eNahrÃ¡vÃ¡ filmy se 30 progresivnÃ­mi snÃ­mky v rozliÅ¡enÃ­ 1920x1080 v 16Mbps...jù\u0004\u001eNahrÃ¡vÃ¡ filmy se 50 progresivnÃ­mi snÃ­mky v rozliÅ¡en"
+        },
+        {
+          "category": "video_size",
+          "offset": 277555,
+          "text": "1920x1080",
+          "context": "16Mbps...jù\u0004\u001eNahrÃ¡vÃ¡ filmy se 50 progresivnÃ­mi snÃ­mky v rozliÅ¡enÃ­ 1920x1080 v 28Mbps...kù\u0004\u001ePovolÃ­ otevÅenÃ­ zÃ¡vÄrky, kdyÅ¾ nenÃ­ vloÅ¾ena pamÄ"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_danish.uxc",
+      "size": 274192,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 258788,
+          "text": "1920x1080",
+          "context": "ng..Xù\u0004\u001eOptager 25-billedprogressive film i 1280x720 med 3,5Mbps....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eOptager 30-billedprogressive film i 1280x720 med 3,5Mbps."
+        },
+        {
+          "category": "video_size",
+          "offset": 258912,
+          "text": "1920x1080",
+          "context": " film i 1280x720 med 3,5Mbps....[ù\u0004\u001eOptager 60-billedprogressive film i 1920x1080 med 28Mbps....\\ù\u0004\u001eKun smart zoom..]ù\u0004\u001eîAF-system....^ù\u0004\u001e1280x720 30p "
+        },
+        {
+          "category": "video_size",
+          "offset": 259040,
+          "text": "1920x1080",
+          "context": "stem....^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eOptager 25-billedprogressive film i 1920x1080 med 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eAnvender kun smart zoom.....b"
+        },
+        {
+          "category": "video_size",
+          "offset": 259124,
+          "text": "1920x1080",
+          "context": "d 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eAnvender kun smart zoom.....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eKontrast-AF.dù\u0004\u001eForhindrer lukkeren i at Ã¥bne, nÃ¥r huko"
+        },
+        {
+          "category": "video_size",
+          "offset": 259240,
+          "text": "1920x1080",
+          "context": "indrer lukkeren i at Ã¥bne, nÃ¥r hukommelseskortet ikke er isat.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eKan ikke Ã¥bne lukkeren,\\nda hukom"
+        },
+        {
+          "category": "video_size",
+          "offset": 259264,
+          "text": "1920x1080",
+          "context": "ne, nÃ¥r hukommelseskortet ikke er isat.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eKan ikke Ã¥bne lukkeren,\\nda hukommelseskortet\\nikke er isa"
+        },
+        {
+          "category": "video_size",
+          "offset": 259468,
+          "text": "1920x1080",
+          "context": "ommelseskortet ikke er isat.....iù\u0004\u001eOptager 30-billedprogressive film i 1920x1080 med 16Mbps....jù\u0004\u001eOptager 50-billedprogressive film i 1920x1080 med 28M"
+        },
+        {
+          "category": "video_size",
+          "offset": 259532,
+          "text": "1920x1080",
+          "context": " film i 1920x1080 med 16Mbps....jù\u0004\u001eOptager 50-billedprogressive film i 1920x1080 med 28Mbps....kù\u0004\u001eTillader, at lukkeren Ã¥bnes, nÃ¥r hukommelseskortet "
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_dutch.uxc",
+      "size": 290444,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 274416,
+          "text": "1920x1080",
+          "context": "Xù\u0004\u001eNeemt 25 frame-progressive films van 1280x720 op in 3,5Mbps.....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eNeemt 30 frame-progressive films van 1280x720 op in 3,5Mb"
+        },
+        {
+          "category": "video_size",
+          "offset": 274545,
+          "text": "1920x1080",
+          "context": "van 1280x720 op in 3,5Mbps.....[ù\u0004\u001eNeemt 60 frame-progressive films van 1920x1080 op in 28Mbps.....\\ù\u0004\u001eEnkel smartzoom.]ù\u0004\u001eîAF-systeem...^ù\u0004\u001e1280x720 3"
+        },
+        {
+          "category": "video_size",
+          "offset": 274677,
+          "text": "1920x1080",
+          "context": "teem...^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eNeemt 25 frame-progressive films van 1920x1080 op in 16Mbps.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eGebruikt enkel smartzoom.."
+        },
+        {
+          "category": "video_size",
+          "offset": 274764,
+          "text": "1920x1080",
+          "context": " 16Mbps.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eGebruikt enkel smartzoom....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eContrast-AF.dù\u0004\u001eLaat sluiter niet opengaan als geheugenka"
+        },
+        {
+          "category": "video_size",
+          "offset": 274872,
+          "text": "1920x1080",
+          "context": "dù\u0004\u001eLaat sluiter niet opengaan als geheugenkaart niet is geplaatst..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eKan de sluiter niet openen aangez"
+        },
+        {
+          "category": "video_size",
+          "offset": 274896,
+          "text": "1920x1080",
+          "context": "engaan als geheugenkaart niet is geplaatst..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eKan de sluiter niet openen aangezien de\\ngeheugenkaart nie"
+        },
+        {
+          "category": "video_size",
+          "offset": 275109,
+          "text": "1920x1080",
+          "context": "ugenkaart niet is geplaatst....iù\u0004\u001eNeemt 30 frame-progressive films van 1920x1080 op in 16Mbps.....jù\u0004\u001eNeemt 50 frame-progressive films van 1920x1080 op "
+        },
+        {
+          "category": "video_size",
+          "offset": 275177,
+          "text": "1920x1080",
+          "context": "van 1920x1080 op in 16Mbps.....jù\u0004\u001eNeemt 50 frame-progressive films van 1920x1080 op in 28Mbps.....kù\u0004\u001eLaat sluiter toe open te gaan als geheugenkaart ni"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_english.uxc",
+      "size": 260604,
+      "hits": [
+        {
+          "category": "deep_color",
+          "offset": 74026,
+          "text": "deep color",
+          "context": "ansparent highlights.\\nFor expressing glistening light. ...²è\u0004\u001eRecreates deep colors.\\nFor expression with weight such as depth and presence. ..³è\u0004\u001eRecreate"
+        },
+        {
+          "category": "deep_color",
+          "offset": 216584,
+          "text": "Color Depth",
+          "context": "Records 100 frame progressive movies....Ãö\u0004\u001eR...Äö\u0004\u001eM...Åö\u0004\u001eCounter.Æö\u0004\u001eColor Depth.Çö\u0004\u001eG...Èö\u0004\u001eB...Éö\u0004\u001ePoint...Êö\u0004\u001eRec Run.Ëö\u0004\u001eExp. Comp. Button...Ìö\u0004\u001eISO"
+        },
+        {
+          "category": "video_size",
+          "offset": 246076,
+          "text": "1920x1080",
+          "context": "....Xù\u0004\u001eRecords 25 frame progressive movies of 1280x720 in 3.5Mbps..Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eRecords 30 frame progressive movies of 1280x720 in 3.5Mbp"
+        },
+        {
+          "category": "video_size",
+          "offset": 246203,
+          "text": "1920x1080",
+          "context": "vies of 1280x720 in 3.5Mbps..[ù\u0004\u001eRecords 60 frame progressive movies of 1920x1080 in 28Mbps..\\ù\u0004\u001eSmart zoom only.]ù\u0004\u001eîAF System....^ù\u0004\u001e1280x720 30p 3.5"
+        },
+        {
+          "category": "video_size",
+          "offset": 246331,
+          "text": "1920x1080",
+          "context": "m....^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eRecords 25 frame progressive movies of 1920x1080 in 16Mbps..`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eOnly uses smart zoom....bù\u0004\u001e1920"
+        },
+        {
+          "category": "video_size",
+          "offset": 246408,
+          "text": "1920x1080",
+          "context": "1080 in 16Mbps..`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eOnly uses smart zoom....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eContrast AF.dù\u0004\u001ePrevents the shutter from opening when th"
+        },
+        {
+          "category": "video_size",
+          "offset": 246524,
+          "text": "1920x1080",
+          "context": "ents the shutter from opening when the memory card is not inserted..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eCannot open the shutter since the"
+        },
+        {
+          "category": "video_size",
+          "offset": 246548,
+          "text": "1920x1080",
+          "context": "ening when the memory card is not inserted..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eCannot open the shutter since the\\nmemory card is not inse"
+        },
+        {
+          "category": "video_size",
+          "offset": 246755,
+          "text": "1920x1080",
+          "context": "memory card is not inserted..iù\u0004\u001eRecords 30 frame progressive movies of 1920x1080 in 16Mbps..jù\u0004\u001eRecords 50 frame progressive movies of 1920x1080 in 28Mb"
+        },
+        {
+          "category": "video_size",
+          "offset": 246819,
+          "text": "1920x1080",
+          "context": "vies of 1920x1080 in 16Mbps..jù\u0004\u001eRecords 50 frame progressive movies of 1920x1080 in 28Mbps..kù\u0004\u001eAllows the shutter to open when the memory card is not i"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_finnish.uxc",
+      "size": 272504,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 257500,
+          "text": "1920x1080",
+          "context": "Xù\u0004\u001eTallentaa 25 kuvan lomittamattomia 1280x720-videoita 3,5Mbps....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eTallentaa 30 kuvan lomittamattomia 1280x720-videoita 3,5M"
+        },
+        {
+          "category": "video_size",
+          "offset": 257627,
+          "text": "1920x1080",
+          "context": "mia 1280x720-videoita 3,5Mbps....[ù\u0004\u001eTallentaa 60 kuvan lomittamattomia 1920x1080-videoita 28Mbps....\\ù\u0004\u001eVain Ã¤lykÃ¤s zoom..]ù\u0004\u001eîAF-jÃ¤rjestelmÃ¤.^ù\u0004\u001e"
+        },
+        {
+          "category": "video_size",
+          "offset": 257767,
+          "text": "1920x1080",
+          "context": "estelmÃ¤.^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eTallentaa 25 kuvan lomittamattomia 1920x1080-videoita 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eKÃ¤yttÃ¤Ã¤ vain Ã¤lykÃ¤s"
+        },
+        {
+          "category": "video_size",
+          "offset": 257864,
+          "text": "1920x1080",
+          "context": "....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eKÃ¤yttÃ¤Ã¤ vain Ã¤lykÃ¤stÃ¤ zoomia..bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eKontrasti-AF....dù\u0004\u001eEstÃ¤Ã¤ suljinta avautumasta, kun mui"
+        },
+        {
+          "category": "video_size",
+          "offset": 257980,
+          "text": "1920x1080",
+          "context": "EstÃ¤Ã¤ suljinta avautumasta, kun muistikorttia ei ole asetettu.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eSuljinta ei voi avata, koska muis"
+        },
+        {
+          "category": "video_size",
+          "offset": 258004,
+          "text": "1920x1080",
+          "context": "asta, kun muistikorttia ei ole asetettu.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eSuljinta ei voi avata, koska muistikorttia\\nei ole asetett"
+        },
+        {
+          "category": "video_size",
+          "offset": 258203,
+          "text": "1920x1080",
+          "context": " muistikorttia ei ole asetettu...iù\u0004\u001eTallentaa 30 kuvan lomittamattomia 1920x1080-videoita 16Mbps....jù\u0004\u001eTallentaa 50 kuvan lomittamattomia 1920x1080-vid"
+        },
+        {
+          "category": "video_size",
+          "offset": 258271,
+          "text": "1920x1080",
+          "context": "mia 1920x1080-videoita 16Mbps....jù\u0004\u001eTallentaa 50 kuvan lomittamattomia 1920x1080-videoita 28Mbps....kù\u0004\u001eSallii sulkimen avautua, kun muistikorttia ei ol"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_french.uxc",
+      "size": 314212,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 296628,
+          "text": "1920x1080",
+          "context": "re des films de 1280x720 avec 25 images progressives Ã  3,5Mbps.....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eEnregistre des films de 1280x720 avec 30 images progressi"
+        },
+        {
+          "category": "video_size",
+          "offset": 296756,
+          "text": "1920x1080",
+          "context": " avec 30 images progressives Ã  3,5Mbps.....[ù\u0004\u001eEnregistre des films de 1920x1080 avec 60 images progressives Ã  28Mbps.....\\ù\u0004\u001eZoom intell. uniqmnt....]"
+        },
+        {
+          "category": "video_size",
+          "offset": 296908,
+          "text": "1920x1080",
+          "context": "]ù\u0004\u001eîSystÃ¨me AF..^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eEnregistre des films de 1920x1080 avec 25 images progressives Ã  16Mbps.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eU"
+        },
+        {
+          "category": "video_size",
+          "offset": 297032,
+          "text": "1920x1080",
+          "context": "`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUtilise uniquement le zoom intelligent..bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eContraste AF....dù\u0004\u001eEmpÃªche l'ouverture de l'obturateur "
+        },
+        {
+          "category": "video_size",
+          "offset": 297164,
+          "text": "1920x1080",
+          "context": "ture de l'obturateur quand aucune carte mÃ©moire n'est insÃ©rÃ©e....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eImpossible d'ouvrir l'obturateur "
+        },
+        {
+          "category": "video_size",
+          "offset": 297188,
+          "text": "1920x1080",
+          "context": "nd aucune carte mÃ©moire n'est insÃ©rÃ©e....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eImpossible d'ouvrir l'obturateur dÃ¨s lors\\nqu'aucune cart"
+        },
+        {
+          "category": "video_size",
+          "offset": 297424,
+          "text": "1920x1080",
+          "context": " si aucune carte mÃ©moire n'est insÃ©rÃ©e...iù\u0004\u001eEnregistre des films de 1920x1080 avec 30 images progressives Ã  16Mbps.....jù\u0004\u001eEnregistre des films de 1"
+        },
+        {
+          "category": "video_size",
+          "offset": 297504,
+          "text": "1920x1080",
+          "context": "0 avec 30 images progressives Ã  16Mbps.....jù\u0004\u001eEnregistre des films de 1920x1080 avec 50 images progressives Ã  28Mbps.....kù\u0004\u001ePermet l'ouverture de l'o"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_german.uxc",
+      "size": 298432,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 282128,
+          "text": "1920x1080",
+          "context": " Filmen im progressiven 1280x720-Format mit 25 Bildern in 3,5Mbps...Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eAufnahme von Filmen im progressiven 1280x720-Format mit 3"
+        },
+        {
+          "category": "video_size",
+          "offset": 282272,
+          "text": "1920x1080",
+          "context": "mat mit 30 Bildern in 3,5Mbps...[ù\u0004\u001eAufnahme von Filmen im progressiven 1920x1080-Format mit 60 Bildern in 28Mbps...\\ù\u0004\u001eNur Smart-Zoom..]ù\u0004\u001eîAF-System."
+        },
+        {
+          "category": "video_size",
+          "offset": 282420,
+          "text": "1920x1080",
+          "context": "stem....^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eAufnahme von Filmen im progressiven 1920x1080-Format mit 25 Bildern in 16Mbps...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eNur Smart"
+        },
+        {
+          "category": "video_size",
+          "offset": 282524,
+          "text": "1920x1080",
+          "context": "in 16Mbps...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eNur Smart-Zoom verwenden....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eKontrast-AF.dù\u0004\u001eVerschluss kann nicht geÃ¶ffnet werden, w"
+        },
+        {
+          "category": "video_size",
+          "offset": 282652,
+          "text": "1920x1080",
+          "context": "nicht geÃ¶ffnet werden, wenn keine Speicherkarte eingesteckt ist....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eVerschluss kann nicht geÃ¶ffnet w"
+        },
+        {
+          "category": "video_size",
+          "offset": 282676,
+          "text": "1920x1080",
+          "context": "wenn keine Speicherkarte eingesteckt ist....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eVerschluss kann nicht geÃ¶ffnet werden,\\nda keine Speicher"
+        },
+        {
+          "category": "video_size",
+          "offset": 282916,
+          "text": "1920x1080",
+          "context": " Speicherkarte eingesteckt ist..iù\u0004\u001eAufnahme von Filmen im progressiven 1920x1080-Format mit 30 Bildern in 16Mbps...jù\u0004\u001eAufnahme von Filmen im progressiv"
+        },
+        {
+          "category": "video_size",
+          "offset": 283000,
+          "text": "1920x1080",
+          "context": "rmat mit 30 Bildern in 16Mbps...jù\u0004\u001eAufnahme von Filmen im progressiven 1920x1080-Format mit 50 Bildern in 28Mbps...kù\u0004\u001eVerschluss kann geÃ¶ffnet werden,"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_greek.uxc",
+      "size": 493252,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 466368,
+          "text": "1920x1080",
+          "context": "Î½Î¯ÎµÏ 25 ÎºÎ±ÏÎ­ Î¼Îµ Î±Î½Î¬Î»ÏÏÎ· 1280x720 ÏÏÎ± 3,5Mbps....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eÎÎ³Î³ÏÎ¬ÏÎµÎ¹ ÏÏÎ¿Î¿Î´ÎµÏÏÎ¹ÎºÎ­Ï ÏÎ±Î¹Î½Î¯ÎµÏ "
+        },
+        {
+          "category": "video_size",
+          "offset": 466601,
+          "text": "1920x1080",
+          "context": "ÏÏÎ¿Î¿Î´ÎµÏÏÎ¹ÎºÎ­Ï ÏÎ±Î¹Î½Î¯ÎµÏ 60 ÎºÎ±ÏÎ­ Î¼Îµ Î±Î½Î¬Î»ÏÏÎ· 1920x1080 ÏÏÎ± 28Mbps....\\ù\u0004\u001eÎÏÎ½Î¿ Î­Î¾ÏÏÎ½Î¿ Î¶Î¿ÏÎ¼..]ù\u0004\u001eîÎ£ÏÏÏÎ·Î"
+        },
+        {
+          "category": "video_size",
+          "offset": 466809,
+          "text": "1920x1080",
+          "context": "ÏÏÎ¿Î¿Î´ÎµÏÏÎ¹ÎºÎ­Ï ÏÎ±Î¹Î½Î¯ÎµÏ 25 ÎºÎ±ÏÎ­ Î¼Îµ Î±Î½Î¬Î»ÏÏÎ· 1920x1080 ÏÏÎ± 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eÎ§ÏÎ·ÏÎ¹Î¼Î¿ÏÎ¿Î¹ÎµÎ¯ Î"
+        },
+        {
+          "category": "video_size",
+          "offset": 466932,
+          "text": "1920x1080",
+          "context": "aù\u0004\u001eÎ§ÏÎ·ÏÎ¹Î¼Î¿ÏÎ¿Î¹ÎµÎ¯ Î¼ÏÎ½Î¿ ÏÎ¿ Î­Î¾ÏÏÎ½Î¿ Î¶Î¿ÏÎ¼....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eAF Î±Î½ÏÎ¯Î¸ÎµÏÎ·Ï...dù\u0004\u001eÎÎ¼ÏÎ¿Î´Î¯Î¶ÎµÎ¹ ÏÎ¿ ÎºÎ»Î"
+        },
+        {
+          "category": "video_size",
+          "offset": 467132,
+          "text": "1920x1080",
+          "context": "Î±Î½ Î´ÎµÎ½ Î­ÏÎµÎ¹ ÎµÎ¹ÏÎ±ÏÎ¸ÎµÎ¯ Î· ÎºÎ¬ÏÏÎ± Î¼Î½Î®Î¼Î·Ï...eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eÎ¤Î¿ ÎºÎ»ÎµÎ¯ÏÏÏÎ¿ Î´ÎµÎ½ Î¼Ï"
+        },
+        {
+          "category": "video_size",
+          "offset": 467156,
+          "text": "1920x1080",
+          "context": "Î¹ÏÎ±ÏÎ¸ÎµÎ¯ Î· ÎºÎ¬ÏÏÎ± Î¼Î½Î®Î¼Î·Ï...eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eÎ¤Î¿ ÎºÎ»ÎµÎ¯ÏÏÏÎ¿ Î´ÎµÎ½ Î¼ÏÎ¿ÏÎµÎ¯ Î½Î± Î±Î½Î¿Î¯Î¾"
+        },
+        {
+          "category": "video_size",
+          "offset": 467561,
+          "text": "1920x1080",
+          "context": "ÏÏÎ¿Î¿Î´ÎµÏÏÎ¹ÎºÎ­Ï ÏÎ±Î¹Î½Î¯ÎµÏ 30 ÎºÎ±ÏÎ­ Î¼Îµ Î±Î½Î¬Î»ÏÏÎ· 1920x1080 ÏÏÎ± 16Mbps....jù\u0004\u001eÎÎ³Î³ÏÎ¬ÏÎµÎ¹ ÏÏÎ¿Î¿Î´ÎµÏÏÎ¹ÎºÎ­Ï ÏÎ±Î¹Î½"
+        },
+        {
+          "category": "video_size",
+          "offset": 467681,
+          "text": "1920x1080",
+          "context": "ÏÏÎ¿Î¿Î´ÎµÏÏÎ¹ÎºÎ­Ï ÏÎ±Î¹Î½Î¯ÎµÏ 50 ÎºÎ±ÏÎ­ Î¼Îµ Î±Î½Î¬Î»ÏÏÎ· 1920x1080 ÏÏÎ± 28Mbps....kù\u0004\u001eÎÏÎ¹ÏÏÎ­ÏÎµÎ¹ ÏÏÎ¿ ÎºÎ»ÎµÎ¯ÏÏÏÎ¿ Î½Î± Î±"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_hindi.uxc",
+      "size": 610528,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 577848,
+          "text": "1920x1080",
+          "context": "¶à¥à¤² à¤®à¥à¤µà¥ à¤°à¤¿à¤à¥à¤°à¥à¤¡ à¤à¤°à¤¤à¤¾ à¤¹à¥à¥¤...Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001e3,5Mbps à¤®à¥à¤ 1280x720 à¤à¥ 30 à¤«à¤¼à¥à¤°à¥à¤® à"
+        },
+        {
+          "category": "video_size",
+          "offset": 578037,
+          "text": "1920x1080",
+          "context": "à¥ à¤°à¤¿à¤à¥à¤°à¥à¤¡ à¤à¤°à¤¤à¤¾ à¤¹à¥à¥¤...[ù\u0004\u001e28Mbps à¤®à¥à¤ 1920x1080 à¤à¥ 60 à¤«à¤¼à¥à¤°à¥à¤® à¤ªà¥à¤°à¤à¤¤à¤¿à¤¶à¥à¤² à¤®à¥à¤µà¥ à"
+        },
+        {
+          "category": "video_size",
+          "offset": 578293,
+          "text": "1920x1080",
+          "context": "AF à¤¸à¤¿à¤¸à¥à¤à¤®....^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001e16Mbps à¤®à¥à¤ 1920x1080 à¤à¥ 25 à¤«à¤¼à¥à¤°à¥à¤® à¤ªà¥à¤°à¤à¤¤à¤¿à¤¶à¥à¤² à¤®à¥à¤µà¥ à"
+        },
+        {
+          "category": "video_size",
+          "offset": 578548,
+          "text": "1920x1080",
+          "context": "à¥à¤ à¤à¤¼à¥à¤® à¤à¤¾ à¤à¤ªà¤¯à¥à¤ à¤à¤°à¤¤à¤¾ à¤¹à¥à¥¤...bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eà¤à¤à¤à¥à¤°à¤¾à¤¸à¥à¤ AF..dù\u0004\u001eà¤¸à¥à¤®à¥à¤¤à¤¿ à¤"
+        },
+        {
+          "category": "video_size",
+          "offset": 578752,
+          "text": "1920x1080",
+          "context": " à¤ªà¤° à¤¶à¤à¤° à¤à¥à¤²à¤¨à¥ à¤¸à¥ à¤°à¥à¤à¤¤à¤¾ à¤¹à¥à¥¤.eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eà¤¸à¥à¤®à¥à¤¤à¤¿ à¤à¤¾à¤°à¥à¤"
+        },
+        {
+          "category": "video_size",
+          "offset": 578776,
+          "text": "1920x1080",
+          "context": "à¤²à¤¨à¥ à¤¸à¥ à¤°à¥à¤à¤¤à¤¾ à¤¹à¥à¥¤.eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eà¤¸à¥à¤®à¥à¤¤à¤¿ à¤à¤¾à¤°à¥à¤¡ à¤¨ à¤¡à¤¾à¤²à¥ à¤à¤"
+        },
+        {
+          "category": "video_size",
+          "offset": 579153,
+          "text": "1920x1080",
+          "context": "ªà¤° à¤¶à¤à¤° à¤à¥à¤² à¤¸à¤à¤¤à¤¾ à¤¹à¥à¥¤....iù\u0004\u001e16Mbps à¤®à¥à¤ 1920x1080 à¤à¥ 30 à¤«à¤¼à¥à¤°à¥à¤® à¤ªà¥à¤°à¤à¤¤à¤¿à¤¶à¥à¤² à¤®à¥à¤µà¥ à"
+        },
+        {
+          "category": "video_size",
+          "offset": 579301,
+          "text": "1920x1080",
+          "context": "à¥ à¤°à¤¿à¤à¥à¤°à¥à¤¡ à¤à¤°à¤¤à¤¾ à¤¹à¥à¥¤...jù\u0004\u001e28Mbps à¤®à¥à¤ 1920x1080 à¤à¥ 50 à¤«à¤¼à¥à¤°à¥à¤® à¤ªà¥à¤°à¤à¤¤à¤¿à¤¶à¥à¤² à¤®à¥à¤µà¥ à"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_hungarian.uxc",
+      "size": 308384,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 291644,
+          "text": "1920x1080",
+          "context": "280x720 progresszÃ­v mozgÃ³kÃ©pet rÃ¶gzÃ­t 3,5Mbps sebessÃ©ggel.....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001e30 kÃ©pkockÃ¡s 1280x720 progresszÃ­v mozgÃ³kÃ©pet rÃ¶gzÃ­"
+        },
+        {
+          "category": "video_size",
+          "offset": 291771,
+          "text": "1920x1080",
+          "context": "szÃ­v mozgÃ³kÃ©pet rÃ¶gzÃ­t 3,5Mbps sebessÃ©ggel.....[ù\u0004\u001e60 kÃ©pkockÃ¡s 1920x1080 progresszÃ­v mozgÃ³kÃ©pet rÃ¶gzÃ­t 28Mbps sebessÃ©ggel.....\\ù\u0004\u001eCsak sma"
+        },
+        {
+          "category": "video_size",
+          "offset": 291923,
+          "text": "1920x1080",
+          "context": "art zoom.]ù\u0004\u001eîAF rendszer..^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001e25 kÃ©pkockÃ¡s 1920x1080 progresszÃ­v mozgÃ³kÃ©pet rÃ¶gzÃ­t 16Mbps sebessÃ©ggel.....`ù\u0004\u001e1280x720"
+        },
+        {
+          "category": "video_size",
+          "offset": 292052,
+          "text": "1920x1080",
+          "context": "sÃ©ggel.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eCsak smart zoomot hasznÃ¡l..bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eKontraszt AF....dù\u0004\u001eA zÃ¡r nem nyÃ­lik, ha nincs behelyez"
+        },
+        {
+          "category": "video_size",
+          "offset": 292160,
+          "text": "1920x1080",
+          "context": "....dù\u0004\u001eA zÃ¡r nem nyÃ­lik, ha nincs behelyezve a memÃ³riakÃ¡rtya...eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNem nyithatÃ³ a zÃ¡r, mivel nincs"
+        },
+        {
+          "category": "video_size",
+          "offset": 292184,
+          "text": "1920x1080",
+          "context": "ik, ha nincs behelyezve a memÃ³riakÃ¡rtya...eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNem nyithatÃ³ a zÃ¡r, mivel nincs\\nbehelyezve a memÃ³riakÃ"
+        },
+        {
+          "category": "video_size",
+          "offset": 292379,
+          "text": "1920x1080",
+          "context": "jon-e a zÃ¡r, ha nincs behelyezve a memÃ³riakÃ¡rtya..iù\u0004\u001e30 kÃ©pkockÃ¡s 1920x1080 progresszÃ­v mozgÃ³kÃ©pet rÃ¶gzÃ­t 16Mbps sebessÃ©ggel.....jù\u0004\u001e50 kÃ©pk"
+        },
+        {
+          "category": "video_size",
+          "offset": 292467,
+          "text": "1920x1080",
+          "context": "sszÃ­v mozgÃ³kÃ©pet rÃ¶gzÃ­t 16Mbps sebessÃ©ggel.....jù\u0004\u001e50 kÃ©pkockÃ¡s 1920x1080 progresszÃ­v mozgÃ³kÃ©pet rÃ¶gzÃ­t 28Mbps sebessÃ©ggel.....kù\u0004\u001eA zÃ¡r n"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_indonesia.uxc",
+      "size": 250704,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 235656,
+          "text": "1920x1080",
+          "context": "put 4K..Xù\u0004\u001eMerekam 25 bingkai film progresif 1280x720 di 3,5Mbps...Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eMerekam 30 bingkai film progresif 1280x720 di 3,5Mbps...["
+        },
+        {
+          "category": "video_size",
+          "offset": 235774,
+          "text": "1920x1080",
+          "context": "m progresif 1280x720 di 3,5Mbps...[ù\u0004\u001eMerekam 60 bingkai film progresif 1920x1080 di 28Mbps...\\ù\u0004\u001eHanya smart zoom....]ù\u0004\u001eîSistem AF....^ù\u0004\u001e1280x720 30"
+        },
+        {
+          "category": "video_size",
+          "offset": 235902,
+          "text": "1920x1080",
+          "context": "tem AF....^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eMerekam 25 bingkai film progresif 1920x1080 di 16Mbps...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eHanya menggunakan smart zoom..."
+        },
+        {
+          "category": "video_size",
+          "offset": 235988,
+          "text": "1920x1080",
+          "context": "6Mbps...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eHanya menggunakan smart zoom....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eAF Kontras..dù\u0004\u001eMencegah rana terbuka ketika kartu memori"
+        },
+        {
+          "category": "video_size",
+          "offset": 236092,
+          "text": "1920x1080",
+          "context": "as..dù\u0004\u001eMencegah rana terbuka ketika kartu memori tidak dimasukkan..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eTidak dapat membuka rana karena k"
+        },
+        {
+          "category": "video_size",
+          "offset": 236116,
+          "text": "1920x1080",
+          "context": "rbuka ketika kartu memori tidak dimasukkan..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eTidak dapat membuka rana karena kartu\\nmemori tidak dimasu"
+        },
+        {
+          "category": "video_size",
+          "offset": 236330,
+          "text": "1920x1080",
+          "context": "a kartu memori tidak dimasukkan...iù\u0004\u001eMerekam 30 bingkai film progresif 1920x1080 di 16Mbps...jù\u0004\u001eMerekam 50 bingkai film progresif 1920x1080 di 28Mbps.."
+        },
+        {
+          "category": "video_size",
+          "offset": 236390,
+          "text": "1920x1080",
+          "context": "m progresif 1920x1080 di 16Mbps...jù\u0004\u001eMerekam 50 bingkai film progresif 1920x1080 di 28Mbps...kù\u0004\u001eMemperbolehkan rana untuk dibuka ketika kartu memori ti"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_italian.uxc",
+      "size": 311408,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 294256,
+          "text": "1920x1080",
+          "context": "stra filmati progressivi di 1280x720 a 25 fotogrammi in 3,5Mbps.....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eRegistra filmati progressivi di 1280x720 a 30 fotogrammi "
+        },
+        {
+          "category": "video_size",
+          "offset": 294388,
+          "text": "1920x1080",
+          "context": "x720 a 30 fotogrammi in 3,5Mbps.....[ù\u0004\u001eRegistra filmati progressivi di 1920x1080 a 60 fotogrammi in 28Mbps.....\\ù\u0004\u001eSolo zoom smart.]ù\u0004\u001eîSistema AF...^"
+        },
+        {
+          "category": "video_size",
+          "offset": 294528,
+          "text": "1920x1080",
+          "context": "istema AF...^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eRegistra filmati progressivi di 1920x1080 a 25 fotogrammi in 16Mbps.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUsa solo lo z"
+        },
+        {
+          "category": "video_size",
+          "offset": 294624,
+          "text": "1920x1080",
+          "context": "i in 16Mbps.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUsa solo lo zoom smart..bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eContrasto AF....dù\u0004\u001eImpedisce l'apertura dell'otturatore "
+        },
+        {
+          "category": "video_size",
+          "offset": 294756,
+          "text": "1920x1080",
+          "context": "tura dell'otturatore quando la scheda di memoria non Ã¨ inserita....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eImpossibile aprire l'otturatore e"
+        },
+        {
+          "category": "video_size",
+          "offset": 294780,
+          "text": "1920x1080",
+          "context": "ndo la scheda di memoria non Ã¨ inserita....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eImpossibile aprire l'otturatore essendo\\nche la scheda di "
+        },
+        {
+          "category": "video_size",
+          "offset": 295020,
+          "text": "1920x1080",
+          "context": "Ã¨ inserita la scheda di memoria....iù\u0004\u001eRegistra filmati progressivi di 1920x1080 a 30 fotogrammi in 16Mbps.....jù\u0004\u001eRegistra filmati progressivi di 1920x"
+        },
+        {
+          "category": "video_size",
+          "offset": 295096,
+          "text": "1920x1080",
+          "context": "x1080 a 30 fotogrammi in 16Mbps.....jù\u0004\u001eRegistra filmati progressivi di 1920x1080 a 50 fotogrammi in 28Mbps.....kù\u0004\u001eConsente l'apertura dell'otturatore q"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_japanese.uxc",
+      "size": 334452,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 316208,
+          "text": "1920x1080",
+          "context": "5ãã¬ã¼ã ã»ãã­ã°ã¬ãã·ãã3.5Mbpsã§è¨é²ãã¾ã...Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001e1280x720ã®30ãã¬ã¼ã ã»ãã­ã°ã¬ãã·ãã3.5Mb"
+        },
+        {
+          "category": "video_size",
+          "offset": 316316,
+          "text": "1920x1080",
+          "context": "0ãã¬ã¼ã ã»ãã­ã°ã¬ãã·ãã3.5Mbpsã§è¨é²ãã¾ã...[ù\u0004\u001e1920x1080ã®60ãã¬ã¼ã ã»ãã­ã°ã¬ãã·ãã28Mbpsã§è¨é²ãã¾ã...\\"
+        },
+        {
+          "category": "video_size",
+          "offset": 316480,
+          "text": "1920x1080",
+          "context": "¼ããºã¼ã ã®ã¿.]ù\u0004\u001eîAFã·ã¹ãã ...^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001e1920x1080ã®25ãã¬ã¼ã ã»ãã­ã°ã¬ãã·ãã16Mbpsã§è¨é²ãã¾ã...`"
+        },
+        {
+          "category": "video_size",
+          "offset": 316636,
+          "text": "1920x1080",
+          "context": "1280x720 25p 3.5M...aù\u0004\u001eã¹ãã¼ããºã¼ã ã®ã¿ä½¿ç¨ãã¾ã..bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eã³ã³ãã©ã¹ãAF....dù\u0004\u001eã¡ã¢ãªã¼ã«ã¼ããå¥ã"
+        },
+        {
+          "category": "video_size",
+          "offset": 316800,
+          "text": "1920x1080",
+          "context": "ç¶æã§ã¯ãã·ã£ãã¿ã¼ãåããªãããã«ãã¾ã...eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eã¡ã¢ãªã¼ã«ã¼ããå¥ã£ã¦"
+        },
+        {
+          "category": "video_size",
+          "offset": 316824,
+          "text": "1920x1080",
+          "context": "ã¿ã¼ãåããªãããã«ãã¾ã...eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eã¡ã¢ãªã¼ã«ã¼ããå¥ã£ã¦ããªãã®ã§ \\nã·ã£ã"
+        },
+        {
+          "category": "video_size",
+          "offset": 317052,
+          "text": "1920x1080",
+          "context": "¶æã§ãã·ã£ãã¿ã¼ãåãããã©ãããè¨­å®ãã¾ã.iù\u0004\u001e1920x1080ã®30ãã¬ã¼ã ã»ãã­ã°ã¬ãã·ãã16Mbpsã§è¨é²ãã¾ã...j"
+        },
+        {
+          "category": "video_size",
+          "offset": 317136,
+          "text": "1920x1080",
+          "context": "30ãã¬ã¼ã ã»ãã­ã°ã¬ãã·ãã16Mbpsã§è¨é²ãã¾ã...jù\u0004\u001e1920x1080ã®50ãã¬ã¼ã ã»ãã­ã°ã¬ãã·ãã28Mbpsã§è¨é²ãã¾ã...k"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_korean.uxc",
+      "size": 312852,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 295620,
+          "text": "1920x1080",
+          "context": "20ë¡ 25íë ì íë¡ê·¸ë ìë¸ ëììì ì´¬ìí©ëë¤...Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001e3.5Mbpsìì 1280x720ë¡ 30íë ì íë¡ê·¸ë ìë¸ "
+        },
+        {
+          "category": "video_size",
+          "offset": 295749,
+          "text": "1920x1080",
+          "context": "ì íë¡ê·¸ë ìë¸ ëììì ì´¬ìí©ëë¤...[ù\u0004\u001e28Mbpsìì 1920x1080ë¡ 60íë ì íë¡ê·¸ë ìë¸ ëììì ì´¬ìí©ëë¤...\\ù\u0004\u001eì"
+        },
+        {
+          "category": "video_size",
+          "offset": 295913,
+          "text": "1920x1080",
+          "context": " ì ì©....]ù\u0004\u001eîAF ìì¤í.^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001e16Mbpsìì 1920x1080ë¡ 25íë ì íë¡ê·¸ë ìë¸ ëììì ì´¬ìí©ëë¤...`ù\u0004\u001e12"
+        },
+        {
+          "category": "video_size",
+          "offset": 296056,
+          "text": "1920x1080",
+          "context": "¤...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eì¤ë§í¸ ì¤ë§ ì¬ì©í©ëë¤....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eì½í¸ë¼ì¤í¸ AF..dù\u0004\u001eë©ëª¨ë¦¬ ì¹´ëê° ì½ìëì§ "
+        },
+        {
+          "category": "video_size",
+          "offset": 296180,
+          "text": "1920x1080",
+          "context": "ª¨ë¦¬ ì¹´ëê° ì½ìëì§ ìì ê²½ì° ìí° ì´ë¦¼ ë°©ì§.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eë©ëª¨ë¦¬ ì¹´ëê° ì½ìëì§ "
+        },
+        {
+          "category": "video_size",
+          "offset": 296204,
+          "text": "1920x1080",
+          "context": "ì§ ìì ê²½ì° ìí° ì´ë¦¼ ë°©ì§.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eë©ëª¨ë¦¬ ì¹´ëê° ì½ìëì§ ììê¸° ëë¬¸ì\\nìí"
+        },
+        {
+          "category": "video_size",
+          "offset": 296433,
+          "text": "1920x1080",
+          "context": "²½ì° ìí° ì´ë¦¼ ê°ë¥ ì¬ë¶ë¥¼ ì¤ì í©ëë¤...iù\u0004\u001e16Mbpsìì 1920x1080ë¡ 30íë ì íë¡ê·¸ë ìë¸ ëììì ì´¬ìí©ëë¤...jù\u0004\u001e28"
+        },
+        {
+          "category": "video_size",
+          "offset": 296525,
+          "text": "1920x1080",
+          "context": "ì íë¡ê·¸ë ìë¸ ëììì ì´¬ìí©ëë¤...jù\u0004\u001e28Mbpsìì 1920x1080ë¡ 50íë ì íë¡ê·¸ë ìë¸ ëììì ì´¬ìí©ëë¤...kù\u0004\u001eë©"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_malay.uxc",
+      "size": 272360,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 257584,
+          "text": "1920x1080",
+          "context": "4K..Xù\u0004\u001eMerakam 25 bingkai wayang progresif 1280x720 di 3.5Mbps.....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eMerakam 30 bingkai wayang progresif 1280x720 di 3.5Mbps.."
+        },
+        {
+          "category": "video_size",
+          "offset": 257708,
+          "text": "1920x1080",
+          "context": "ogresif 1280x720 di 3.5Mbps.....[ù\u0004\u001eMerakam 60 bingkai wayang progresif 1920x1080 di 28Mbps.....\\ù\u0004\u001eZum pintar sahaja...]ù\u0004\u001eîSistem AF....^ù\u0004\u001e1280x720 "
+        },
+        {
+          "category": "video_size",
+          "offset": 257840,
+          "text": "1920x1080",
+          "context": "m AF....^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eMerakam 25 bingkai wayang progresif 1920x1080 di 16Mbps.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eHanya menggunakan zum pintar."
+        },
+        {
+          "category": "video_size",
+          "offset": 257928,
+          "text": "1920x1080",
+          "context": "bps.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eHanya menggunakan zum pintar....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eKontras AF..dù\u0004\u001eMenghalang pengatup dari membuka bila kad"
+        },
+        {
+          "category": "video_size",
+          "offset": 258040,
+          "text": "1920x1080",
+          "context": "Menghalang pengatup dari membuka bila kad memori tidak dimasukkan...eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eTidak dapat buka pengatup\\nkerana "
+        },
+        {
+          "category": "video_size",
+          "offset": 258064,
+          "text": "1920x1080",
+          "context": " membuka bila kad memori tidak dimasukkan...eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eTidak dapat buka pengatup\\nkerana kad memori tidak dimasuk"
+        },
+        {
+          "category": "video_size",
+          "offset": 258268,
+          "text": "1920x1080",
+          "context": "la kad memori tidak dimasukkan..iù\u0004\u001eMerakam 30 bingkai wayang progresif 1920x1080 di 16Mbps.....jù\u0004\u001eMerakam 50 bingkai wayang progresif 1920x1080 di 28Mb"
+        },
+        {
+          "category": "video_size",
+          "offset": 258332,
+          "text": "1920x1080",
+          "context": "ogresif 1920x1080 di 16Mbps.....jù\u0004\u001eMerakam 50 bingkai wayang progresif 1920x1080 di 28Mbps.....kù\u0004\u001eMembolehkan pembukaan pengatup bila kad memori tidak "
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_norwegian.uxc",
+      "size": 268568,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 253720,
+          "text": "1920x1080",
+          "context": "Xù\u0004\u001eTar opp 25-bilders progressive filmer med 1280x720 i 3,5Mbps....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eTar opp 30-bilders progressive filmer med 1280x720 i 3,5M"
+        },
+        {
+          "category": "video_size",
+          "offset": 253854,
+          "text": "1920x1080",
+          "context": "med 1280x720 i 3,5Mbps....[ù\u0004\u001eTar opp 60-bilders progressive filmer med 1920x1080 i 28Mbps....\\ù\u0004\u001eKun smart zoom..]ù\u0004\u001eîAF-system....^ù\u0004\u001e1280x720 30p 3."
+        },
+        {
+          "category": "video_size",
+          "offset": 253986,
+          "text": "1920x1080",
+          "context": "..^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eTar opp 25-bilders progressive filmer med 1920x1080 i 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eBruker kun smart zoom...bù\u0004\u001e192"
+        },
+        {
+          "category": "video_size",
+          "offset": 254064,
+          "text": "1920x1080",
+          "context": "080 i 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eBruker kun smart zoom...bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eKontrast-AF.dù\u0004\u001eHindrer at lukkeren Ã¥pnes nÃ¥r det ikke "
+        },
+        {
+          "category": "video_size",
+          "offset": 254176,
+          "text": "1920x1080",
+          "context": "Hindrer at lukkeren Ã¥pnes nÃ¥r det ikke er satt i et minnekort.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eKan ikke Ã¥pne lukkeren,\\nsiden de"
+        },
+        {
+          "category": "video_size",
+          "offset": 254200,
+          "text": "1920x1080",
+          "context": "es nÃ¥r det ikke er satt i et minnekort.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eKan ikke Ã¥pne lukkeren,\\nsiden det ikke er satt i et minn"
+        },
+        {
+          "category": "video_size",
+          "offset": 254414,
+          "text": "1920x1080",
+          "context": "r satt i et minnekort.....iù\u0004\u001eTar opp 30-bilders progressive filmer med 1920x1080 i 16Mbps....jù\u0004\u001eTar opp 50-bilders progressive filmer med 1920x1080 i 2"
+        },
+        {
+          "category": "video_size",
+          "offset": 254482,
+          "text": "1920x1080",
+          "context": "med 1920x1080 i 16Mbps....jù\u0004\u001eTar opp 50-bilders progressive filmer med 1920x1080 i 28Mbps....kù\u0004\u001eTillater lukkeren Ã¥ Ã¥pnes nÃ¥r det ikke er satt i et "
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_persian.uxc",
+      "size": 429936,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 406087,
+          "text": "1920x1080",
+          "context": "Ø´ Ø±ÙÙØ¯Ù 1280x720 Ø±Ø§ Ø¯Ø± 3.5Mbps Ø¶Ø¨Ø· ÙÛ Ú©ÙØ¯.....Yù\u0004\u001eâª1920x1080 30p 16Mâ¬.Zù\u0004\u001eÙÛÙÙ ÙØ§Û 30 ÙØ±ÛÙ Ù¾ÛØ´ Ø±ÙÙØ¯Ù 1280x720 Ø"
+        },
+        {
+          "category": "video_size",
+          "offset": 406258,
+          "text": "1920x1080",
+          "context": "¶Ø¨Ø· ÙÛ Ú©ÙØ¯.....[ù\u0004\u001eÙÛÙÙ ÙØ§Û 60 ÙØ±ÛÙ Ù¾ÛØ´ Ø±ÙÙØ¯Ù 1920x1080 Ø±Ø§ Ø¯Ø± 28Mbps Ø¶Ø¨Ø· ÙÛ Ú©ÙØ¯.....\\ù\u0004\u001eØªÙÙØ§ Ø²ÙÙ ÙÙØ´ÙÙØ"
+        },
+        {
+          "category": "video_size",
+          "offset": 406446,
+          "text": "1920x1080",
+          "context": "ª1280x720 30p 3.5Mâ¬._ù\u0004\u001eÙÛÙÙ ÙØ§Û 25 ÙØ±ÛÙ Ù¾ÛØ´ Ø±ÙÙØ¯Ù 1920x1080 Ø±Ø§ Ø¯Ø± 16Mbps Ø¶Ø¨Ø· ÙÛ Ú©ÙØ¯.....`ù\u0004\u001eâª1280x720 25p 3.5Mâ¬.aù\u0004"
+        },
+        {
+          "category": "video_size",
+          "offset": 406599,
+          "text": "1920x1080",
+          "context": "\u001eØªÙÙØ§ Ø§Ø² Ø²ÙÙ ÙÙØ´ÙÙØ¯ Ø§Ø³ØªÙØ§Ø¯Ù ÙÛ Ú©ÙØ¯....bù\u0004\u001eâª1920x1080 60p 28Mâ¬.cù\u0004\u001eÚ©ÙØªØ±Ø§Ø³Øª AF...dù\u0004\u001eÙÙÚ¯Ø§Ù ÙØ§Ø±Ø¯ ÙØ´Ø¯Ù Ú©Ø"
+        },
+        {
+          "category": "video_size",
+          "offset": 406763,
+          "text": "1920x1080",
+          "context": "Ø¸ÙØ Ø§Ø² Ø¨Ø§Ø² Ø´Ø¯Ù Ø´Ø§ØªØ± Ø¬ÙÙÚ¯ÛØ±Û ÙÛ Ú©ÙØ¯...eù\u0004\u001eâª1920x1080 50p 28Mâ¬.fù\u0004\u001eâª1920x1080 25p 16Mâ¬.gù\u0004\u001eØ´Ø§ØªØ± ÙÙÛ ØªÙØ§ÙØ¯ Ø"
+        },
+        {
+          "category": "video_size",
+          "offset": 406791,
+          "text": "1920x1080",
+          "context": "´Ø§ØªØ± Ø¬ÙÙÚ¯ÛØ±Û ÙÛ Ú©ÙØ¯...eù\u0004\u001eâª1920x1080 50p 28Mâ¬.fù\u0004\u001eâª1920x1080 25p 16Mâ¬.gù\u0004\u001eØ´Ø§ØªØ± ÙÙÛ ØªÙØ§ÙØ¯ Ø¨Ø§Ø² Ø´ÙØ¯ Ø²ÛØ±Ø§ Ú©Ø§Ø±"
+        },
+        {
+          "category": "video_size",
+          "offset": 407102,
+          "text": "1920x1080",
+          "context": " Ø´ÙØ¯ ÛØ§ Ø®ÛØ±...iù\u0004\u001eÙÛÙÙ ÙØ§Û 30 ÙØ±ÛÙ Ù¾ÛØ´ Ø±ÙÙØ¯Ù 1920x1080 Ø±Ø§ Ø¯Ø± 16Mbps Ø¶Ø¨Ø· ÙÛ Ú©ÙØ¯.....jù\u0004\u001eÙÛÙÙ ÙØ§Û 50 ÙØ±ÛÙ"
+        },
+        {
+          "category": "video_size",
+          "offset": 407202,
+          "text": "1920x1080",
+          "context": "¶Ø¨Ø· ÙÛ Ú©ÙØ¯.....jù\u0004\u001eÙÛÙÙ ÙØ§Û 50 ÙØ±ÛÙ Ù¾ÛØ´ Ø±ÙÙØ¯Ù 1920x1080 Ø±Ø§ Ø¯Ø± 28Mbps Ø¶Ø¨Ø· ÙÛ Ú©ÙØ¯.....kù\u0004\u001eÙÙÚ¯Ø§Ù ÙØ§Ø±Ø¯ ÙØ´Ø¯Ù"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_polish.uxc",
+      "size": 295564,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 279076,
+          "text": "1920x1080",
+          "context": "filmÃ³w 25-klatkowych z rozdzielczoÅciÄ 1280x720 przy 3,5Mbps.....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eRejestrowanie progresywnych filmÃ³w 30-klatkowych z rozdz"
+        },
+        {
+          "category": "video_size",
+          "offset": 279270,
+          "text": "1920x1080",
+          "context": "\u0004\u001eRejestrowanie progresywnych filmÃ³w 60-klatkowych z rozdzielczoÅciÄ 1920x1080 przy 28Mbps.....\\ù\u0004\u001eTylko intelig. zoom.]ù\u0004\u001eîSystem AF....^ù\u0004\u001e1280x72"
+        },
+        {
+          "category": "video_size",
+          "offset": 279438,
+          "text": "1920x1080",
+          "context": "\u0004\u001eRejestrowanie progresywnych filmÃ³w 25-klatkowych z rozdzielczoÅciÄ 1920x1080 przy 16Mbps.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUÅ¼ycie wyÅÄcznie intelig"
+        },
+        {
+          "category": "video_size",
+          "offset": 279540,
+          "text": "1920x1080",
+          "context": "1280x720 25p 3.5M...aù\u0004\u001eUÅ¼ycie wyÅÄcznie inteligentnego zoomu....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eAF kontrastowy..dù\u0004\u001eZapobiega otworzeniu migawki bez wÅo"
+        },
+        {
+          "category": "video_size",
+          "offset": 279648,
+          "text": "1920x1080",
+          "context": "wy..dù\u0004\u001eZapobiega otworzeniu migawki bez wÅoÅ¼onej karty pamiÄci..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNie moÅ¼na otworzyÄ migawki, pon"
+        },
+        {
+          "category": "video_size",
+          "offset": 279672,
+          "text": "1920x1080",
+          "context": "eniu migawki bez wÅoÅ¼onej karty pamiÄci..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNie moÅ¼na otworzyÄ migawki, poniewaÅ¼\\nnie wÅoÅ¼ono kar"
+        },
+        {
+          "category": "video_size",
+          "offset": 279926,
+          "text": "1920x1080",
+          "context": "\u0004\u001eRejestrowanie progresywnych filmÃ³w 30-klatkowych z rozdzielczoÅciÄ 1920x1080 przy 16Mbps.....jù\u0004\u001eRejestrowanie progresywnych filmÃ³w 50-klatkowych z"
+        },
+        {
+          "category": "video_size",
+          "offset": 280026,
+          "text": "1920x1080",
+          "context": "\u0004\u001eRejestrowanie progresywnych filmÃ³w 50-klatkowych z rozdzielczoÅciÄ 1920x1080 przy 28Mbps.....kù\u0004\u001eZezwala na otworzenie migawki bez wÅoÅ¼onej karty "
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_portuguese.uxc",
+      "size": 292476,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 276236,
+          "text": "1920x1080",
+          "context": "Grava filmes progressivos de 25 fotogramas de 1280x720 em 3,5Mbps...Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eGrava filmes progressivos de 30 fotogramas de 1280x720 em"
+        },
+        {
+          "category": "video_size",
+          "offset": 276378,
+          "text": "1920x1080",
+          "context": "1280x720 em 3,5Mbps...[ù\u0004\u001eGrava filmes progressivos de 60 fotogramas de 1920x1080 em 28Mbps...\\ù\u0004\u001eApenas zoom intelig.....]ù\u0004\u001eîSistema AF...^ù\u0004\u001e1280x72"
+        },
+        {
+          "category": "video_size",
+          "offset": 276522,
+          "text": "1920x1080",
+          "context": "\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eGrava filmes progressivos de 25 fotogramas de 1920x1080 em 16Mbps...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUtiliza apenas zoom inteligente"
+        },
+        {
+          "category": "video_size",
+          "offset": 276612,
+          "text": "1920x1080",
+          "context": "s...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUtiliza apenas zoom inteligente.....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eAF de contraste.dù\u0004\u001eEvita que o obturador abra se o cartÃ"
+        },
+        {
+          "category": "video_size",
+          "offset": 276740,
+          "text": "1920x1080",
+          "context": "obturador abra se o cartÃ£o de memÃ³ria nÃ£o estiver introduzido....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNÃ£o Ã© possÃ­vel abrir o obturad"
+        },
+        {
+          "category": "video_size",
+          "offset": 276764,
+          "text": "1920x1080",
+          "context": "Ã£o de memÃ³ria nÃ£o estiver introduzido....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNÃ£o Ã© possÃ­vel abrir o obturador\\numa vez que o cartÃ£o"
+        },
+        {
+          "category": "video_size",
+          "offset": 277010,
+          "text": "1920x1080",
+          "context": "memÃ³ria introduzido..iù\u0004\u001eGrava filmes progressivos de 30 fotogramas de 1920x1080 em 16Mbps...jù\u0004\u001eGrava filmes progressivos de 50 fotogramas de 1920x1080"
+        },
+        {
+          "category": "video_size",
+          "offset": 277082,
+          "text": "1920x1080",
+          "context": "1920x1080 em 16Mbps...jù\u0004\u001eGrava filmes progressivos de 50 fotogramas de 1920x1080 em 28Mbps...kù\u0004\u001ePermite que o obturador abra se o cartÃ£o de memÃ³ria n"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_romanian.uxc",
+      "size": 281252,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 264328,
+          "text": "1920x1080",
+          "context": "treazÄ filme progresive cu 25 de cadre, de 1280x720, la 3,5Mbps....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eÃnregistreazÄ filme progresive cu 30 de cadre, de 1280x"
+        },
+        {
+          "category": "video_size",
+          "offset": 264484,
+          "text": "1920x1080",
+          "context": ", la 3,5Mbps....[ù\u0004\u001eÃnregistreazÄ filme progresive cu 60 de cadre, de 1920x1080, la 28Mbps....\\ù\u0004\u001eDoar zoom inteligent....]ù\u0004\u001eîSistem AF....^ù\u0004\u001e1280x"
+        },
+        {
+          "category": "video_size",
+          "offset": 264636,
+          "text": "1920x1080",
+          "context": "x720 30p 3.5M..._ù\u0004\u001eÃnregistreazÄ filme progresive cu 25 de cadre, de 1920x1080, la 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUtilizeazÄ doar zoom intelig"
+        },
+        {
+          "category": "video_size",
+          "offset": 264728,
+          "text": "1920x1080",
+          "context": "....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUtilizeazÄ doar zoom inteligent....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eAF cu contrast..dù\u0004\u001eÃmpiedicÄ deschiderea obturatorului"
+        },
+        {
+          "category": "video_size",
+          "offset": 264856,
+          "text": "1920x1080",
+          "context": "deschiderea obturatorului cÃ¢nd nu este introdus cardul de memorie..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eObturatorul nu se poate deschide,"
+        },
+        {
+          "category": "video_size",
+          "offset": 264880,
+          "text": "1920x1080",
+          "context": "i cÃ¢nd nu este introdus cardul de memorie..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eObturatorul nu se poate deschide,\\ndeoarece nu este introd"
+        },
+        {
+          "category": "video_size",
+          "offset": 265132,
+          "text": "1920x1080",
+          "context": "ul de memorie...iù\u0004\u001eÃnregistreazÄ filme progresive cu 30 de cadre, de 1920x1080, la 16Mbps....jù\u0004\u001eÃnregistreazÄ filme progresive cu 50 de cadre, de 1"
+        },
+        {
+          "category": "video_size",
+          "offset": 265212,
+          "text": "1920x1080",
+          "context": "0, la 16Mbps....jù\u0004\u001eÃnregistreazÄ filme progresive cu 50 de cadre, de 1920x1080, la 28Mbps....kù\u0004\u001ePermite obturatorului sÄ se deschidÄ cÃ¢nd nu este "
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_russian.uxc",
+      "size": 468720,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 442788,
+          "text": "1920x1080",
+          "context": "²Ð½Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾ 1280x720 Ñ ÑÐ°ÑÑÐ¾ÑÐ¾Ð¹ 25p Ð² 3,5Mbps....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eÐÐ°Ð¿Ð¸ÑÑ Ð¿ÑÐ¾Ð³ÑÐµÑÑÐ¸Ð²Ð½Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾ 1280"
+        },
+        {
+          "category": "video_size",
+          "offset": 442969,
+          "text": "1920x1080",
+          "context": " Ð² 3,5Mbps....[ù\u0004\u001eÐÐ°Ð¿Ð¸ÑÑ Ð¿ÑÐ¾Ð³ÑÐµÑÑÐ¸Ð²Ð½Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾ 1920x1080 Ñ ÑÐ°ÑÑÐ¾ÑÐ¾Ð¹ 60p Ð² 28Mbps....\\ù\u0004\u001eÐ¢Ð¾Ð»ÑÐºÐ¾ Ð¸Ð½ÑÐµÐ». ÑÐ²Ð"
+        },
+        {
+          "category": "video_size",
+          "offset": 443165,
+          "text": "1920x1080",
+          "context": "720 30p 3.5M..._ù\u0004\u001eÐÐ°Ð¿Ð¸ÑÑ Ð¿ÑÐ¾Ð³ÑÐµÑÑÐ¸Ð²Ð½Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾ 1920x1080 Ñ ÑÐ°ÑÑÐ¾ÑÐ¾Ð¹ 25p Ð² 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eÐÑÐ¿"
+        },
+        {
+          "category": "video_size",
+          "offset": 443336,
+          "text": "1920x1080",
+          "context": "¾Ð»ÑÐºÐ¾ Ð¸Ð½ÑÐµÐ»Ð»ÐµÐºÑÑÐ°Ð»ÑÐ½Ð¾Ðµ ÑÐ²ÐµÐ»Ð¸ÑÐµÐ½Ð¸Ðµ.....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eÐÐ¾Ð½ÑÑÐ°ÑÑÐ½ÑÐ¹ AF...dù\u0004\u001eÐÑÐºÑÑÑÐ¸Ðµ Ð·Ð°ÑÐ²"
+        },
+        {
+          "category": "video_size",
+          "offset": 443528,
+          "text": "1920x1080",
+          "context": "ÑÐ°Ð²Ð»ÐµÐ½Ð½Ð¾Ð¹ ÐºÐ°ÑÑÑ Ð¿Ð°Ð¼ÑÑÐ¸ Ð½ÐµÐ²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eÐÑÐºÑÑÑÐ¸Ðµ Ð·Ð°ÑÐ²Ð¾ÑÐ° Ð"
+        },
+        {
+          "category": "video_size",
+          "offset": 443552,
+          "text": "1920x1080",
+          "context": "ÑÑ Ð¿Ð°Ð¼ÑÑÐ¸ Ð½ÐµÐ²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eÐÑÐºÑÑÑÐ¸Ðµ Ð·Ð°ÑÐ²Ð¾ÑÐ° Ð½ÐµÐ²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾,\\nÑÐ"
+        },
+        {
+          "category": "video_size",
+          "offset": 443921,
+          "text": "1920x1080",
+          "context": "Ð°Ð¼ÑÑÐ¸.....iù\u0004\u001eÐÐ°Ð¿Ð¸ÑÑ Ð¿ÑÐ¾Ð³ÑÐµÑÑÐ¸Ð²Ð½Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾ 1920x1080 Ñ ÑÐ°ÑÑÐ¾ÑÐ¾Ð¹ 30p Ð² 16Mbps....jù\u0004\u001eÐÐ°Ð¿Ð¸ÑÑ Ð¿ÑÐ¾Ð³ÑÐµÑÑÐ"
+        },
+        {
+          "category": "video_size",
+          "offset": 444025,
+          "text": "1920x1080",
+          "context": "p Ð² 16Mbps....jù\u0004\u001eÐÐ°Ð¿Ð¸ÑÑ Ð¿ÑÐ¾Ð³ÑÐµÑÑÐ¸Ð²Ð½Ð¾Ð³Ð¾ Ð²Ð¸Ð´ÐµÐ¾ 1920x1080 Ñ ÑÐ°ÑÑÐ¾ÑÐ¾Ð¹ 50p Ð² 28Mbps....kù\u0004\u001eÐÑÐºÑÑÑÐ¸Ðµ Ð·Ð°ÑÐ²Ð¾ÑÐ"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_simplifiedchinese.uxc",
+      "size": 233840,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 221144,
+          "text": "1920x1080",
+          "context": ".5Mbpsçéåº¦è®°å½1280x720åè¾¨çç25å¸§éè¡å¨æå½±åã.Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eä»¥3.5Mbpsçéåº¦è®°å½1280x720åè¾¨çç30å¸§éè¡å"
+        },
+        {
+          "category": "video_size",
+          "offset": 221268,
+          "text": "1920x1080",
+          "context": "0x720åè¾¨çç30å¸§éè¡å¨æå½±åã.[ù\u0004\u001eä»¥28Mbpsçéåº¦è®°å½1920x1080åè¾¨çç60å¸§éè¡å¨æå½±åã.\\ù\u0004\u001eä»æºè½åç¦.]ù\u0004\u001eîAFç³»ç"
+        },
+        {
+          "category": "video_size",
+          "offset": 221404,
+          "text": "1920x1080",
+          "context": "ç¦.]ù\u0004\u001eîAFç³»ç».^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eä»¥16Mbpsçéåº¦è®°å½1920x1080åè¾¨çç25å¸§éè¡å¨æå½±åã.`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eä»ä½"
+        },
+        {
+          "category": "video_size",
+          "offset": 221512,
+          "text": "1920x1080",
+          "context": "å½±åã.`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eä»ä½¿ç¨æºè½åç¦ã....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eå¯¹æ¯åº¦AF.dù\u0004\u001eé²æ­¢æªæå¥å­å¨å¡æ¶éæ¾å¿«é¨ã"
+        },
+        {
+          "category": "video_size",
+          "offset": 221600,
+          "text": "1920x1080",
+          "context": "M...cù\u0004\u001eå¯¹æ¯åº¦AF.dù\u0004\u001eé²æ­¢æªæå¥å­å¨å¡æ¶éæ¾å¿«é¨ã..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eç±äºæªæå¥å­å¨å¡ï¼æ æ³"
+        },
+        {
+          "category": "video_size",
+          "offset": 221624,
+          "text": "1920x1080",
+          "context": "é²æ­¢æªæå¥å­å¨å¡æ¶éæ¾å¿«é¨ã..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eç±äºæªæå¥å­å¨å¡ï¼æ æ³éæ¾å¿«é¨ã....hù\u0004\u001eè"
+        },
+        {
+          "category": "video_size",
+          "offset": 221784,
+          "text": "1920x1080",
+          "context": "ªæå¥å­å¨å¡æ¶å¿«é¨è½å¦éæ¾ã....iù\u0004\u001eä»¥16Mbpsçéåº¦è®°å½1920x1080åè¾¨çç30å¸§éè¡å¨æå½±åã.jù\u0004\u001eä»¥28Mbpsçéåº¦è®°å½1920x"
+        },
+        {
+          "category": "video_size",
+          "offset": 221860,
+          "text": "1920x1080",
+          "context": "x1080åè¾¨çç30å¸§éè¡å¨æå½±åã.jù\u0004\u001eä»¥28Mbpsçéåº¦è®°å½1920x1080åè¾¨çç50å¸§éè¡å¨æå½±åã.kù\u0004\u001eåè®¸æªæå¥å­å¨å¡æ¶é"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_spanish.uxc",
+      "size": 300328,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 283852,
+          "text": "1920x1080",
+          "context": "Graba pelÃ­culas de 1280x720 de 25 cuadros progresivos en 3,5Mbps...Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eGraba pelÃ­culas de 1280x720 de 30 cuadros progresivos en"
+        },
+        {
+          "category": "video_size",
+          "offset": 283968,
+          "text": "1920x1080",
+          "context": "1280x720 de 30 cuadros progresivos en 3,5Mbps...[ù\u0004\u001eGraba pelÃ­culas de 1920x1080 de 60 cuadros progresivos en 28Mbps...\\ù\u0004\u001eSolo zoom inteligent....]ù\u0004\u001eî"
+        },
+        {
+          "category": "video_size",
+          "offset": 284112,
+          "text": "1920x1080",
+          "context": "....]ù\u0004\u001eîSistema AF...^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eGraba pelÃ­culas de 1920x1080 de 25 cuadros progresivos en 16Mbps...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUtili"
+        },
+        {
+          "category": "video_size",
+          "offset": 284228,
+          "text": "1920x1080",
+          "context": "s...`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eUtiliza solo el zoom inteligente....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eContraste AF....dù\u0004\u001eImpide que se abra el obturador cuand"
+        },
+        {
+          "category": "video_size",
+          "offset": 284360,
+          "text": "1920x1080",
+          "context": "ra el obturador cuando la tarjeta de memoria no estÃ¡ insertada.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNo se puede abrir el obturador ya"
+        },
+        {
+          "category": "video_size",
+          "offset": 284384,
+          "text": "1920x1080",
+          "context": "a tarjeta de memoria no estÃ¡ insertada.....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eNo se puede abrir el obturador ya que la\\ntarjeta de memor"
+        },
+        {
+          "category": "video_size",
+          "offset": 284604,
+          "text": "1920x1080",
+          "context": "ndo la tarjeta de memoria no estÃ¡ insertada....iù\u0004\u001eGraba pelÃ­culas de 1920x1080 de 30 cuadros progresivos en 16Mbps...jù\u0004\u001eGraba pelÃ­culas de 1920x1080"
+        },
+        {
+          "category": "video_size",
+          "offset": 284676,
+          "text": "1920x1080",
+          "context": "1920x1080 de 30 cuadros progresivos en 16Mbps...jù\u0004\u001eGraba pelÃ­culas de 1920x1080 de 50 cuadros progresivos en 28Mbps...kù\u0004\u001ePermite que se abra el obtura"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_swedish.uxc",
+      "size": 268960,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 253844,
+          "text": "1920x1080",
+          "context": "ar in filmer med 25 bildrutor progressive pÃ¥ 1280x720 i 3,5Mbps....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eSpelar in filmer med 30 bildrutor progressive pÃ¥ 1280x72"
+        },
+        {
+          "category": "video_size",
+          "offset": 253994,
+          "text": "1920x1080",
+          "context": "x720 i 3,5Mbps....[ù\u0004\u001eSpelar in filmer med 60 bildrutor progressive pÃ¥ 1920x1080 i 28Mbps....\\ù\u0004\u001eEndast smart zoom...]ù\u0004\u001eîAF-system....^ù\u0004\u001e1280x720 30"
+        },
+        {
+          "category": "video_size",
+          "offset": 254138,
+          "text": "1920x1080",
+          "context": "80x720 30p 3.5M..._ù\u0004\u001eSpelar in filmer med 25 bildrutor progressive pÃ¥ 1920x1080 i 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eAnvÃ¤nder endast smart zoom...."
+        },
+        {
+          "category": "video_size",
+          "offset": 254224,
+          "text": "1920x1080",
+          "context": "Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eAnvÃ¤nder endast smart zoom.....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eKontrast AF.dù\u0004\u001eSlutaren kan inte Ã¶ppna nÃ¤r minneskorte"
+        },
+        {
+          "category": "video_size",
+          "offset": 254328,
+          "text": "1920x1080",
+          "context": " AF.dù\u0004\u001eSlutaren kan inte Ã¶ppna nÃ¤r minneskortet inte Ã¤r isatt...eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eSlutaren kan inte Ã¶ppna\\neftersom"
+        },
+        {
+          "category": "video_size",
+          "offset": 254352,
+          "text": "1920x1080",
+          "context": "e Ã¶ppna nÃ¤r minneskortet inte Ã¤r isatt...eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eSlutaren kan inte Ã¶ppna\\neftersom minneskortet inte Ã¤r i"
+        },
+        {
+          "category": "video_size",
+          "offset": 254566,
+          "text": "1920x1080",
+          "context": "t inte Ã¤r isatt..iù\u0004\u001eSpelar in filmer med 30 bildrutor progressive pÃ¥ 1920x1080 i 16Mbps....jù\u0004\u001eSpelar in filmer med 50 bildrutor progressive pÃ¥ 1920x"
+        },
+        {
+          "category": "video_size",
+          "offset": 254642,
+          "text": "1920x1080",
+          "context": "x1080 i 16Mbps....jù\u0004\u001eSpelar in filmer med 50 bildrutor progressive pÃ¥ 1920x1080 i 28Mbps....kù\u0004\u001eSlutaren kan Ã¶ppna nÃ¤r minneskortet inte Ã¤r isatt..."
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_thai.uxc",
+      "size": 584060,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 550828,
+          "text": "1920x1080",
+          "context": "¸à¸à¸²à¸ 1280x720 à¸à¹à¸§à¸¢à¸à¸§à¸²à¸¡à¹à¸£à¹à¸§ 3.5Mbps...Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eà¸à¸±à¸à¸à¸¶à¸à¸ à¸²à¸à¹à¸à¸¥à¸·à¹à¸­à¸à¹à¸«à¸§"
+        },
+        {
+          "category": "video_size",
+          "offset": 551176,
+          "text": "1920x1080",
+          "context": "à¸à¸à¹à¸à¸£à¹à¸à¸ªà¸à¸µà¸ 60 à¹à¸à¸£à¸¡\\nà¸à¸µà¹à¸à¸à¸²à¸ 1920x1080 à¸à¹à¸§à¸¢à¸à¸§à¸²à¸¡à¹à¸£à¹à¸§ 28Mbps...\\ù\u0004\u001eà¸ªà¸¡à¸²à¸£à¹à¸à¸"
+        },
+        {
+          "category": "video_size",
+          "offset": 551472,
+          "text": "1920x1080",
+          "context": "à¸à¸à¹à¸à¸£à¹à¸à¸ªà¸à¸µà¸ 25 à¹à¸à¸£à¸¡\\nà¸à¸µà¹à¸à¸à¸²à¸ 1920x1080 à¸à¹à¸§à¸¢à¸à¸§à¸²à¸¡à¹à¸£à¹à¸§ 16Mbps...`ù\u0004\u001e1280x720 25p 3.5M...a"
+        },
+        {
+          "category": "video_size",
+          "offset": 551648,
+          "text": "1920x1080",
+          "context": "à¸à¸à¸²à¸°à¸ªà¸¡à¸²à¸£à¹à¸à¸à¸¹à¸¡à¹à¸à¹à¸²à¸à¸±à¹à¸....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eAF à¸à¸­à¸à¸à¸£à¸²à¸ªà¸à¹..dù\u0004\u001eà¸à¹à¸­à¸à¸à¸±à¸"
+        },
+        {
+          "category": "video_size",
+          "offset": 551868,
+          "text": "1920x1080",
+          "context": "à¹\\nà¹à¸ªà¸µà¸¢à¸à¸à¸²à¸£à¹à¸à¸«à¸à¹à¸§à¸¢à¸à¸§à¸²à¸¡à¸à¸³.eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eà¹à¸¡à¹à¸ªà¸²à¸¡à¸²à¸£à¸à¹à¸"
+        },
+        {
+          "category": "video_size",
+          "offset": 551892,
+          "text": "1920x1080",
+          "context": "²à¸£à¹à¸à¸«à¸à¹à¸§à¸¢à¸à¸§à¸²à¸¡à¸à¸³.eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eà¹à¸¡à¹à¸ªà¸²à¸¡à¸²à¸£à¸à¹à¸à¸´à¸à¸à¸±à¸à¹à¸à¸­"
+        },
+        {
+          "category": "video_size",
+          "offset": 552444,
+          "text": "1920x1080",
+          "context": "à¸à¸à¹à¸à¸£à¹à¸à¸ªà¸à¸µà¸ 30 à¹à¸à¸£à¸¡\\nà¸à¸µà¹à¸à¸à¸²à¸ 1920x1080 à¸à¹à¸§à¸¢à¸à¸§à¸²à¸¡à¹à¸£à¹à¸§ 16Mbps...jù\u0004\u001eà¸à¸±à¸à¸à¸¶à¸à¸ "
+        },
+        {
+          "category": "video_size",
+          "offset": 552636,
+          "text": "1920x1080",
+          "context": "à¸à¸à¹à¸à¸£à¹à¸à¸ªà¸à¸µà¸ 50 à¹à¸à¸£à¸¡\\nà¸à¸µà¹à¸à¸à¸²à¸ 1920x1080 à¸à¹à¸§à¸¢à¸à¸§à¸²à¸¡à¹à¸£à¹à¸§ 28Mbps...kù\u0004\u001eà¸à¸³à¹à¸«à¹à¹à¸"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_traditionalchinese.uxc",
+      "size": 235936,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 223048,
+          "text": "1920x1080",
+          "context": ".5Mbpsçéåº¦è¨é25å¹è§£æåº¦1280x720çæ¼¸é²å¼å½±çã....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eä»¥3.5Mbpsçéåº¦è¨é30å¹è§£æåº¦1280x720çæ¼¸é²å"
+        },
+        {
+          "category": "video_size",
+          "offset": 223186,
+          "text": "1920x1080",
+          "context": "0x720çæ¼¸é²å¼å½±çã....[ù\u0004\u001eä»¥28Mbpsçéåº¦è¨é60å¹è§£æåº¦1920x1080çæ¼¸é²å¼å½±çã....\\ù\u0004\u001eåæºæ§è®ç¦.]ù\u0004\u001eîAFç³»çµ±.^ù\u0004\u001e1280x72"
+        },
+        {
+          "category": "video_size",
+          "offset": 223322,
+          "text": "1920x1080",
+          "context": "³»çµ±.^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001eä»¥16Mbpsçéåº¦è¨é25å¹è§£æåº¦1920x1080çæ¼¸é²å¼å½±çã....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eåä½¿ç¨æºæ§è®ç"
+        },
+        {
+          "category": "video_size",
+          "offset": 223416,
+          "text": "1920x1080",
+          "context": "½±çã....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eåä½¿ç¨æºæ§è®ç¦ã....bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eå°æ¯åº¦AF.dù\u0004\u001eé²æ­¢å¿«éå¨è¨æ¶å¡æªæå¥çææ³"
+        },
+        {
+          "category": "video_size",
+          "offset": 223516,
+          "text": "1920x1080",
+          "context": "¯åº¦AF.dù\u0004\u001eé²æ­¢å¿«éå¨è¨æ¶å¡æªæå¥çææ³ä¸éåã..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eç±æ¼è¨æ¶å¡æªæå¥ï¼å æ­¤"
+        },
+        {
+          "category": "video_size",
+          "offset": 223540,
+          "text": "1920x1080",
+          "context": "å¨è¨æ¶å¡æªæå¥çææ³ä¸éåã..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eç±æ¼è¨æ¶å¡æªæå¥ï¼å æ­¤ç¡æ³éåå¿«éã..h"
+        },
+        {
+          "category": "video_size",
+          "offset": 223722,
+          "text": "1920x1080",
+          "context": "å¿«éæ¯å¦è½å¤ éåã..iù\u0004\u001eä»¥16Mbpsçéåº¦è¨é30å¹è§£æåº¦1920x1080çæ¼¸é²å¼å½±çã....jù\u0004\u001eä»¥28Mbpsçéåº¦è¨é50å¹è§£æåº¦1920x"
+        },
+        {
+          "category": "video_size",
+          "offset": 223798,
+          "text": "1920x1080",
+          "context": "x1080çæ¼¸é²å¼å½±çã....jù\u0004\u001eä»¥28Mbpsçéåº¦è¨é50å¹è§£æåº¦1920x1080çæ¼¸é²å¼å½±çã....kù\u0004\u001eå¨è¨æ¶å¡æªæå¥çææ³ä¸ï¼åè¨±å"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_turkish.uxc",
+      "size": 289000,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 273372,
+          "text": "1920x1080",
+          "context": "±Å SeÃ§imi.Xù\u0004\u001e3,5Mbps'de 25 kare ilerlemeli 1280x720 film Ã§eker..Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001e3,5Mbps'de 30 kare ilerlemeli 1280x720 film Ã§eker..[ù\u0004\u001e2"
+        },
+        {
+          "category": "video_size",
+          "offset": 273481,
+          "text": "1920x1080",
+          "context": " kare ilerlemeli 1280x720 film Ã§eker..[ù\u0004\u001e28Mbps'de 60 kare ilerlemeli 1920x1080 film Ã§eker..\\ù\u0004\u001eYalnÄ±zca akÄ±llÄ± zoom.]ù\u0004\u001eîAF Sistemi...^ù\u0004\u001e1280x7"
+        },
+        {
+          "category": "video_size",
+          "offset": 273609,
+          "text": "1920x1080",
+          "context": "AF Sistemi...^ù\u0004\u001e1280x720 30p 3.5M..._ù\u0004\u001e16Mbps'de 25 kare ilerlemeli 1920x1080 film Ã§eker..`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eYalnÄ±zca akÄ±llÄ± zoom kullan"
+        },
+        {
+          "category": "video_size",
+          "offset": 273700,
+          "text": "1920x1080",
+          "context": "er..`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eYalnÄ±zca akÄ±llÄ± zoom kullanÄ±r...bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eKontrast AF.dù\u0004\u001eBellek kartÄ± takÄ±lÄ± olmadÄ±ÄÄ±nda dek"
+        },
+        {
+          "category": "video_size",
+          "offset": 273824,
+          "text": "1920x1080",
+          "context": "± takÄ±lÄ± olmadÄ±ÄÄ±nda deklanÅÃ¶rÃ¼n aÃ§Ä±lmasÄ±nÄ± engeller....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eBellek kartÄ± takÄ±lÄ± olmadÄ±ÄÄ"
+        },
+        {
+          "category": "video_size",
+          "offset": 273848,
+          "text": "1920x1080",
+          "context": "a deklanÅÃ¶rÃ¼n aÃ§Ä±lmasÄ±nÄ± engeller....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eBellek kartÄ± takÄ±lÄ± olmadÄ±ÄÄ± iÃ§in deklanÅÃ¶r\\naÃ§Ä"
+        },
+        {
+          "category": "video_size",
+          "offset": 274069,
+          "text": "1920x1080",
+          "context": "aÃ§Ä±lÄ±p aÃ§Ä±lmamasÄ±nÄ± ayarlar.....iù\u0004\u001e16Mbps'de 30 kare ilerlemeli 1920x1080 film Ã§eker..jù\u0004\u001e28Mbps'de 50 kare ilerlemeli 1920x1080 film Ã§eker..kù"
+        },
+        {
+          "category": "video_size",
+          "offset": 274125,
+          "text": "1920x1080",
+          "context": "kare ilerlemeli 1920x1080 film Ã§eker..jù\u0004\u001e28Mbps'de 50 kare ilerlemeli 1920x1080 film Ã§eker..kù\u0004\u001eBellek kartÄ± takÄ±lÄ± olmadÄ±ÄÄ±nda deklanÅÃ¶rÃ¼n a"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_ukrainian.uxc",
+      "size": 426576,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 401200,
+          "text": "1920x1080",
+          "context": "Ð³Ð¾ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¾Ð³Ð¾ ÑÑÐ»ÑÐ¼Ñ 1280x720 Ð² 3,5Mbps....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eÐÐ°Ð¿Ð¸Ñ 30-ÐºÐ°Ð´ÑÐ¾Ð²Ð¾Ð³Ð¾ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¾Ð³"
+        },
+        {
+          "category": "video_size",
+          "offset": 401397,
+          "text": "1920x1080",
+          "context": "Ð°Ð¿Ð¸Ñ 60-ÐºÐ°Ð´ÑÐ¾Ð²Ð¾Ð³Ð¾ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¾Ð³Ð¾ ÑÑÐ»ÑÐ¼Ñ 1920x1080 Ð² 28Mbps....\\ù\u0004\u001eÐ¢ÑÐ»ÑÐºÐ¸ ÑÐ½ÑÐµÐ».Ð¼Ð°ÑÑÑ..]ù\u0004\u001eîÐ¡Ð¸ÑÑÐµÐ"
+        },
+        {
+          "category": "video_size",
+          "offset": 401589,
+          "text": "1920x1080",
+          "context": "Ð°Ð¿Ð¸Ñ 25-ÐºÐ°Ð´ÑÐ¾Ð²Ð¾Ð³Ð¾ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¾Ð³Ð¾ ÑÑÐ»ÑÐ¼Ñ 1920x1080 Ð² 16Mbps....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eÐÐ¸ÐºÐ¾ÑÐ¸ÑÑÐ¾Ð²ÑÑ Ð»Ð¸Ñ"
+        },
+        {
+          "category": "video_size",
+          "offset": 401736,
+          "text": "1920x1080",
+          "context": " Ð»Ð¸ÑÐµ ÑÐ½ÑÐµÐ»ÐµÐºÑÑÐ°Ð»ÑÐ½Ðµ Ð¼Ð°ÑÑÑÐ°Ð±ÑÐ²Ð°Ð½Ð½Ñ...bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eÐÐ¾Ð½ÑÑÐ°ÑÑÐ¾Ð²Ð¸Ð¹ AF.dù\u0004\u001eÐÑÐ´ÐºÑÐ¸ÑÑÑ Ð·Ð°Ñ"
+        },
+        {
+          "category": "video_size",
+          "offset": 401928,
+          "text": "1920x1080",
+          "context": "Ð²ÑÑÐ°Ð²Ð»ÐµÐ½Ð¾Ñ ÐºÐ°ÑÑÐ¸ Ð¿Ð°Ð¼'ÑÑÑ Ð½ÐµÐ¼Ð¾Ð¶Ð»Ð¸Ð²Ð¾....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eÐÑÐ´ÐºÑÐ¸ÑÑÑ Ð·Ð°ÑÐ²Ð¾ÑÐ°"
+        },
+        {
+          "category": "video_size",
+          "offset": 401952,
+          "text": "1920x1080",
+          "context": "°ÑÑÐ¸ Ð¿Ð°Ð¼'ÑÑÑ Ð½ÐµÐ¼Ð¾Ð¶Ð»Ð¸Ð²Ð¾....eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eÐÑÐ´ÐºÑÐ¸ÑÑÑ Ð·Ð°ÑÐ²Ð¾ÑÐ° Ð½ÐµÐ¼Ð¾Ð¶Ð»Ð¸Ð²Ð¾,\\nÐ¾Ñ"
+        },
+        {
+          "category": "video_size",
+          "offset": 402337,
+          "text": "1920x1080",
+          "context": "Ð°Ð¿Ð¸Ñ 30-ÐºÐ°Ð´ÑÐ¾Ð²Ð¾Ð³Ð¾ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¾Ð³Ð¾ ÑÑÐ»ÑÐ¼Ñ 1920x1080 Ð² 16Mbps....jù\u0004\u001eÐÐ°Ð¿Ð¸Ñ 50-ÐºÐ°Ð´ÑÐ¾Ð²Ð¾Ð³Ð¾ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð"
+        },
+        {
+          "category": "video_size",
+          "offset": 402437,
+          "text": "1920x1080",
+          "context": "Ð°Ð¿Ð¸Ñ 50-ÐºÐ°Ð´ÑÐ¾Ð²Ð¾Ð³Ð¾ Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð¾Ð³Ð¾ ÑÑÐ»ÑÐ¼Ñ 1920x1080 Ð² 28Mbps....kù\u0004\u001eÐÑÐ´ÐºÑÐ¸ÑÑÑ Ð·Ð°ÑÐ²Ð¾ÑÐ° Ð¿ÑÐ¸ Ð²ÑÐ´ÑÑÑÐ"
+        }
+      ]
+    },
+    {
+      "path": "share/app/string_vietnamese.uxc",
+      "size": 311916,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 293544,
+          "text": "1920x1080",
+          "context": "g 25 khung hÃ¬nh liÃªn tá»¥c 1280x720 vá»i tá»c Äá» 3,5Mbps.....Yù\u0004\u001e1920x1080 30p 16M...Zù\u0004\u001eGhi láº¡i phim dáº¡ng 30 khung hÃ¬nh liÃªn tá»¥c 1280x720"
+        },
+        {
+          "category": "video_size",
+          "offset": 293709,
+          "text": "1920x1080",
+          "context": " Äá» 3,5Mbps.....[ù\u0004\u001eGhi láº¡i phim dáº¡ng 60 khung hÃ¬nh liÃªn tá»¥c 1920x1080 vá»i tá»c Äá» 28Mbps.....\\ù\u0004\u001eChá» zoom thÃ´ngminh...]ù\u0004\u001eîHá» th"
+        },
+        {
+          "category": "video_size",
+          "offset": 293877,
+          "text": "1920x1080",
+          "context": "280x720 30p 3.5M..._ù\u0004\u001eGhi láº¡i phim dáº¡ng 25 khung hÃ¬nh liÃªn tá»¥c 1920x1080 vá»i tá»c Äá» 16Mbps.....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eChá» sá»­ dá»"
+        },
+        {
+          "category": "video_size",
+          "offset": 293984,
+          "text": "1920x1080",
+          "context": "....`ù\u0004\u001e1280x720 25p 3.5M...aù\u0004\u001eChá» sá»­ dá»¥ng zoom thÃ´ng minh..bù\u0004\u001e1920x1080 60p 28M...cù\u0004\u001eAF theo tÆ°Æ¡ng pháº£n..dù\u0004\u001eKhÃ´ng cho cá»­a tráº­p má» "
+        },
+        {
+          "category": "video_size",
+          "offset": 294112,
+          "text": "1920x1080",
+          "context": "ng cho cá»­a tráº­p má» khi tháº» nhá» chÆ°a ÄÆ°á»£c gáº¯n vÃ o..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eKhÃ´ng thá» má» cá»­a tráº­p do"
+        },
+        {
+          "category": "video_size",
+          "offset": 294136,
+          "text": "1920x1080",
+          "context": " khi tháº» nhá» chÆ°a ÄÆ°á»£c gáº¯n vÃ o..eù\u0004\u001e1920x1080 50p 28M...fù\u0004\u001e1920x1080 25p 16M...gù\u0004\u001eKhÃ´ng thá» má» cá»­a tráº­p do tháº» nhá»\\nchÆ°a ÄÆ°á"
+        },
+        {
+          "category": "video_size",
+          "offset": 294393,
+          "text": "1920x1080",
+          "context": "n vÃ o hay khÃ´ng..iù\u0004\u001eGhi láº¡i phim dáº¡ng 30 khung hÃ¬nh liÃªn tá»¥c 1920x1080 vá»i tá»c Äá» 16Mbps.....jù\u0004\u001eGhi láº¡i phim dáº¡ng 50 khung hÃ¬nh l"
+        },
+        {
+          "category": "video_size",
+          "offset": 294485,
+          "text": "1920x1080",
+          "context": "c Äá» 16Mbps.....jù\u0004\u001eGhi láº¡i phim dáº¡ng 50 khung hÃ¬nh liÃªn tá»¥c 1920x1080 vá»i tá»c Äá» 28Mbps.....kù\u0004\u001eCho phÃ©p cá»­a tráº­p má» khi tháº» "
+        }
+      ]
+    }
+  ]
+}

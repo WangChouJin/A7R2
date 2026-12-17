@@ -1,0 +1,149 @@
+{
+  "byte_identical": true,
+  "first_difference": null,
+  "original": {
+    "path": "firmware\\private\\original\\FirmwareData_ILCE7RM2V401.dat",
+    "size": 265366704,
+    "sha256": "4be43aa29547648bf247b18271b7fffb027b745d20a885170ed83e70c88ac2a3",
+    "crypter": "CXD90014",
+    "model": "0x51030034",
+    "region": 0,
+    "version": "4.01",
+    "firmware_sha256": "5bb8cd95d515e758f6e59ed152026e4f278e93b450a0926b17524fcb54de9975",
+    "filesystem_sha256": "06e2f5a4ff32830980f1dad5a477af40e90a2e888bd7dff3779e416c4e106830",
+    "normal_usb_descriptors": [
+      [
+        1356,
+        1096
+      ],
+      [
+        1356,
+        1149
+      ],
+      [
+        1356,
+        2016
+      ],
+      [
+        1356,
+        2017
+      ],
+      [
+        1356,
+        2034
+      ],
+      [
+        1356,
+        2035
+      ],
+      [
+        1356,
+        2048
+      ],
+      [
+        1356,
+        2049
+      ],
+      [
+        1356,
+        2052
+      ],
+      [
+        1356,
+        2053
+      ],
+      [
+        1356,
+        1999
+      ],
+      [
+        1356,
+        1991
+      ],
+      [
+        1356,
+        1992
+      ]
+    ],
+    "updater_usb_descriptors": [
+      [
+        1356,
+        994
+      ]
+    ]
+  },
+  "repacked": {
+    "path": "firmware\\private\\repacked\\firmware_packed.dat",
+    "size": 265366704,
+    "sha256": "4be43aa29547648bf247b18271b7fffb027b745d20a885170ed83e70c88ac2a3",
+    "crypter": "CXD90014",
+    "model": "0x51030034",
+    "region": 0,
+    "version": "4.01",
+    "firmware_sha256": "5bb8cd95d515e758f6e59ed152026e4f278e93b450a0926b17524fcb54de9975",
+    "filesystem_sha256": "06e2f5a4ff32830980f1dad5a477af40e90a2e888bd7dff3779e416c4e106830",
+    "normal_usb_descriptors": [
+      [
+        1356,
+        1096
+      ],
+      [
+        1356,
+        1149
+      ],
+      [
+        1356,
+        2016
+      ],
+      [
+        1356,
+        2017
+      ],
+      [
+        1356,
+        2034
+      ],
+      [
+        1356,
+        2035
+      ],
+      [
+        1356,
+        2048
+      ],
+      [
+        1356,
+        2049
+      ],
+      [
+        1356,
+        2052
+      ],
+      [
+        1356,
+        2053
+      ],
+      [
+        1356,
+        1999
+      ],
+      [
+        1356,
+        1991
+      ],
+      [
+        1356,
+        1992
+      ]
+    ],
+    "updater_usb_descriptors": [
+      [
+        1356,
+        994
+      ]
+    ]
+  },
+  "same_sha256": true,
+  "same_model": true,
+  "same_version": true
+}

@@ -1,0 +1,130 @@
+{
+  "analysis": "c0010-c0013 baseline pairing and sharpness",
+  "method": "Probe via ffprobe; scale estimation by centered gradient phase-correlation over scales; per-frame metrics from 2 fps gray frames normalized to 1920x1080 (4K scaled with Lanczos); center ROI 1600x864; LapVar 4-neighbor; HF25 = FFT power radius>0.25 / (0.02..0.5) on 512x512 Hanning window.",
+  "caveats": [
+    "Handheld/drifting camera and focus variation between separate clips; not a tripod/controlled resolution-chart baseline.",
+    "Relative magnification 1.54-1.56 between C0010/C0011 and C0012/C0013 matches known S35 vs FF crop (~1.55x); assignment assumes same lens/tripod setup within pair.",
+    "Native 1080 metrics not directly supersampling proof alone; combined with existing B1-B4 and static evidence."
+  ],
+  "files": [
+    {
+      "file": "C0010.MP4",
+      "role": "S35 4K",
+      "sha256": "529af45a727a2432cf8587f818faa35e42b7def8601e03be1ad2bf45a6dc1780",
+      "size": 121409002,
+      "codec": "h264",
+      "profile": "High",
+      "pix_fmt": "yuv420p",
+      "width": 3840,
+      "height": 2160,
+      "r_frame_rate": "30000/1001",
+      "bit_rate": 95243172,
+      "nb_frames": "300",
+      "duration": "10.010000",
+      "note": "Paired with C0011 (scale 1.000); ~1.54x magnification vs C0012/C0013",
+      "relative_scale_vs_other_pair": "pair_scale_1.000_vs_C0011",
+      "frame_metrics_1080_gray_2fps": {
+        "lapvar_median": 593.15,
+        "lapvar_mean": 918.43,
+        "lapvar_p90": 2186.89,
+        "gradrms_median": 27.84,
+        "hf25_median": 0.05,
+        "hf25_p90": 0.11,
+        "frames": 20
+      }
+    },
+    {
+      "file": "C0011.MP4",
+      "role": "S35 1080P",
+      "sha256": "f8c37071357930c86de4cca63828fc024c735ae14085e0f0b73a633a4dd9fada",
+      "size": 65791138,
+      "codec": "h264",
+      "profile": "High",
+      "pix_fmt": "yuv420p",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30000/1001",
+      "bit_rate": 48291900,
+      "nb_frames": "315",
+      "duration": "10.510500",
+      "note": "Paired with C0010 (scale 1.000)",
+      "frame_metrics_1080_gray_2fps": {
+        "lapvar_median": 378.82,
+        "lapvar_mean": 351.11,
+        "lapvar_p90": 522.64,
+        "gradrms_median": 28.91,
+        "hf25_median": 0.03,
+        "hf25_p90": 0.03,
+        "frames": 21
+      }
+    },
+    {
+      "file": "C0012.MP4",
+      "role": "FF 4K",
+      "sha256": "51eca7b38aa268935ee54cc2f07f3afeb2afe783f5e11a7da58501d4763c2f8a",
+      "size": 105074206,
+      "codec": "h264",
+      "profile": "High",
+      "pix_fmt": "yuv420p",
+      "width": 3840,
+      "height": 2160,
+      "r_frame_rate": "30000/1001",
+      "bit_rate": 103181482,
+      "nb_frames": "240",
+      "duration": "8.008000",
+      "note": "Paired with C0013 (scale 1.005); ~1.54x wider field than C0010/C0011",
+      "relative_scale_vs_other_pair": "pair_scale_1.005_vs_C0013",
+      "frame_metrics_1080_gray_2fps": {
+        "lapvar_median": 305.63,
+        "lapvar_mean": 403.38,
+        "lapvar_p90": 774.07,
+        "gradrms_median": 21.66,
+        "hf25_median": 0.06,
+        "hf25_p90": 0.1,
+        "frames": 16
+      }
+    },
+    {
+      "file": "C0013.MP4",
+      "role": "FF 1080P",
+      "sha256": "e5b61ad0945454898e5d0c671e11c2da64dd81881c94f8123195bed90a181cf3",
+      "size": 78240890,
+      "codec": "h264",
+      "profile": "High",
+      "pix_fmt": "yuv420p",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30000/1001",
+      "bit_rate": 48239457,
+      "nb_frames": "375",
+      "duration": "12.512500",
+      "note": "Paired with C0012 (scale 1.005)",
+      "frame_metrics_1080_gray_2fps": {
+        "lapvar_median": 211.28,
+        "lapvar_mean": 257.09,
+        "lapvar_p90": 444.24,
+        "gradrms_median": 20.81,
+        "hf25_median": 0.04,
+        "hf25_p90": 0.06,
+        "frames": 25
+      }
+    }
+  ],
+  "comparisons": {
+    "S35_native1080_vs_4Kdown": {
+      "lapvar_median_ratio": 0.639,
+      "hf25_median_ratio": 0.6,
+      "conclusion": "native 1080P softer / lower high-frequency energy than 4K downsample"
+    },
+    "FF_native1080_vs_4Kdown": {
+      "lapvar_median_ratio": 0.691,
+      "hf25_median_ratio": 0.667,
+      "conclusion": "native 1080P softer / lower high-frequency energy than 4K downsample, though clip focus/motion variation"
+    },
+    "old_B1_B4_same_pipeline": {
+      "S35_lapvar_ratio_old": 0.38,
+      "FF_lapvar_ratio_old": 0.49,
+      "note": "old C0006-C0009 measured with same code at 2s frame (4Kdown vs native ratios; native/4K)"
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha3_unpacked_unpacked",
+  "scanned_files": 25,
+  "skipped_large_files": 0,
+  "totals": {
+    "ten_bit": 0,
+    "ten_bit_formats": 0,
+    "deep_color": 8,
+    "oversampling": 2,
+    "video_size": 12,
+    "chroma": 2
+  },
+  "files": [
+    {
+      "path": "av-cam.bin",
+      "size": 13386980,
+      "hits": [
+        {
+          "category": "deep_color",
+          "offset": 8906473,
+          "text": "ColorDepth",
+          "context": "kErr@%s[PP_WBShiftFilterType] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthGreen] cur:%d r"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906530,
+          "text": "ColorDepth",
+          "context": "CheckErr@%s[PP_ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthBlue] cur:%d "
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906589,
+          "text": "ColorDepth",
+          "context": "eckErr@%s[PP_ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthBlue] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthCyan] cur:%d r"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906647,
+          "text": "ColorDepth",
+          "context": "heckErr@%s[PP_ColorDepthBlue] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthCyan] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthMagenta] cur:%"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906705,
+          "text": "ColorDepth",
+          "context": "heckErr@%s[PP_ColorDepthCyan] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthMagenta] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthYellow] cur"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906766,
+          "text": "ColorDepth",
+          "context": "kErr@%s[PP_ColorDepthMagenta] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthYellow] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorSaturation] cur:%"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917056,
+          "text": "ColorDepth",
+          "context": "heckErr@%s[movie_af_drive_speed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthGreen] cur:%d req:"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917110,
+          "text": "ColorDepth",
+          "context": " ParamCheckErr@%s[ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthBlue] cur:%d req"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510450,
+          "text": "1920x1080",
+          "context": " / 576@50i\\n.[%2x]Stream Property : 1280x720@24p\\n.[%2x]Stream Property : 1920x1080(1280x720,640x480)@60p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510510,
+          "text": "1920x1080",
+          "context": " Property : 1920x1080(1280x720,640x480)@60p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property :"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510551,
+          "text": "1920x1080",
+          "context": "0p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 19"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510592,
+          "text": "1920x1080",
+          "context": "60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 1920x1080@60p/50p(30p/25p)\\n.[%2x]Stream Pro"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510630,
+          "text": "1920x1080",
+          "context": "80@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 1920x1080@60p/50p(30p/25p)\\n.[%2x]Stream Property : 1280x720@30p/25p\\n.[%2x]Stream "
+        },
+        {
+          "category": "video_size",
+          "offset": 8510771,
+          "text": "3840x2160",
+          "context": "[%2x]Stream Property : 640x480@60p/50p(30p/25p)\\n.[%2x]Stream Property : 3840x2160@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 38"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510809,
+          "text": "3840x2160",
+          "context": "(30p/25p)\\n.[%2x]Stream Property : 3840x2160@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property :"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510850,
+          "text": "3840x2160",
+          "context": "60@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property : 1920X1080@120p/100p\\n.[%2x]Stream Propert"
+        },
+        {
+          "category": "chroma",
+          "offset": 8715585,
+          "text": "Yuv422",
+          "context": "teExecutorE.N3VDF31VdfYuvIndexVphUpdateYuvRepeaterE.N3VDF28VfxRgba8888ToYuv422ProcessorE.N3VDF21VphUpdateYuvProcessorE.N3VDF25VphUpdateYuvQfhdProcesso"
+        },
+        {
+          "category": "chroma",
+          "offset": 9198343,
+          "text": "yuv422",
+          "context": " %d.[TRK]: [STK_AUTO_SAL] MEMORY ALLOC ERROR.[TRK]: [STK] PARAM ERR - p_yuv422 : %08x.[TRK]: [STK] PARAM ERR - p_saturation_table : %08x.[TRK]: [STK] "
+        }
+      ]
+    },
+    {
+      "path": "initrd.img",
+      "size": 4134912,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 3807056,
+          "text": "QFHD",
+          "context": "EÐ\u0007ñÿ8.&\bð\u0001\b-±HFQF\u000b\"ý÷(î@³\u0001$¼B&F$Ò¸ñ.\u000f\fÐ¬B\u0006Ð\tñ .QF\u000b\"ý÷\u0018îÀ±\u00014¼B&F\u0014Ò¬B\u0006Ð`\u0001QFHD\u000b\"ý÷\fîX±\u00014¬B&FîÐ`\u0001QFHD\u000b\"ý÷.î.(æÑ¾B\u000eÐÛø\fOBò\u000fwb\u001cËø\f/ºB·ÝOö` Àò...ðIü\u0003HFÝé"
+        },
+        {
+          "category": "video_size",
+          "offset": 3807078,
+          "text": "QFHD",
+          "context": "(î@³\u0001$¼B&F$Ò¸ñ.\u000f\fÐ¬B\u0006Ð\tñ .QF\u000b\"ý÷\u0018îÀ±\u00014¼B&F\u0014Ò¬B\u0006Ð`\u0001QFHD\u000b\"ý÷\fîX±\u00014¬B&FîÐ`\u0001QFHD\u000b\"ý÷.î.(æÑ¾B\u000eÐÛø\fOBò\u000fwb\u001cËø\f/ºB·ÝOö` Àò...ðIü\u0003HFÝé\u0004ES\u0001ä\u0018Eñ.\u0005Íé.Eý÷\\íKò.>"
+        }
+      ]
+    },
+    {
+      "path": "initrd.img_unpacked/sbin/dosfsck",
+      "size": 64774,
+      "hits": [
+        {
+          "category": "video_size",
+          "offset": 12112,
+          "text": "QFHD",
+          "context": "EÐ\u0007ñÿ8.&\bð\u0001\b-±HFQF\u000b\"ý÷(î@³\u0001$¼B&F$Ò¸ñ.\u000f\fÐ¬B\u0006Ð\tñ .QF\u000b\"ý÷\u0018îÀ±\u00014¼B&F\u0014Ò¬B\u0006Ð`\u0001QFHD\u000b\"ý÷\fîX±\u00014¬B&FîÐ`\u0001QFHD\u000b\"ý÷.î.(æÑ¾B\u000eÐÛø\fOBò\u000fwb\u001cËø\f/ºB·ÝOö` Àò...ðIü\u0003HFÝé"
+        },
+        {
+          "category": "video_size",
+          "offset": 12134,
+          "text": "QFHD",
+          "context": "(î@³\u0001$¼B&F$Ò¸ñ.\u000f\fÐ¬B\u0006Ð\tñ .QF\u000b\"ý÷\u0018îÀ±\u00014¼B&F\u0014Ò¬B\u0006Ð`\u0001QFHD\u000b\"ý÷\fîX±\u00014¬B&FîÐ`\u0001QFHD\u000b\"ý÷.î.(æÑ¾B\u000eÐÛø\fOBò\u000fwb\u001cËø\f/ºB·ÝOö` Àò...ðIü\u0003HFÝé\u0004ES\u0001ä\u0018Eñ.\u0005Íé.Eý÷\\íKò.>"
+        }
+      ]
+    },
+    {
+      "path": "vmlinux.bin",
+      "size": 3955840,
+      "hits": [
+        {
+          "category": "oversampling",
+          "offset": 3436660,
+          "text": "scaling",
+          "context": "s/Kernel_131H/net/ipv4/tcp_input.c.<6>tcp_parse_options: Illegal window scaling value %d >14 received.\\n.<7>prune_queue: c=%x\\n.<3>%s: Impossible, sk->sk"
+        },
+        {
+          "category": "oversampling",
+          "offset": 3441770,
+          "text": "scaling",
+          "context": "lock.sysctl_ipv4_init.ip_local_reserved_ports.tcp_timestamps.tcp_window_scaling.tcp_sack.tcp_retrans_collapse.ip_default_ttl.ip_no_pmtu_disc.ip_nonloca"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "input": "samples\\private",
+  "ffprobe": ".tools/ffmpeg/ffmpeg-9.1-essentials_build/bin/ffprobe.exe",
+  "file_count": 4,
+  "files": [
+    {
+      "path": "samples\\private\\C0006.MP4",
+      "size": 201031971,
+      "sha256": "7ae012a62f3fe2f94eb16d928269ffda0248394cf1074f78c2ef658f83cff400",
+      "ffprobe_returncode": 0,
+      "video_streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "pix_fmt": "yuv420p",
+          "width": 3840,
+          "height": 2160,
+          "r_frame_rate": "30000/1001",
+          "avg_frame_rate": "30000/1001",
+          "bit_rate": "90022816",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "iec61966-2-4",
+          "color_primaries": "bt709",
+          "nb_frames": "525"
+        }
+      ],
+      "audio_streams": [
+        {
+          "codec_name": "pcm_s16be",
+          "sample_rate": "48000",
+          "channels": 2,
+          "bit_rate": "1536000"
+        }
+      ],
+      "format": {
+        "filename": "samples\\private\\C0006.MP4",
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "nb_stream_groups": 1,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "17.517500",
+        "size": "201031971",
+        "bit_rate": "91808521",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "XAVC",
+          "minor_version": "16785407",
+          "compatible_brands": "XAVCmp42iso2",
+          "creation_time": "2026-12-15T10:39:52.000000Z"
+        }
+      }
+    },
+    {
+      "path": "samples\\private\\C0007.MP4",
+      "size": 73342530,
+      "sha256": "9acb7a049a26db1a6c5ea842e1014805115f7c364cdffd19ddb831ca4d363612",
+      "ffprobe_returncode": 0,
+      "video_streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "pix_fmt": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30000/1001",
+          "avg_frame_rate": "30000/1001",
+          "bit_rate": "49185259",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "iec61966-2-4",
+          "color_primaries": "bt709",
+          "nb_frames": "345"
+        }
+      ],
+      "audio_streams": [
+        {
+          "codec_name": "pcm_s16be",
+          "sample_rate": "48000",
+          "channels": 2,
+          "bit_rate": "1536000"
+        }
+      ],
+      "format": {
+        "filename": "samples\\private\\C0007.MP4",
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "nb_stream_groups": 1,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "11.511500",
+        "size": "73342530",
+        "bit_rate": "50969920",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "XAVC",
+          "minor_version": "16785407",
+          "compatible_brands": "XAVCmp42iso2",
+          "creation_time": "2026-12-15T10:41:03.000000Z"
+        }
+      }
+    },
+    {
+      "path": "samples\\private\\C0008.MP4",
+      "size": 153740135,
+      "sha256": "a1a60c2d23b10468999319630dae13e6b852ab48660454728f9d1c9d6c1e21f4",
+      "ffprobe_returncode": 0,
+      "video_streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "pix_fmt": "yuv420p",
+          "width": 3840,
+          "height": 2160,
+          "r_frame_rate": "30000/1001",
+          "avg_frame_rate": "30000/1001",
+          "bit_rate": "92728497",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "iec61966-2-4",
+          "color_primaries": "bt709",
+          "nb_frames": "390"
+        }
+      ],
+      "audio_streams": [
+        {
+          "codec_name": "pcm_s16be",
+          "sample_rate": "48000",
+          "channels": 2,
+          "bit_rate": "1536000"
+        }
+      ],
+      "format": {
+        "filename": "samples\\private\\C0008.MP4",
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "nb_stream_groups": 1,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "13.013000",
+        "size": "153740135",
+        "bit_rate": "94514799",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "XAVC",
+          "minor_version": "16785407",
+          "compatible_brands": "XAVCmp42iso2",
+          "creation_time": "2026-12-15T10:41:49.000000Z"
+        }
+      }
+    },
+    {
+      "path": "samples\\private\\C0009.MP4",
+      "size": 89153255,
+      "sha256": "2cc7e93a6d6c61088db234fbcf47592379eac47551c5bd7484783abd8c908e63",
+      "ffprobe_returncode": 0,
+      "video_streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High",
+          "pix_fmt": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "30000/1001",
+          "avg_frame_rate": "30000/1001",
+          "bit_rate": "49109487",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "iec61966-2-4",
+          "color_primaries": "bt709",
+          "nb_frames": "420"
+        }
+      ],
+      "audio_streams": [
+        {
+          "codec_name": "pcm_s16be",
+          "sample_rate": "48000",
+          "channels": 2,
+          "bit_rate": "1536000"
+        }
+      ],
+      "format": {
+        "filename": "samples\\private\\C0009.MP4",
+        "nb_streams": 3,
+        "nb_programs": 0,
+        "nb_stream_groups": 1,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "14.014000",
+        "size": "89153255",
+        "bit_rate": "50893823",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "XAVC",
+          "minor_version": "16785407",
+          "compatible_brands": "XAVCmp42iso2",
+          "creation_time": "2026-12-15T10:42:23.000000Z"
+        }
+      }
+    }
+  ]
+}

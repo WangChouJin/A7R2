@@ -1,0 +1,32 @@
+[
+  {
+    "path": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha3_unpacked_unpacked\\av-cam.bin",
+    "size": 13386980,
+    "signatures": [],
+    "entropy": 7.142445,
+    "first_64_hex": "0a0000ea4f52494c040000004410544358105443b4105443681054437810544388105443981054439c105443a0105443a0089fe5ff10a0e32110c0e598089fe5"
+  },
+  {
+    "path": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha3_unpacked_unpacked\\vmlinux.bin",
+    "size": 3955840,
+    "signatures": [],
+    "entropy": 6.20262,
+    "first_64_hex": "d3f021e30d5a00eb109f10eeb1990aeb05a0b0e1c0990a0a2c308fe2100193e8044043e0048088e03a0000ebf39f0deb070000eb0cd09fe504e08fe20480a0e1"
+  },
+  {
+    "path": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha15_unpacked_unpacked\\bin\\scenario.elf",
+    "size": 5368,
+    "signatures": [
+      "ELF"
+    ],
+    "entropy": 5.078954,
+    "first_64_hex": "7f454c460101010000000000000000000200280001000000b988000034000000c01000000200000534002000080028001b001a00010000705c0d00005c8d0000"
+  },
+  {
+    "path": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha15_unpacked_unpacked\\sabin\\sa_avce_quality_zma.bin",
+    "size": 231044,
+    "signatures": [],
+    "entropy": 5.307322,
+    "first_64_hex": "aa0a13910400000201c1000283000100000000005a4d5f41564345513078303083000001010100000101000050500000000200005a5f41564345513030783030"
+  }
+]

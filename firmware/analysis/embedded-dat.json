@@ -1,0 +1,72 @@
+{
+  "installer": "firmware\\private\\original\\Update_ILCE7RM2V401.exe",
+  "installer_sha256": "257690fc2a8e3cc81cc0bfb257de89de3c4cd30c846526fba20c8ebfe2210cb8",
+  "dat": "firmware\\private\\original\\FirmwareData_ILCE7RM2V401.dat",
+  "dat_sha256": "4be43aa29547648bf247b18271b7fffb027b745d20a885170ed83e70c88ac2a3",
+  "dat_size": 265366704,
+  "is_lens": false,
+  "normal_usb_descriptors": [
+    [
+      1356,
+      1096
+    ],
+    [
+      1356,
+      1149
+    ],
+    [
+      1356,
+      2016
+    ],
+    [
+      1356,
+      2017
+    ],
+    [
+      1356,
+      2034
+    ],
+    [
+      1356,
+      2035
+    ],
+    [
+      1356,
+      2048
+    ],
+    [
+      1356,
+      2049
+    ],
+    [
+      1356,
+      2052
+    ],
+    [
+      1356,
+      2053
+    ],
+    [
+      1356,
+      1999
+    ],
+    [
+      1356,
+      1991
+    ],
+    [
+      1356,
+      1992
+    ]
+  ],
+  "updater_usb_descriptors": [
+    [
+      1356,
+      994
+    ]
+  ],
+  "found_magic_offsets": [
+    454002
+  ],
+  "failed_attempts": []
+}

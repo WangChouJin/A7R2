@@ -1,0 +1,768 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha3_unpacked_unpacked\\av-cam.bin",
+  "scanned_files": 1,
+  "skipped_large_files": 0,
+  "totals": {
+    "ten_bit": 0,
+    "ten_bit_formats": 0,
+    "deep_color": 13,
+    "oversampling": 0,
+    "video_size": 30,
+    "chroma": 2,
+    "sensor": 19,
+    "scale": 30,
+    "size": 30
+  },
+  "files": [
+    {
+      "path": "av-cam.bin",
+      "size": 13386980,
+      "hits": [
+        {
+          "category": "deep_color",
+          "offset": 8906473,
+          "text": "ColorDepth",
+          "context": "kErr@%s[PP_WBShiftFilterType] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthGreen] cur:%d r"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906530,
+          "text": "ColorDepth",
+          "context": "CheckErr@%s[PP_ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthBlue] cur:%d "
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906589,
+          "text": "ColorDepth",
+          "context": "eckErr@%s[PP_ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthBlue] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthCyan] cur:%d r"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906647,
+          "text": "ColorDepth",
+          "context": "heckErr@%s[PP_ColorDepthBlue] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthCyan] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthMagenta] cur:%"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906705,
+          "text": "ColorDepth",
+          "context": "heckErr@%s[PP_ColorDepthCyan] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthMagenta] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthYellow] cur"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906766,
+          "text": "ColorDepth",
+          "context": "kErr@%s[PP_ColorDepthMagenta] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthYellow] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorSaturation] cur:%"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917056,
+          "text": "ColorDepth",
+          "context": "heckErr@%s[movie_af_drive_speed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthGreen] cur:%d req:"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917110,
+          "text": "ColorDepth",
+          "context": " ParamCheckErr@%s[ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthBlue] cur:%d req"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917166,
+          "text": "ColorDepth",
+          "context": "aramCheckErr@%s[ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthBlue] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthCyan] cur:%d req:"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917221,
+          "text": "ColorDepth",
+          "context": "ParamCheckErr@%s[ColorDepthBlue] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthCyan] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthMagenta] cur:%d r"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917276,
+          "text": "ColorDepth",
+          "context": "ParamCheckErr@%s[ColorDepthCyan] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthMagenta] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthYellow] cur:%d"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917334,
+          "text": "ColorDepth",
+          "context": "amCheckErr@%s[ColorDepthMagenta] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthYellow] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixRR] cur:%d re"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8921181,
+          "text": "ColorDepth",
+          "context": "CheckSetStrobeControlMode.CheckSetETelecon.CheckSetStepZoomMode.CheckSetColorDepth.CheckSetLongExpNR.CheckSetShadingCorrection.CheckSetStillColorSpace.Che"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510450,
+          "text": "1920x1080",
+          "context": " / 576@50i\\n.[%2x]Stream Property : 1280x720@24p\\n.[%2x]Stream Property : 1920x1080(1280x720,640x480)@60p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510510,
+          "text": "1920x1080",
+          "context": " Property : 1920x1080(1280x720,640x480)@60p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property :"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510551,
+          "text": "1920x1080",
+          "context": "0p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 19"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510592,
+          "text": "1920x1080",
+          "context": "60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 1920x1080@60p/50p(30p/25p)\\n.[%2x]Stream Pro"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510630,
+          "text": "1920x1080",
+          "context": "80@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 1920x1080@60p/50p(30p/25p)\\n.[%2x]Stream Property : 1280x720@30p/25p\\n.[%2x]Stream "
+        },
+        {
+          "category": "video_size",
+          "offset": 8510771,
+          "text": "3840x2160",
+          "context": "[%2x]Stream Property : 640x480@60p/50p(30p/25p)\\n.[%2x]Stream Property : 3840x2160@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 38"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510809,
+          "text": "3840x2160",
+          "context": "(30p/25p)\\n.[%2x]Stream Property : 3840x2160@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property :"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510850,
+          "text": "3840x2160",
+          "context": "60@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property : 1920X1080@120p/100p\\n.[%2x]Stream Propert"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510891,
+          "text": "1920X1080",
+          "context": "30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property : 1920X1080@120p/100p\\n.[%2x]Stream Property : 1280x720@240p/200p\\n.[%2x]streamProper"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523431,
+          "text": "3840x2160",
+          "context": "0_1080 \\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_24P_3840x2160_100Mbps\\n.cdcIf/ExCodecEnc.cpp.[EXCODECENC][%d][%s] setVRCS_Params = &m_"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523534,
+          "text": "3840x2160",
+          "context": "cEnc.cpp.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_24P_3840x2160_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523615,
+          "text": "3840x2160",
+          "context": "_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_3840x2160_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523697,
+          "text": "3840x2160",
+          "context": "100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_3840x2160_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523778,
+          "text": "3840x2160",
+          "context": "_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_3840x2160_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523860,
+          "text": "3840x2160",
+          "context": "100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_3840x2160_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523942,
+          "text": "1920x1080",
+          "context": "60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P_1920x1080_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524025,
+          "text": "1920x1080",
+          "context": "00Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCr"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524122,
+          "text": "1920x1080",
+          "context": "CENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCrank_120P_to_30P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCr"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524219,
+          "text": "1920x1080",
+          "context": "CENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCrank_120P_to_24P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100P"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524301,
+          "text": "1920x1080",
+          "context": "60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100P_1920x1080_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524384,
+          "text": "1920x1080",
+          "context": "00Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCr"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524481,
+          "text": "1920x1080",
+          "context": "CENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCrank_100P_to_25P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_240P"
+        },
+        {
+          "category": "video_size",
+          "offset": 8528349,
+          "text": "1920x1080",
+          "context": "_ACT_ENC&, UInt32, const DefCdcIf::EncModeInfo_t&, UInt32).[EXCDCENCMP][1920x1080 50p][ActEnc] VInType[0x%02X]\\n.[EXCDCENCMP][1920x1080 25p][ActEnc] VInTy"
+        },
+        {
+          "category": "video_size",
+          "offset": 8528402,
+          "text": "1920x1080",
+          "context": "nt32).[EXCDCENCMP][1920x1080 50p][ActEnc] VInType[0x%02X]\\n.[EXCDCENCMP][1920x1080 25p][ActEnc] VInType[0x%02X]\\n.[EXCDCENCMP][1440x1080 50i][ActEnc] VInTy"
+        },
+        {
+          "category": "video_size",
+          "offset": 8529669,
+          "text": "1920x1080",
+          "context": "eq] idx[%d] HTick[%d] MaxNd[%d] MaxN[%d] MaxM[%d] M3s[%d]\\n.[EXCDCENCMP][1920x1080 25p][SetSeq] idx[%d] HTick[%d] MaxNd[%d] MaxN[%d] MaxM[%d] M3s[%d]\\n.[EX"
+        },
+        {
+          "category": "video_size",
+          "offset": 8529760,
+          "text": "1920x1080",
+          "context": "eq] idx[%d] HTick[%d] MaxNd[%d] MaxN[%d] MaxM[%d] M3s[%d]\\n.[EXCDCENCMP][1920x1080 50p][SetSeq] idx[%d] HTick[%d] MaxNd[%d] MaxN[%d] MaxM[%d] M3s[%d]\\n.__i"
+        },
+        {
+          "category": "video_size",
+          "offset": 8685439,
+          "text": "qfhd",
+          "context": ", VDF::SubsystemAccessorIf*, bool).VDF::VDF_ERR VDF::set_vph_input_info_qfhd(__uint32_t*, VPH_ENUM_INPUT_ASPECT, VDF::SubsystemAccessorIf*, VPH_CMD_"
+        },
+        {
+          "category": "video_size",
+          "offset": 8689912,
+          "text": "QFHD",
+          "context": "hg=%x.[VDF] can't alloc HDMI video Infra Pin err = %x.[VDF] HDMI_FORMAT_QFHD HDMI_FRAMERATE SET =%x.[VDF] HDMI_VIDEO send on/off=%x, handle=%x.     "
+        },
+        {
+          "category": "video_size",
+          "offset": 8691033,
+          "text": "Qfhd",
+          "context": "VDF24VdfNullYuvForceMuteStateE.N3VDF17YuvForceMuteStateE.N3VDF25YuvIndexQfhdMemoryManagerE.N3VDF29YuvIndexQfhdMemoryManagerImplE.N3VDF28YuvWorkMemAl"
+        },
+        {
+          "category": "video_size",
+          "offset": 8691067,
+          "text": "Qfhd",
+          "context": "DF17YuvForceMuteStateE.N3VDF25YuvIndexQfhdMemoryManagerE.N3VDF29YuvIndexQfhdMemoryManagerImplE.N3VDF28YuvWorkMemAllocOpenProcessorE.SetYuvLayoutCmdE"
+        },
+        {
+          "category": "chroma",
+          "offset": 8715585,
+          "text": "Yuv422",
+          "context": "teExecutorE.N3VDF31VdfYuvIndexVphUpdateYuvRepeaterE.N3VDF28VfxRgba8888ToYuv422ProcessorE.N3VDF21VphUpdateYuvProcessorE.N3VDF25VphUpdateYuvQfhdProcesso"
+        },
+        {
+          "category": "chroma",
+          "offset": 9198343,
+          "text": "yuv422",
+          "context": " %d.[TRK]: [STK_AUTO_SAL] MEMORY ALLOC ERROR.[TRK]: [STK] PARAM ERR - p_yuv422 : %08x.[TRK]: [STK] PARAM ERR - p_saturation_table : %08x.[TRK]: [STK] "
+        },
+        {
+          "category": "sensor",
+          "offset": 8750196,
+          "text": "croP",
+          "context": " use CH_1.ImagerCommon::SetCISIFRequest do not use CH_1.ImagerCommon::MacroPowerOnRequest do not use CH_1.ImagerCommon::Update_MacroRxEnable do not "
+        },
+        {
+          "category": "sensor",
+          "offset": 8754883,
+          "text": "readMode",
+          "context": "ixels: work1 is shortage. req%dpt, act%dpt.ConvZ1C/ConvDFI : can't find readMode %d.ConvZ1C/ConvDFI: no match bankIndex %d.ConvZ1C/ConvDFI: TmpBuffer Fu"
+        },
+        {
+          "category": "sensor",
+          "offset": 8755745,
+          "text": "readmode",
+          "context": "c over. spec%dpt det%dpt.DefectAddres is NULL.Err SA.Load_MendPosition: readmode%d is not found..MergeError: work shortage.MergeError: adj + usr.MergeEr"
+        },
+        {
+          "category": "sensor",
+          "offset": 8755958,
+          "text": "READMODE",
+          "context": "er12S_BUFFERINFOE.AdjustCmd Select error : illegal Cmd.numCorrectMode > READMODE_NUM_MAX..Init_BankInfo read:%d bank:%d Counted:%d maxPosNum:%d.shadowUs"
+        },
+        {
+          "category": "sensor",
+          "offset": 8757223,
+          "text": "readMode",
+          "context": " SetZitLog_DefectLvAndPos() dataAdr NULL.ZIT:: SetZitLog_DefectPosNum() readModeIdx error: %d\\n.Copy_IntegratedBuffer: inputType is not supported..Copy_I"
+        },
+        {
+          "category": "sensor",
+          "offset": 8758508,
+          "text": "readmode",
+          "context": "Input format..ZitSA_ConvDdc: outBuffer overflow2..ZIT ConvThin: Invalid readmode:%d.ZIT ConvThin: saParamBuf is shortage. %d %d.ZIT ConvThin: outPutBuff"
+        },
+        {
+          "category": "sensor",
+          "offset": 8827747,
+          "text": "crop",
+          "context": "Err:SetDistMode1ForSync imager_type, %d.TC:DIST:Err:SetDistMode1ForSync crop_type, %d.TC:DIST:Err:SetDistMode1ForSync dual_cam_mode, %d.TC:DIST:Err:"
+        },
+        {
+          "category": "sensor",
+          "offset": 8828080,
+          "text": "crop",
+          "context": "IST:Err:SetModeForCapture imager_type, %d.TC:DIST:Err:SetModeForCapture crop_type, %d.TC:DIST:Err:SetDistModeForCapture dist_corr_sw, %d.TC:DIST:Err"
+        },
+        {
+          "category": "sensor",
+          "offset": 8851661,
+          "text": "read_mode",
+          "context": " 0x%x.[PBX] cap_iso_cont     = 0x%x.[PBX] cap_mode         = 0x%x.[PBX] read_mode_coding = 0x%x.uc_pbx_sadclass_p0_pdrate           = 0x%x.uc_pbx_sadclas"
+        },
+        {
+          "category": "sensor",
+          "offset": 8874933,
+          "text": "crop",
+          "context": "eeAll state Error: %d.RawMemMgr) ReserveAll State Err: now state. %x.%s crop_type Unknown!(%x).RawMemManager_MemBuffer.cpp.GetMemBuffTypeBase_Normal"
+        },
+        {
+          "category": "sensor",
+          "offset": 8888953,
+          "text": "Crop",
+          "context": "id SWEEP_LENGTH.%s ImageSize == 0 (%3d) !!.%s Invalid Aspect.%s Invalid Crop Mode.%s ImageSize == 0 (%3d, %3d) !!.%s: NULL check Err.%s: H DestSize "
+        },
+        {
+          "category": "sensor",
+          "offset": 8889540,
+          "text": "crop",
+          "context": "omBackup.GetPrelightImagerDriveMode.CaptureUtilityImager.cpp.%s capture_crop_type Invalid!(%x).getDriveModeSizeRatio Error!(%x) max %x, cur %x.%s ca"
+        },
+        {
+          "category": "sensor",
+          "offset": 8889622,
+          "text": "crop",
+          "context": "Invalid!(%x).getDriveModeSizeRatio Error!(%x) max %x, cur %x.%s capture_crop_type Unknown!(%x).GetImagerDriveMode.ConvertQualityForBKID.ReadBackup_S"
+        },
+        {
+          "category": "sensor",
+          "offset": 8915347,
+          "text": "crop",
+          "context": "aramCheckErr@%s[e_apsc_mode] cur:%d req:%d.LiroSeq ParamCheckErr@%s[cap_crop_type] cur:%d req:%d.LiroSeq ParamCheckErr@%s[e_set_img_frame_size] cur:"
+        },
+        {
+          "category": "sensor",
+          "offset": 8931205,
+          "text": "Crop",
+          "context": "RcExpandClopInfo: MagFocus[%u] ExpFocusMode[%u] Ratio[0x%X].Get EEFrame-CropFrame Ratio API(Imager API) Error %x.Capture::GetImageAspectFromBackup()"
+        },
+        {
+          "category": "sensor",
+          "offset": 9058268,
+          "text": "crop",
+          "context": "ig->baseband_compressed_flag     = %x \\n.[VIDENCSTAT]mojitoConfig->frame_cropping_flag          = %x \\n.[VIDENCSTAT]mojitoConfig->frame_cropping_botto"
+        },
+        {
+          "category": "sensor",
+          "offset": 9058330,
+          "text": "crop",
+          "context": "ig->frame_cropping_flag          = %x \\n.[VIDENCSTAT]mojitoConfig->frame_cropping_bottom_offset = %x \\n.[VIDENCSTAT]mojitoConfig->pts_initial_value   "
+        },
+        {
+          "category": "sensor",
+          "offset": 9069453,
+          "text": "crop",
+          "context": "cal_offset = %d\\n.[CONFIG] baseband_compressed_flag = %d\\n.[CONFIG] frame_cropping_flag   = %d\\n.[CONFIG] frame_cropping_bottom_offset = %d\\n.[CONFIG] p"
+        },
+        {
+          "category": "sensor",
+          "offset": 9069490,
+          "text": "crop",
+          "context": "mpressed_flag = %d\\n.[CONFIG] frame_cropping_flag   = %d\\n.[CONFIG] frame_cropping_bottom_offset = %d\\n.[CONFIG] pts_initial_value     = %d\\n.[CONFIG] d"
+        },
+        {
+          "category": "scale",
+          "offset": 7786786,
+          "text": "resize",
+          "context": "replace...basic_string::insert....basic_string::append....basic_string::resize....basic_string::_S_construct NULL not valid...basic_string::basic_stri"
+        },
+        {
+          "category": "scale",
+          "offset": 8451558,
+          "text": "reSize",
+          "context": "ideoEsBufferStartAddress: 0x%x\\n.[CdcCtrlEnc][ERR]ACT_ENC PARAM ERR pictureSizeH             : %d\\n.[CdcCtrlEnc][ERR]ACT_ENC PARAM ERR pictureSizeV     "
+        },
+        {
+          "category": "scale",
+          "offset": 8451624,
+          "text": "reSize",
+          "context": " pictureSizeH             : %d\\n.[CdcCtrlEnc][ERR]ACT_ENC PARAM ERR pictureSizeV             : %d\\n.[CdcCtrlEnc][ERR]ACT_ENC PARAM ERR pictureQuality   "
+        },
+        {
+          "category": "scale",
+          "offset": 8467295,
+          "text": "reSize",
+          "context": "eoInfoStartIndexNum      = %#x\\n.audioInfoStartIndexNum      = %#x\\n.pictureSizeH                = %#x\\n.pictureSizeV                = %#x\\n.pictureQualit"
+        },
+        {
+          "category": "scale",
+          "offset": 8467330,
+          "text": "reSize",
+          "context": "ioInfoStartIndexNum      = %#x\\n.pictureSizeH                = %#x\\n.pictureSizeV                = %#x\\n.pictureQuality              = %#x\\n.pictureType  "
+        },
+        {
+          "category": "scale",
+          "offset": 8479821,
+          "text": "reSize",
+          "context": "eoInfoStartIndexNum      = %#d\\n.audioInfoStartIndexNum      = %#d\\n.pictureSizeH                = %#d\\n.pictureSizeV                = %#d\\n.esHorizontalS"
+        },
+        {
+          "category": "scale",
+          "offset": 8479856,
+          "text": "reSize",
+          "context": "ioInfoStartIndexNum      = %#d\\n.pictureSizeH                = %#d\\n.pictureSizeV                = %#d\\n.esHorizontalSize            = %#d\\n.thumbnailRec "
+        },
+        {
+          "category": "scale",
+          "offset": 8481723,
+          "text": "reSize",
+          "context": ".videoInfoStartIndexNum     :%#x\\n.audioInfoStartIndexNum     :%#x\\n.pictureSizeH               :%#x\\n.pictureSizeV               :%#x\\n.pictureQuality   "
+        },
+        {
+          "category": "scale",
+          "offset": 8481756,
+          "text": "reSize",
+          "context": ".audioInfoStartIndexNum     :%#x\\n.pictureSizeH               :%#x\\n.pictureSizeV               :%#x\\n.pictureQuality             :%#x\\n.pictureType      "
+        },
+        {
+          "category": "scale",
+          "offset": 8576441,
+          "text": "Resize",
+          "context": "%d error FieldStill=%#x\\n.[AVCDPRMCHK]File:%s, Func:%s(), Line:%d error HResizeModeOut=%#x\\n.[AVCDPRMCHK]File:%s, Func:%s(), Line:%d error DispStartVOff"
+        },
+        {
+          "category": "scale",
+          "offset": 8578478,
+          "text": "SCALE",
+          "context": "]INVALID_NUM_UNITS_IN_TICK NumUnitsInTick[%d]\\n.[ENCSEQPRM ]INVALID_TIME_SCALE TimeScale[%d]\\n.[ENCSEQPRM ]MaxMParam MaxMParam[%d]\\n.[ENCSEQPRM ]MaxNPar"
+        },
+        {
+          "category": "scale",
+          "offset": 8578488,
+          "text": "Scale",
+          "context": "UM_UNITS_IN_TICK NumUnitsInTick[%d]\\n.[ENCSEQPRM ]INVALID_TIME_SCALE TimeScale[%d]\\n.[ENCSEQPRM ]MaxMParam MaxMParam[%d]\\n.[ENCSEQPRM ]MaxNParam[%d]\\n.[V"
+        },
+        {
+          "category": "scale",
+          "offset": 8587015,
+          "text": "reSize",
+          "context": "ideoInfoStartIndexNum        %d\\n.audioInfoStartIndexNum        %d\\n.pictureSizeH                  %d\\n.pictureSizeV                  %d\\n.pictureQuality "
+        },
+        {
+          "category": "scale",
+          "offset": 8587049,
+          "text": "reSize",
+          "context": "udioInfoStartIndexNum        %d\\n.pictureSizeH                  %d\\n.pictureSizeV                  %d\\n.pictureQuality                %d\\n.pictureType    "
+        },
+        {
+          "category": "scale",
+          "offset": 8606613,
+          "text": "RESIZE",
+          "context": "Unknown Msg Id..MSG_ID_SDF_PAINT_IMAGE.MSG_ID_SDF_COPY_IMAGE.MSG_ID_SDF_RESIZE_ROTATE.MSG_ID_SDF_RESIZE_ROTATE_LOWSPEED.MSG_ID_SDF_ENCODE_JPEG.MSG_ID_"
+        },
+        {
+          "category": "scale",
+          "offset": 8606638,
+          "text": "RESIZE",
+          "context": "F_PAINT_IMAGE.MSG_ID_SDF_COPY_IMAGE.MSG_ID_SDF_RESIZE_ROTATE.MSG_ID_SDF_RESIZE_ROTATE_LOWSPEED.MSG_ID_SDF_ENCODE_JPEG.MSG_ID_SDF_DECODE_JPEG.MSG_ID_SD"
+        },
+        {
+          "category": "scale",
+          "offset": 8606925,
+          "text": "RESIZE",
+          "context": "_EFFECT.MSG_ID_SDF_IMAGE_MIX.MSG_ID_SDF_SPLIT_ENCODE.MSG_ID_SDF_DEVELOP_RESIZE.MSG_ID_SDF_SCN_ENCODE.MSG_ID_SDF_SCN_ENCODE_WITH_THM.MSG_ID_SDF_CCNR_EN"
+        },
+        {
+          "category": "scale",
+          "offset": 8607176,
+          "text": "RESIZE",
+          "context": "THM_ENCODE.MSG_ID_SDF_JPEG_SORT.MSG_ID_SDF_DIST_ENCODE.MSG_ID_SDF_SPLIT_RESIZE.MSG_ID_SDF_FACE_RESIZE.MSG_ID_SDF_CCNR_RESIZE.MSG_ID_SDF_SET_DATE_IMAGE"
+        },
+        {
+          "category": "scale",
+          "offset": 8607199,
+          "text": "RESIZE",
+          "context": "PEG_SORT.MSG_ID_SDF_DIST_ENCODE.MSG_ID_SDF_SPLIT_RESIZE.MSG_ID_SDF_FACE_RESIZE.MSG_ID_SDF_CCNR_RESIZE.MSG_ID_SDF_SET_DATE_IMAGE_PARAM.MSG_ID_SDF_SET_D"
+        },
+        {
+          "category": "scale",
+          "offset": 8607222,
+          "text": "RESIZE",
+          "context": "T_ENCODE.MSG_ID_SDF_SPLIT_RESIZE.MSG_ID_SDF_FACE_RESIZE.MSG_ID_SDF_CCNR_RESIZE.MSG_ID_SDF_SET_DATE_IMAGE_PARAM.MSG_ID_SDF_SET_DATE_IMAGE_PARAM_DUAL.MS"
+        },
+        {
+          "category": "scale",
+          "offset": 8607314,
+          "text": "RESIZE",
+          "context": "T_DATE_IMAGE_PARAM.MSG_ID_SDF_SET_DATE_IMAGE_PARAM_DUAL.MSG_ID_SDF_DIST_RESIZE.MSG_ID_SDF_DEVELOP_RESIZE_APL.MSG_ID_DIST_RESIZE_APL.MSG_ID_SDF_DIST_RE"
+        },
+        {
+          "category": "scale",
+          "offset": 8607340,
+          "text": "RESIZE",
+          "context": "SDF_SET_DATE_IMAGE_PARAM_DUAL.MSG_ID_SDF_DIST_RESIZE.MSG_ID_SDF_DEVELOP_RESIZE_APL.MSG_ID_DIST_RESIZE_APL.MSG_ID_SDF_DIST_RESIZE_NO_TANZ.MSG_ID_SDF_PT"
+        },
+        {
+          "category": "scale",
+          "offset": 8607363,
+          "text": "RESIZE",
+          "context": "M_DUAL.MSG_ID_SDF_DIST_RESIZE.MSG_ID_SDF_DEVELOP_RESIZE_APL.MSG_ID_DIST_RESIZE_APL.MSG_ID_SDF_DIST_RESIZE_NO_TANZ.MSG_ID_SDF_PTM_COUNT.MSG_ID_SDF_COPY"
+        },
+        {
+          "category": "scale",
+          "offset": 8607390,
+          "text": "RESIZE",
+          "context": "ZE.MSG_ID_SDF_DEVELOP_RESIZE_APL.MSG_ID_DIST_RESIZE_APL.MSG_ID_SDF_DIST_RESIZE_NO_TANZ.MSG_ID_SDF_PTM_COUNT.MSG_ID_SDF_COPY_IMAGE(REC).MSG_ID_SDF_RESI"
+        },
+        {
+          "category": "scale",
+          "offset": 8607464,
+          "text": "RESIZE",
+          "context": "SIZE_NO_TANZ.MSG_ID_SDF_PTM_COUNT.MSG_ID_SDF_COPY_IMAGE(REC).MSG_ID_SDF_RESIZE_ROTATE(REC).MSG_ID_SDF_RESIZE_ROTATE_LOWSPEED(REC).MSG_ID_SDF_SPC_EFFEC"
+        },
+        {
+          "category": "scale",
+          "offset": 8607494,
+          "text": "RESIZE",
+          "context": "UNT.MSG_ID_SDF_COPY_IMAGE(REC).MSG_ID_SDF_RESIZE_ROTATE(REC).MSG_ID_SDF_RESIZE_ROTATE_LOWSPEED(REC).MSG_ID_SDF_SPC_EFFECT.[SDF][RCV]  MSG ID: %s REQ I"
+        },
+        {
+          "category": "scale",
+          "offset": 8616958,
+          "text": "Resize",
+          "context": " Pause\\n.[SDF] InfraMultiCast Unregist COMP\\n.CheckPtmMax.9ApiRedEye.15ApiResizeRotate.ApiResizeRotate.cpp.[SDF][ERROR]     ErrCode: 0x%x in %s() [%s (l"
+        },
+        {
+          "category": "scale",
+          "offset": 8616974,
+          "text": "Resize",
+          "context": "fraMultiCast Unregist COMP\\n.CheckPtmMax.9ApiRedEye.15ApiResizeRotate.ApiResizeRotate.cpp.[SDF][ERROR]     ErrCode: 0x%x in %s() [%s (line %d)]\\n.[SDF]["
+        },
+        {
+          "category": "scale",
+          "offset": 8617749,
+          "text": "Resize",
+          "context": "cSdsUnitDataOffset : %#x \\n.SetRcFilterParam.AllCommandStartProcess.18ApiResizeRotateRec.12ApiScnEncode.[SDF] !!!!!!!!Scn Encode Retry %d!!!!!!!!\\n.[SDF"
+        },
+        {
+          "category": "scale",
+          "offset": 8617975,
+          "text": "Resize",
+          "context": "!!!!\\n.19ApiScnEncodeWithThm.14ApiSpicaEffect.14ApiSplitEncode.14ApiSplitResize.10ApiThmCopy.12ApiThmEncode.10ApiUtility.[SDF] PIN CONNECT IN  : %#x \\n."
+        },
+        {
+          "category": "size",
+          "offset": 1034845,
+          "text": "Fhd",
+          "context": "!\u0001\".£\u0001#j\u0002£\u0003XK{Dðõñ{÷ý£j\u0011!\u0001\".ãj\u0001SK{Dðéñ\u0012!.\" jðð.\"\u0012!(dàjðð1Fhdèi~÷;þèi1F÷yüèiðöX±èi\u0001!ðyöèi\u0001!~÷cþ(Fÿ÷`ÿ\u0006àèiðD÷\u0010±(Fÿ÷rÿ3}\u0017+\tÑ\u0005ñH\u0007!F"
+        },
+        {
+          "category": "size",
+          "offset": 1242488,
+          "text": "fhD",
+          "context": "R0E¿Oð.\bOð\u0001\b\u0003àOð\u0001\b.àFûºZCKB\\nÝ.#(F\u0001!FJFSF.ºðò\u0006F\u001dá¸ñ.\u000f.ð\u0002\u0019¨\u0005ðùfhD\"\u0005¨1Fîóþê(F!F\u0017\"\u0016«.ºðfð\u0006Fh±\u0004#.!èH.@ @òcC\u0002\u0003Fò\u0011\u0002OôþsÛà\u0019¨\u0016©bh\u0005ðúûh!F8`J"
+        },
+        {
+          "category": "size",
+          "offset": 2863720,
+          "text": "FHd",
+          "context": "ø¿0[±TK±¨áX¤óøRH±©\u0002\"xD.#ñÿPL@!\u001a |D_õÿ\u0004 ó.ÿch\u001d\u001bhB\u001fÐóÊþch\u001dh\u001ah\u0004\u001bFHd\bxD#Fñ|ü\u0004 .!\"Fú÷%ÿ»|\u0013ð\u0004\u000f\u0003Ð@HxD`õûû~\u0013ð\u0002\u000f\u0001Ðú÷aù»|\u0013ð\u0001\u000f%Ð:HxD`õû à8K{Dþ÷"
+        },
+        {
+          "category": "size",
+          "offset": 4589052,
+          "text": "FHD",
+          "context": "\u0016KèXKòÿ\u0006c\\±ô÷\"ú\u0013K\u0006!\u0002\"{Dè\u0018.\u0011K{DEò¥þ\u0010HxDKòÿ F\b°½èðE \t.ZID.p.HD.¥HD.FHD.HD.4m..GHD.)HD.\u0018-..GD.ÓGD.*;r.\u0013µ\u0001±b¹ô÷ïù\u0016KOô\u0014\u0006!{D.\u0014K\u0002\"\u0001{D\u001dà\bF\u0011FLò\f"
+        },
+        {
+          "category": "size",
+          "offset": 5867067,
+          "text": "FHD",
+          "context": "+\fþ÷úýOð\t\\nmà\u0006ª.#\u0004Bø\u0004=\u0004«ÿ÷NþF.(bÑ8Fÿ÷\u0019ø\u0003hÓø\u00041G ±¸ñ\u0001\u000f\u0011ÑÝø\u0014AF8FJFÿ÷ùAFHDÝø\u0010\u00058FJFÿ÷ùHD\u0004\u0005¸ñ\u0003\u000f+D#`\u0004+D3`\u0012ÑøY0{¹¸i\u0003hÓø¸0GH¹8F)Fÿ÷ÿ `3hB+Ò0`"
+        },
+        {
+          "category": "size",
+          "offset": 8510450,
+          "text": "1920x1080",
+          "context": " / 576@50i\\n.[%2x]Stream Property : 1280x720@24p\\n.[%2x]Stream Property : 1920x1080(1280x720,640x480)@60p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2"
+        },
+        {
+          "category": "size",
+          "offset": 8510510,
+          "text": "1920x1080",
+          "context": " Property : 1920x1080(1280x720,640x480)@60p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property :"
+        },
+        {
+          "category": "size",
+          "offset": 8510551,
+          "text": "1920x1080",
+          "context": "0p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 19"
+        },
+        {
+          "category": "size",
+          "offset": 8510592,
+          "text": "1920x1080",
+          "context": "60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 1920x1080@60p/50p(30p/25p)\\n.[%2x]Stream Pro"
+        },
+        {
+          "category": "size",
+          "offset": 8510630,
+          "text": "1920x1080",
+          "context": "80@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 1920x1080@60p/50p(30p/25p)\\n.[%2x]Stream Property : 1280x720@30p/25p\\n.[%2x]Stream "
+        },
+        {
+          "category": "size",
+          "offset": 8510771,
+          "text": "3840x2160",
+          "context": "[%2x]Stream Property : 640x480@60p/50p(30p/25p)\\n.[%2x]Stream Property : 3840x2160@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 38"
+        },
+        {
+          "category": "size",
+          "offset": 8510809,
+          "text": "3840x2160",
+          "context": "(30p/25p)\\n.[%2x]Stream Property : 3840x2160@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property :"
+        },
+        {
+          "category": "size",
+          "offset": 8510850,
+          "text": "3840x2160",
+          "context": "60@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property : 1920X1080@120p/100p\\n.[%2x]Stream Propert"
+        },
+        {
+          "category": "size",
+          "offset": 8510891,
+          "text": "1920X1080",
+          "context": "30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property : 1920X1080@120p/100p\\n.[%2x]Stream Property : 1280x720@240p/200p\\n.[%2x]streamProper"
+        },
+        {
+          "category": "size",
+          "offset": 8523431,
+          "text": "3840x2160",
+          "context": "0_1080 \\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_24P_3840x2160_100Mbps\\n.cdcIf/ExCodecEnc.cpp.[EXCODECENC][%d][%s] setVRCS_Params = &m_"
+        },
+        {
+          "category": "size",
+          "offset": 8523534,
+          "text": "3840x2160",
+          "context": "cEnc.cpp.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_24P_3840x2160_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_"
+        },
+        {
+          "category": "size",
+          "offset": 8523615,
+          "text": "3840x2160",
+          "context": "_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_3840x2160_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P"
+        },
+        {
+          "category": "size",
+          "offset": 8523697,
+          "text": "3840x2160",
+          "context": "100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_3840x2160_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_"
+        },
+        {
+          "category": "size",
+          "offset": 8523778,
+          "text": "3840x2160",
+          "context": "_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_3840x2160_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P"
+        },
+        {
+          "category": "size",
+          "offset": 8523860,
+          "text": "3840x2160",
+          "context": "100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_3840x2160_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P"
+        },
+        {
+          "category": "size",
+          "offset": 8523942,
+          "text": "1920x1080",
+          "context": "60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P_1920x1080_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120"
+        },
+        {
+          "category": "size",
+          "offset": 8524025,
+          "text": "1920x1080",
+          "context": "00Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCr"
+        },
+        {
+          "category": "size",
+          "offset": 8524122,
+          "text": "1920x1080",
+          "context": "CENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCrank_120P_to_30P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCr"
+        },
+        {
+          "category": "size",
+          "offset": 8524219,
+          "text": "1920x1080",
+          "context": "CENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCrank_120P_to_24P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100P"
+        },
+        {
+          "category": "size",
+          "offset": 8524301,
+          "text": "1920x1080",
+          "context": "60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100P_1920x1080_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100"
+        },
+        {
+          "category": "size",
+          "offset": 8524384,
+          "text": "1920x1080",
+          "context": "00Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCr"
+        },
+        {
+          "category": "size",
+          "offset": 8524481,
+          "text": "1920x1080",
+          "context": "CENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCrank_100P_to_25P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_240P"
+        },
+        {
+          "category": "size",
+          "offset": 8528349,
+          "text": "1920x1080",
+          "context": "_ACT_ENC&, UInt32, const DefCdcIf::EncModeInfo_t&, UInt32).[EXCDCENCMP][1920x1080 50p][ActEnc] VInType[0x%02X]\\n.[EXCDCENCMP][1920x1080 25p][ActEnc] VInTy"
+        },
+        {
+          "category": "size",
+          "offset": 8528402,
+          "text": "1920x1080",
+          "context": "nt32).[EXCDCENCMP][1920x1080 50p][ActEnc] VInType[0x%02X]\\n.[EXCDCENCMP][1920x1080 25p][ActEnc] VInType[0x%02X]\\n.[EXCDCENCMP][1440x1080 50i][ActEnc] VInTy"
+        },
+        {
+          "category": "size",
+          "offset": 8529669,
+          "text": "1920x1080",
+          "context": "eq] idx[%d] HTick[%d] MaxNd[%d] MaxN[%d] MaxM[%d] M3s[%d]\\n.[EXCDCENCMP][1920x1080 25p][SetSeq] idx[%d] HTick[%d] MaxNd[%d] MaxN[%d] MaxM[%d] M3s[%d]\\n.[EX"
+        }
+      ]
+    }
+  ]
+}

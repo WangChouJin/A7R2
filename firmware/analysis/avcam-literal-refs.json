@@ -1,0 +1,254 @@
+[
+  {
+    "substring": "VInType",
+    "occurrences": 10,
+    "string_blocks": [
+      {
+        "substring": "VInType",
+        "string_offset": 8528336,
+        "string_length": 51,
+        "string": "[EXCDCENCMP][1920x1080 50p][ActEnc] VInType[0x%02X]",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "VInType",
+        "string_offset": 8528389,
+        "string_length": 51,
+        "string": "[EXCDCENCMP][1920x1080 25p][ActEnc] VInType[0x%02X]",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "VInType",
+        "string_offset": 8528442,
+        "string_length": 51,
+        "string": "[EXCDCENCMP][1440x1080 50i][ActEnc] VInType[0x%02X]",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "VInType",
+        "string_offset": 8528495,
+        "string_length": 51,
+        "string": "[EXCDCENCMP][1440x1080 25p][ActEnc] VInType[0x%02X]",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "VInType",
+        "string_offset": 8528548,
+        "string_length": 50,
+        "string": "[EXCDCENCMP][1280x720 50p][ActEnc] VInType[0x%02X]",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "VInType",
+        "string_offset": 8528600,
+        "string_length": 50,
+        "string": "[EXCDCENCMP][1280x720 25p][ActEnc] VInType[0x%02X]",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "VInType",
+        "string_offset": 8528652,
+        "string_length": 50,
+        "string": "[EXCDCENCMP][1280x720 24p][ActEnc] VInType[0x%02X]",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "VInType",
+        "string_offset": 8528704,
+        "string_length": 49,
+        "string": "[EXCDCENCMP][640x480 25p][ActEnc] VInType[0x%02X]",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "VInType",
+        "string_offset": 8528755,
+        "string_length": 51,
+        "string": "[EXCDCENCMP][1280x720 100P][ActEnc] VInType[0x%02X]",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "VInType",
+        "string_offset": 8528808,
+        "string_length": 51,
+        "string": "[EXCDCENCMP][800x480  200P][ActEnc] VInType[0x%02X]",
+        "pointer_offsets": [],
+        "code_references": []
+      }
+    ]
+  },
+  {
+    "substring": "YuvQfhd",
+    "occurrences": 3,
+    "string_blocks": [
+      {
+        "substring": "YuvQfhd",
+        "string_offset": 8705700,
+        "string_length": 110,
+        "string": "VDF::VDF_ERR VDF::VdfInputCmdUpdateYuvPin::UpdateYuvQfhdResize(VDF::MsgAccessorIf*, VDF::SubsystemAccessorIf*)",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "YuvQfhd",
+        "string_offset": 8706015,
+        "string_length": 117,
+        "string": "VDF::VDF_ERR VDF::VdfInputCmdUpdateYuvPin::UpdateYuvQfhdThroughResize(VDF::MsgAccessorIf*, VDF::SubsystemAccessorIf*)",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "YuvQfhd",
+        "string_offset": 8715632,
+        "string_length": 33,
+        "string": "N3VDF25VphUpdateYuvQfhdProcessorE",
+        "pointer_offsets": [],
+        "code_references": []
+      }
+    ]
+  },
+  {
+    "substring": "EXCODECENC",
+    "occurrences": 47,
+    "string_blocks": [
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523042,
+        "string_length": 144,
+        "string": "[EXCODECENC]CalcOuCrankMode HSize = 0x%lX, VSize = 0x%lX, OuCrankFlag = 0x%X, BufferingMode = 0x%X, FrameRate = 0x%lX, ImagingFrameRate = 0x%lX ",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523188,
+        "string_length": 58,
+        "string": "[EXCODECENC]CalcOuCrankMode OUCRANK_120P_TO_24P_1920_1080 ",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523248,
+        "string_length": 58,
+        "string": "[EXCODECENC]CalcOuCrankMode OUCRANK_120P_TO_30P_1920_1080 ",
+        "pointer_offsets": [
+          2698019
+        ],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523308,
+        "string_length": 58,
+        "string": "[EXCODECENC]CalcOuCrankMode OUCRANK_100P_TO_25P_1920_1080 ",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523368,
+        "string_length": 80,
+        "string": "[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_24P_3840x2160_100Mbps",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523471,
+        "string_length": 79,
+        "string": "[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_24P_3840x2160_60Mbps",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523552,
+        "string_length": 80,
+        "string": "[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_3840x2160_100Mbps",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523634,
+        "string_length": 79,
+        "string": "[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_3840x2160_60Mbps",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523715,
+        "string_length": 80,
+        "string": "[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_3840x2160_100Mbps",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523797,
+        "string_length": 79,
+        "string": "[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_3840x2160_60Mbps",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523878,
+        "string_length": 81,
+        "string": "[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P_1920x1080_100Mbps",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "EXCODECENC",
+        "string_offset": 8523961,
+        "string_length": 80,
+        "string": "[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P_1920x1080_60Mbps",
+        "pointer_offsets": [],
+        "code_references": []
+      }
+    ]
+  },
+  {
+    "substring": "10bit",
+    "occurrences": 0,
+    "string_blocks": []
+  },
+  {
+    "substring": "High10",
+    "occurrences": 0,
+    "string_blocks": []
+  },
+  {
+    "substring": "readMode",
+    "occurrences": 2,
+    "string_blocks": [
+      {
+        "substring": "readMode",
+        "string_offset": 8754854,
+        "string_length": 40,
+        "string": "ConvZ1C/ConvDFI : can't find readMode %d",
+        "pointer_offsets": [],
+        "code_references": []
+      },
+      {
+        "substring": "readMode",
+        "string_offset": 8757192,
+        "string_length": 52,
+        "string": "ZIT:: SetZitLog_DefectPosNum() readModeIdx error: %d",
+        "pointer_offsets": [],
+        "code_references": []
+      }
+    ]
+  }
+]

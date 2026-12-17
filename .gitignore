@@ -1,0 +1,7 @@
+.tools/
+firmware/private/
+samples/private/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.tmp

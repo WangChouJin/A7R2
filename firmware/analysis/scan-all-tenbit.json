@@ -1,0 +1,391 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked",
+  "scanned_files": 1614,
+  "skipped_large_files": 4,
+  "totals": {
+    "tenbit": 17,
+    "formats": 10,
+    "h264": 19,
+    "deep": 2
+  },
+  "files": [
+    {
+      "path": "0700_part_image/dev/nflasha15_unpacked_unpacked/lib/CautionConfig.so",
+      "size": 3503476,
+      "hits": [
+        {
+          "category": "tenbit",
+          "offset": 859738,
+          "text": "High10",
+          "context": "istDriveModeSingle3pt0EV5Image2SecMR.cmnViewSettingPropertiesDriveModeWBHigh10SecMR.cmnViewSettingPropertyListDriveModeWBHigh10SecMR.cmnViewSettingPro"
+        },
+        {
+          "category": "tenbit",
+          "offset": 859787,
+          "text": "High10",
+          "context": "ngPropertiesDriveModeWBHigh10SecMR.cmnViewSettingPropertyListDriveModeWBHigh10SecMR.cmnViewSettingPropertiesDriveModeWBHigh5SecMR.cmnViewSettingProper"
+        },
+        {
+          "category": "tenbit",
+          "offset": 860301,
+          "text": "High10",
+          "context": "ingPropertyListDriveModeWBLow2SecMR.cmnViewSettingPropertiesDriveModeDROHigh10SecMR.cmnViewSettingPropertyListDriveModeDROHigh10SecMR.cmnViewSettingPr"
+        },
+        {
+          "category": "tenbit",
+          "offset": 860351,
+          "text": "High10",
+          "context": "PropertiesDriveModeDROHigh10SecMR.cmnViewSettingPropertyListDriveModeDROHigh10SecMR.cmnViewSettingPropertiesDriveModeDROHigh5SecMR.cmnViewSettingPrope"
+        },
+        {
+          "category": "tenbit",
+          "offset": 861542,
+          "text": "High10",
+          "context": "cmnViewSettingNodeDROadvBracketDROLow.cmnViewSettingNodeDROadvBracketDROHigh10SecMR.cmnViewSettingNodeDROadvBracketDROHigh5SecMR.cmnViewSettingNodeDRO"
+        },
+        {
+          "category": "h264",
+          "offset": 859738,
+          "text": "High10",
+          "context": "istDriveModeSingle3pt0EV5Image2SecMR.cmnViewSettingPropertiesDriveModeWBHigh10SecMR.cmnViewSettingPropertyListDriveModeWBHigh10SecMR.cmnViewSettingPro"
+        },
+        {
+          "category": "h264",
+          "offset": 859787,
+          "text": "High10",
+          "context": "ngPropertiesDriveModeWBHigh10SecMR.cmnViewSettingPropertyListDriveModeWBHigh10SecMR.cmnViewSettingPropertiesDriveModeWBHigh5SecMR.cmnViewSettingProper"
+        },
+        {
+          "category": "h264",
+          "offset": 860301,
+          "text": "High10",
+          "context": "ingPropertyListDriveModeWBLow2SecMR.cmnViewSettingPropertiesDriveModeDROHigh10SecMR.cmnViewSettingPropertyListDriveModeDROHigh10SecMR.cmnViewSettingPr"
+        },
+        {
+          "category": "h264",
+          "offset": 860351,
+          "text": "High10",
+          "context": "PropertiesDriveModeDROHigh10SecMR.cmnViewSettingPropertyListDriveModeDROHigh10SecMR.cmnViewSettingPropertiesDriveModeDROHigh5SecMR.cmnViewSettingPrope"
+        },
+        {
+          "category": "h264",
+          "offset": 861542,
+          "text": "High10",
+          "context": "cmnViewSettingNodeDROadvBracketDROLow.cmnViewSettingNodeDROadvBracketDROHigh10SecMR.cmnViewSettingNodeDROadvBracketDROHigh5SecMR.cmnViewSettingNodeDRO"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha15_unpacked_unpacked/lib/libmintx.so",
+      "size": 1495120,
+      "hits": [
+        {
+          "category": "tenbit",
+          "offset": 552289,
+          "text": "10Bit",
+          "context": "2IsSameSubnetEP24SmfxHttpServerConnection._ZN25SshlaContentStreamHandler10BitCheckerEj._ZN25SshlaContentStreamHandler18ChangeTransferModeEiPKc._ZN25S"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha15_unpacked_unpacked/lib/libmpr.so",
+      "size": 11038372,
+      "hits": [
+        {
+          "category": "h264",
+          "offset": 9700570,
+          "text": "profile_idc",
+          "context": "oding_type                  : 0x.hozirontalSize                      : .profile_idc                         : .constraint_set0_flag                : .const"
+        },
+        {
+          "category": "h264",
+          "offset": 10141761,
+          "text": "AVC_PROFILE",
+          "context": ". vResolution .CMN/mp4FileLib_Util.cpp.  ProfileInfo->avcProfileLevel: .AVC_PROFILE_LEVEL_MAIN_21.AVC_PROFILE_LEVEL_MAIN_3.AVC_PROFILE_LEVEL_MAIN_31.AVC_PR"
+        },
+        {
+          "category": "h264",
+          "offset": 10141787,
+          "text": "AVC_PROFILE",
+          "context": "Lib_Util.cpp.  ProfileInfo->avcProfileLevel: .AVC_PROFILE_LEVEL_MAIN_21.AVC_PROFILE_LEVEL_MAIN_3.AVC_PROFILE_LEVEL_MAIN_31.AVC_PROFILE_LEVEL_MAIN_32.AVC_PR"
+        },
+        {
+          "category": "h264",
+          "offset": 10141812,
+          "text": "AVC_PROFILE",
+          "context": "o->avcProfileLevel: .AVC_PROFILE_LEVEL_MAIN_21.AVC_PROFILE_LEVEL_MAIN_3.AVC_PROFILE_LEVEL_MAIN_31.AVC_PROFILE_LEVEL_MAIN_32.AVC_PROFILE_LEVEL_MAIN_4.AVC_PR"
+        },
+        {
+          "category": "h264",
+          "offset": 10141838,
+          "text": "AVC_PROFILE",
+          "context": "ROFILE_LEVEL_MAIN_21.AVC_PROFILE_LEVEL_MAIN_3.AVC_PROFILE_LEVEL_MAIN_31.AVC_PROFILE_LEVEL_MAIN_32.AVC_PROFILE_LEVEL_MAIN_4.AVC_PROFILE_LEVEL_MAIN_41.AVC_PR"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha15_unpacked_unpacked/lib/libObj.so",
+      "size": 17091184,
+      "hits": [
+        {
+          "category": "tenbit",
+          "offset": 13361739,
+          "text": "10Bit",
+          "context": "id grm::bmp::BitmapImpl::getDimensions(short int*, short int*).N3grm3bmp10BitmapImplE.void grm::bmp::BitmapImpl::clockGetTargetTime(int, timespec*).B"
+        },
+        {
+          "category": "tenbit",
+          "offset": 13363338,
+          "text": "10Bit",
+          "context": "rm::bmp::ArenaLog::write(uint8_t, uint8_t, uint32_t, uint32_t).N3grm3bmp10BitmapBaseE.static void grm::bmp::BitmapBase::initialize().-1 != memFile.Bi"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha15_unpacked_unpacked/lib/viewUnified2.so",
+      "size": 7969144,
+      "hits": [
+        {
+          "category": "tenbit",
+          "offset": 5845777,
+          "text": "HIGH10",
+          "context": "3PT0EV5IMAGE10SECMR.SINGLE3PT0EV5IMAGE5SECMR.SINGLE3PT0EV5IMAGE2SECMR.WBHIGH10SECMR.WBHIGH5SECMR.WBHIGH2SECMR.WBLOW10SECMR.WBLOW5SECMR.WBLOW2SECMR.WBW"
+        },
+        {
+          "category": "tenbit",
+          "offset": 5845889,
+          "text": "HIGH10",
+          "context": "LOW10SECMR.WBLOW5SECMR.WBLOW2SECMR.WBWB10SECMR.WBWB5SECMR.WBWB2SECMR.DROHIGH10SECMR.DROHIGH5SECMR.DROHIGH2SECMR.DROLOW10SECMR.DROLOW5SECMR.DROLOW2SECM"
+        },
+        {
+          "category": "tenbit",
+          "offset": 5851215,
+          "text": "HIGH10",
+          "context": "R51200.ISOMFNR102400.ISOMFNR204800.ISOMFNR409600.ISOMFNRHIGHAUTO.ISOMFNRHIGH100.ISOMFNRHIGH200.ISOMFNRHIGH400.ISOMFNRHIGH800.ISOMFNRHIGH1600.ISOMFNRHI"
+        },
+        {
+          "category": "tenbit",
+          "offset": 5851374,
+          "text": "HIGH10",
+          "context": "OMFNRHIGH6400.ISOMFNRHIGH12800.ISOMFNRHIGH25600.ISOMFNRHIGH51200.ISOMFNRHIGH102400.ISOMFNRHIGH204800.ISOMFNRHIGH409600.ISOAUTOMIN.ISOAUTOMIN64.ISOAUTO"
+        },
+        {
+          "category": "h264",
+          "offset": 5845777,
+          "text": "HIGH10",
+          "context": "3PT0EV5IMAGE10SECMR.SINGLE3PT0EV5IMAGE5SECMR.SINGLE3PT0EV5IMAGE2SECMR.WBHIGH10SECMR.WBHIGH5SECMR.WBHIGH2SECMR.WBLOW10SECMR.WBLOW5SECMR.WBLOW2SECMR.WBW"
+        },
+        {
+          "category": "h264",
+          "offset": 5845889,
+          "text": "HIGH10",
+          "context": "LOW10SECMR.WBLOW5SECMR.WBLOW2SECMR.WBWB10SECMR.WBWB5SECMR.WBWB2SECMR.DROHIGH10SECMR.DROHIGH5SECMR.DROHIGH2SECMR.DROLOW10SECMR.DROLOW5SECMR.DROLOW2SECM"
+        },
+        {
+          "category": "h264",
+          "offset": 5851215,
+          "text": "HIGH10",
+          "context": "R51200.ISOMFNR102400.ISOMFNR204800.ISOMFNR409600.ISOMFNRHIGHAUTO.ISOMFNRHIGH100.ISOMFNRHIGH200.ISOMFNRHIGH400.ISOMFNRHIGH800.ISOMFNRHIGH1600.ISOMFNRHI"
+        },
+        {
+          "category": "h264",
+          "offset": 5851374,
+          "text": "HIGH10",
+          "context": "OMFNRHIGH6400.ISOMFNRHIGH12800.ISOMFNRHIGH25600.ISOMFNRHIGH51200.ISOMFNRHIGH102400.ISOMFNRHIGH204800.ISOMFNRHIGH409600.ISOAUTOMIN.ISOAUTOMIN64.ISOAUTO"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha15_unpacked_unpacked/share/app/image_cmn_43.uxc",
+      "size": 28864372,
+      "hits": [
+        {
+          "category": "formats",
+          "offset": 3498687,
+          "text": "P010",
+          "context": "\u000e\u0011L\u0001$\u0004\u0003H\u0003.<\u0006.\u0010!B\u0011¾.\u0006\u000501\u0001``\u0003\u00100h.d\\nú@.\u0006`q 3:RP\u00100Öó\u0011J\"è¤\u001f.Ø è\u0001ä\u0010ú\u0007.X\u000b\u0001$P010p\u0010ð\u0002ÿð\u0002ð\u0002ð\u0002ð\u0002ð\u0002à\u0002S\u0018Ð\u0001ÿP\u0001P(Ð\u0002P\u0002P(Ð\u0001P\u0001P(ÿð\u0002ð\u0002ð\u0002ð\u0002ð\u0002ð\u0002Ð\u0002p\u0002¿·0Ð\u0010P&Ð\u0002p\u0002P0\u000f\u0013ú½"
+        },
+        {
+          "category": "formats",
+          "offset": 9977811,
+          "text": "P010",
+          "context": "Ým¾f\u0010\u0010\u0016\u0010x\u0012Ú\u0012\u0003P·À00\u0010\u0013h\\n.&\u0010\t \u0004¾\u0002.\u0012\u0010\\P\u0010\u0012â\u0010F.ê\u0001\u0010bMD¯ªn\u0002f\u0010Ê\u001b\u0011ÏÌÏÌo\u0010\u001a\u0010\bP010\t ¶p\u0001\\nð.¯ª\u0007$.Qp±.PðÆ\u000b.l\u0010ßÝ]\u0001À\u0010Ð\u000f0\u0010º0Ð\u0010ÏÌ\u001b\u0011Ø¯ª\t#H\u0010ø\\n!0sTýÐ0\u0007`1(\u0014,\u0010\u0004\u0010¢"
+        },
+        {
+          "category": "formats",
+          "offset": 9980062,
+          "text": "P010",
+          "context": "m\u0001&<Þ3\u0010\u0016\u0010x\u0012Ú\u0012\u0003PÀ0[0\u0010\u0013h\\n.&\u0010\t \u0004\u0002ß.\u0012\u0010\\P\u0010\u0012â\u0010F.ê\u0010b.MD¯ªnf\u0010Ê\u001b\u0011ÏÌÏÌ\u0010\u001a7\u0010\bP010\t ¶p\u0001\\n.x¯ª\u0007$.Qp±.Pð\u000bã.l\u0010ßÝ]\u0001\u0010Ð0\u0007\u0010º0Ð\u0010ÏÌ\u001b\u0011¯ìª\t#H\u0010ø\\n!0sTÐ0þ\u0007`1(\u0014,\u0010\u0004\u0010¢"
+        },
+        {
+          "category": "formats",
+          "offset": 9982340,
+          "text": "P010",
+          "context": "ßÝ|mf\u0010\u0010\u0016\u0010x\u0012Ú\u0012\u0003oPÀ00\u0010\u0013h\\n.&\u0010\t} \u0004\u0002.\u0012\u0010\\P\u0010\u0012â\u0010F#.ê\u0010bM\u0001¬nf\u0010Ê\u001b\u0011ÏÌÏÌ\u0010\u001a7\u0010\bP010\t ¶p\u0001\\n.x¯ª\u0007$.Qp±.Pð\u000bã.l\u0010ßÝ]\u0003¬\u0010Ð0\u0007\u0010º0Ð\u0010ÏÌ\u001b\u0011¯ìª\t#H\u0010ø\\n!0sTÐ0þ\u0007`1(\u0014,\u0010\u0004\u0010¢"
+        },
+        {
+          "category": "formats",
+          "offset": 9984592,
+          "text": "P010",
+          "context": "ßÝmf\u0010\u0010\u0016\u0010x\u0012Ú½\u0012\u0003PÀ00\u0010\u0013h\\n.&õ\u0010\t \u0004\u0002.\u0012\u0010\\P\u0010\u0012â\\r\u0010F.ê\u0010bMD\u0010¯ªnf\u0010Ê\u001b\u0011ÏxÌÏÌ\u0010\u001a\u0010\bP010\t ¶p\u0001\\n.¯ª\u0007$.7Qp±.Pð\u000b.l\u0010ßÝ~]\u0001¸\u0010Ð0\u0010º0Ð\u0010ÏÀÌ\u001b\u0011¯ª\t#H\u0010øî\\n!0sTÐ0\u0007`1(\u0014,Ï\u0010\u0004\u0010"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha15_unpacked_unpacked/share/app/image_DSC_Only_43.uxc",
+      "size": 5827720,
+      "hits": [
+        {
+          "category": "formats",
+          "offset": 187844,
+          "text": "P010",
+          "context": "@lþ\u0011l0F@T \u0016.\"@¤0vü.\u001fP0 p\u0010D0 \u001cPXÿ0 0ÖP~ \"`z\u00104P20ÿ \u001e.\u0010`&`\\n0¤P.A\u0006ahÿ\u0010ê0fP010 Ð``ø0Xÿ0Bâ`\u001cA°\u0010DÐj0PàÿP<À@a\u0018NP>Q&°(PÈÿPàp6PÈP\\nP\u0018\u0010Ô `¶ÿP\u0002p\f\"0ZP\u0002\u0010ü"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha15_unpacked_unpacked/share/app/string_english.uxc",
+      "size": 260604,
+      "hits": [
+        {
+          "category": "deep",
+          "offset": 74026,
+          "text": "deep color",
+          "context": "ansparent highlights.\\nFor expressing glistening light. ...²è\u0004\u001eRecreates deep colors.\\nFor expression with weight such as depth and presence. ..³è\u0004\u001eRecreate"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha16_unpacked_unpacked/framework/framework-res.apk",
+      "size": 26452213,
+      "hits": [
+        {
+          "category": "deep",
+          "offset": 13842853,
+          "text": "deep color",
+          "context": "h transparent highlights.\\nFor expressing glistening light. .NNRecreates deep colors.\\nFor expression with weight such as depth and presence. .]]Recreates b"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha16_unpacked_unpacked/framework/framework.odex",
+      "size": 11842136,
+      "hits": [
+        {
+          "category": "tenbit",
+          "offset": 6461875,
+          "text": "High10",
+          "context": "el51.\u0012AVCProfileBaseline.\u0012AVCProfileExtended.\u000eAVCProfileHigh.\u0010AVCProfileHigh10.\u0011AVCProfileHigh422.\u0011AVCProfileHigh444.\u000eAVCProfileMain.\u0013AVERAGE_WORD_LEN"
+        },
+        {
+          "category": "tenbit",
+          "offset": 6517487,
+          "text": "10bit",
+          "context": "R_FormatL4.\u000eCOLOR_FormatL8.\u0016COLOR_FormatMonochrome.\u0019COLOR_FormatRawBayer10bit.\u0018COLOR_FormatRawBayer8bit.\"COLOR_FormatRawBayer8bitcompressed.\u0012COLOR_Fo"
+        },
+        {
+          "category": "h264",
+          "offset": 6461875,
+          "text": "High10",
+          "context": "el51.\u0012AVCProfileBaseline.\u0012AVCProfileExtended.\u000eAVCProfileHigh.\u0010AVCProfileHigh10.\u0011AVCProfileHigh422.\u0011AVCProfileHigh444.\u000eAVCProfileMain.\u0013AVERAGE_WORD_LEN"
+        },
+        {
+          "category": "h264",
+          "offset": 6461893,
+          "text": "High422",
+          "context": "seline.\u0012AVCProfileExtended.\u000eAVCProfileHigh.\u0010AVCProfileHigh10.\u0011AVCProfileHigh422.\u0011AVCProfileHigh444.\u000eAVCProfileMain.\u0013AVERAGE_WORD_LENGTH.\fAVG ms/call .\u0003"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha16_unpacked_unpacked/framework/framework2.odex",
+      "size": 331408,
+      "hits": [
+        {
+          "category": "tenbit",
+          "offset": 192969,
+          "text": "High10",
+          "context": ".\u0013H264ProfileBaseline.\u0013H264ProfileExtended.\u000fH264ProfileHigh.\u0011H264ProfileHigh10.\u0012H264ProfileHigh422.\u0012H264ProfileHigh444.\u000fH264ProfileMain.\u0012H264ProfileUn"
+        },
+        {
+          "category": "h264",
+          "offset": 192969,
+          "text": "High10",
+          "context": ".\u0013H264ProfileBaseline.\u0013H264ProfileExtended.\u000fH264ProfileHigh.\u0011H264ProfileHigh10.\u0012H264ProfileHigh422.\u0012H264ProfileHigh444.\u000fH264ProfileMain.\u0012H264ProfileUn"
+        },
+        {
+          "category": "h264",
+          "offset": 192988,
+          "text": "High422",
+          "context": "ne.\u0013H264ProfileExtended.\u000fH264ProfileHigh.\u0011H264ProfileHigh10.\u0012H264ProfileHigh422.\u0012H264ProfileHigh444.\u000fH264ProfileMain.\u0012H264ProfileUnknown.\u000bHEIGHT_1080.\\n"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha16_unpacked_unpacked/lib/libstagefright.so",
+      "size": 937024,
+      "hits": [
+        {
+          "category": "tenbit",
+          "offset": 836758,
+          "text": "10bit",
+          "context": "tYUV444Interleaved.OMX_COLOR_FormatRawBayer8bit.OMX_COLOR_FormatRawBayer10bit.OMX_COLOR_FormatRawBayer8bitcompressed.OMX_COLOR_FormatL2.OMX_COLOR_For"
+        },
+        {
+          "category": "tenbit",
+          "offset": 847097,
+          "text": "High 10",
+          "context": "CK_EQ( br.getBits(1),0u) failed: .avc_utils.Baseline.Main.Extended.High.High 10.High 422.High 444.CAVLC 444 Intra.Unknown.!(picParamSet != __null).fram"
+        },
+        {
+          "category": "h264",
+          "offset": 847097,
+          "text": "High 10",
+          "context": "CK_EQ( br.getBits(1),0u) failed: .avc_utils.Baseline.Main.Extended.High.High 10.High 422.High 444.CAVLC 444 Intra.Unknown.!(picParamSet != __null).fram"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha16_unpacked_unpacked/usr/icu/icudt48l.dat",
+      "size": 8211856,
+      "hits": [
+        {
+          "category": "formats",
+          "offset": 6895986,
+          "text": "P010",
+          "context": "\u000eP002\u0013\u000eP003\u0013\u000eP003Affffffffggvfffvf\u0013\u000eP004\u0013\u000eP005\u0013\u000eP006\u0013\u000eP007\u0013\u000eP008\u0013\u000eP009\u0013\u000eP010\u0013\u000eP011\u0013\u000eQ001\u0013\u000eQ002\u0013\u000eQ003\u0013\u000eQ004\u0013\u000eQ005\u0013\u000eQ006\u0013\u000eQ007\u0013\u000eR001\u0013\u000eR002\u0013\u000eR002A\u0013\u000eR00"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha3",
+      "size": 12778256,
+      "hits": [
+        {
+          "category": "formats",
+          "offset": 3874527,
+          "text": "P210",
+          "context": "\b.\u0001)\u001fµ\u0001Ð\u0003)\u0004\u0017Ñ\u0001*0Ð²õ-Ðð*+\u0001,\u0014\u001für\u0006\u0015 b@ò¹\u0010\u0013\u0002\u0013.\f\u0017à²\u0010õo\u0018.04\u0015Ñ.\u0006ð\u0012.2\u0006.P210Oôâ\u0001^0û\u0002 \u0001à.Adª8.².\u0004õ.\u0006.\b:.\u0004Ã.\fÐÕûqÐOô..bÐp¼¢ûÐ@ò\u000ba*:0ª"
+        }
+      ]
+    },
+    {
+      "path": "0700_part_image/dev/nflasha5",
+      "size": 51561824,
+      "hits": [
+        {
+          "category": "formats",
+          "offset": 12361988,
+          "text": "P010",
+          "context": "\u0005÷IORI\u0014TYP¯K\u0010I5In\u0010t648\u0001vValæuMv \u001a6UÐ\u001bP}\u0012]û\u0002Á\u0004n\\rÓÙT\" Ð\u0005ÓàusEN90\u0010\u0016.\u0004S@\u0016P010&ÙB..ðÂ..\u0001\u0001..\u0010\b\u0010\u0001.»'8P9Æ\t\u0006p.\u0004\u0018^ÏØbÈ02Æ\tà.\u0004\u0018­\u0016¥|¨ñÐ\tÐ.\u0004.aâö\u0015ÿ­\t8\b ¼"
+        },
+        {
+          "category": "formats",
+          "offset": 25272044,
+          "text": "p210",
+          "context": "\u00043\u000109EXEC_SHO./ESSAGÐÎ\u0003`0@iFIRST_ LEVEL.2NU\u000bÐ/P/5@/UNCT.ION_HELP°_GUIÑ/p2102àPROTE04Ð`.@¿SECOND ..|\u0007\u0007\u0001q\u0006\u0007\u0004\u0001y.\u0004\u000b\\r\u0007\u0001\f\u0015.\u0004\\n.\u0004r.\u0010¼\\n\u0007T\u0001. {.\u0004x.\u0010@ M0CC"
+        }
+      ]
+    }
+  ]
+}

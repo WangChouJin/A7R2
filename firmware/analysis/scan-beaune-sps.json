@@ -1,0 +1,139 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha15_unpacked_unpacked\\beaune\\firmware.bin",
+  "scanned_files": 1,
+  "skipped_large_files": 0,
+  "totals": {
+    "sps": 0,
+    "profile": 0,
+    "bits": 0,
+    "avc": 20
+  },
+  "files": [
+    {
+      "path": "firmware.bin",
+      "size": 2953492,
+      "hits": [
+        {
+          "category": "avc",
+          "offset": 1975950,
+          "text": "AVC/",
+          "context": "anager/2.00/include/MemHandleBase.h...../../../../Spu/control/Video/Enc/AVC/gop_ctrl_avc.cxx..IsValid && t.isValid()..../../../../../../../../Src/Co"
+        },
+        {
+          "category": "avc",
+          "offset": 1976158,
+          "text": "AVC/",
+          "context": "u/control/Video/Enc/common/gop_ctrl.h.../../../../Spu/control/Video/Enc/AVC/header_ctrl_avc.cxx...(size_t)((((data.va())))) % (0x40U) == 0....../../"
+        },
+        {
+          "category": "avc",
+          "offset": 1977442,
+          "text": "AVC/",
+          "context": "mmon/lib/s_stl/1.01/include/buffer.h..../../../../Spu/control/Video/Enc/AVC/venc_ctrl_avc.cxx.IsValid && t.isValid()..../../../../../../../../Src/Co"
+        },
+        {
+          "category": "avc",
+          "offset": 1978342,
+          "text": "AVC/",
+          "context": ".h....\u0001\u0001\f\u000b\\n\u000b\u0010\u000b(!\u0018\u000b\u0014\u000b \u000bP!\u0012\u000b\u000f\u000b@! c\u0004\u0003\u0003\u0002\u0002\u0001../../../../Spu/control/Video/Enc/AVC/venc_hrd_avc.cxx..../../../../../../../../Src/Common/lib/s_stl/1.01/incl"
+        },
+        {
+          "category": "avc",
+          "offset": 1978642,
+          "text": "AVC/",
+          "context": "l\u0012l\u0012l\u0012l\u0012l\u0012l\u0012l\u0012\u0012\u0012 ../../../../Spu/control/Video/Enc/AVC/venc_param_avc.cxx.......\u0001...\u0005...\u0007...\u0001...\u0001...\u0007...\u0001...\u0001...\u0005.......\u0001...\u0006.."
+        },
+        {
+          "category": "avc",
+          "offset": 1979326,
+          "text": "AVC/",
+          "context": "/MemoryManager/2.00/include/MemPool.h.../../../../Spu/control/Video/Enc/AVC/venc_refpict_avc.cxx..(Ref[2].getIdxY0() == Ref[2].getIdxC0()) && ((pict"
+        },
+        {
+          "category": "avc",
+          "offset": 2011002,
+          "text": "AVC/",
+          "context": "anager/2.00/include/MemHandleBase.h...../../../../Spu/control/Video/Enc/AVC/venc_syntax_avc.cxx...../../../../Spu/control/Video/Enc/AVC/venc_syntax_"
+        },
+        {
+          "category": "avc",
+          "offset": 2011006,
+          "text": "venc_syntax_avc",
+          "context": "er/2.00/include/MemHandleBase.h...../../../../Spu/control/Video/Enc/AVC/venc_syntax_avc.cxx...../../../../Spu/control/Video/Enc/AVC/venc_syntax_avc.h.../../../"
+        },
+        {
+          "category": "avc",
+          "offset": 2011062,
+          "text": "AVC/",
+          "context": "l/Video/Enc/AVC/venc_syntax_avc.cxx...../../../../Spu/control/Video/Enc/AVC/venc_syntax_avc.h.../../../../Spu/control/Video/Enc/MPEG2/gop_ctrl_mpg.h"
+        },
+        {
+          "category": "avc",
+          "offset": 2011066,
+          "text": "venc_syntax_avc",
+          "context": "deo/Enc/AVC/venc_syntax_avc.cxx...../../../../Spu/control/Video/Enc/AVC/venc_syntax_avc.h.../../../../Spu/control/Video/Enc/MPEG2/gop_ctrl_mpg.h..../../../../S"
+        },
+        {
+          "category": "avc",
+          "offset": 2019354,
+          "text": "AVC/",
+          "context": "U < byte_size) && (byte_size <= 4U)...../../../../Spu/control/Video/Enc/AVC/header_creator_avc.cxx....BufferSize > Index..Index < BufferSize..(NumOf"
+        },
+        {
+          "category": "avc",
+          "offset": 2019734,
+          "text": "AVC/",
+          "context": "inf.set_cmd.hasApplyUserDataPic())....../../../../Spu/control/Video/Enc/AVC/venc_cmd_avc.cxx..../../../../../../../../Src/Common/lib/MemoryManager/2"
+        },
+        {
+          "category": "avc",
+          "offset": 2326437,
+          "text": "AVC/",
+          "context": ") == 0.ÒèÒèÒ¼ÒÐÒØÒàÒèÒèÒèÒèÒ\u0018Ò ../../../Mbp/Enc/AVC/enc_avc_command.c..../../../Mbp/Enc/AVC/enc_avc_mbl.c..../../../Mbp/Enc/"
+        },
+        {
+          "category": "avc",
+          "offset": 2326477,
+          "text": "AVC/",
+          "context": "ÒèÒèÒ\u0018Ò ../../../Mbp/Enc/AVC/enc_avc_command.c..../../../Mbp/Enc/AVC/enc_avc_mbl.c..../../../Mbp/Enc/AVC/enc_avc_mbl_accele.c...../../../Mbp/"
+        },
+        {
+          "category": "avc",
+          "offset": 2326513,
+          "text": "AVC/",
+          "context": "enc_avc_command.c..../../../Mbp/Enc/AVC/enc_avc_mbl.c..../../../Mbp/Enc/AVC/enc_avc_mbl_accele.c...../../../Mbp/Enc/AVC/enc_avc_mbl_roi_accele.c...("
+        },
+        {
+          "category": "avc",
+          "offset": 2326557,
+          "text": "AVC/",
+          "context": "avc_mbl.c..../../../Mbp/Enc/AVC/enc_avc_mbl_accele.c...../../../Mbp/Enc/AVC/enc_avc_mbl_roi_accele.c...(size_t)(((((uint)RoiRd)))) % (0x40U) == 0..("
+        },
+        {
+          "category": "avc",
+          "offset": 2326717,
+          "text": "AVC/",
+          "context": "uint)(&(pac->enc_core[CoreIdx])))))) % (0x40U) == 0....../../../Mbp/Enc/AVC/enc_avc_syntax.c...../../../Mbp/Enc/AVC/enc_avc_sei.c..((((sizeof(Buffer"
+        },
+        {
+          "category": "avc",
+          "offset": 2326757,
+          "text": "AVC/",
+          "context": "0x40U) == 0....../../../Mbp/Enc/AVC/enc_avc_syntax.c...../../../Mbp/Enc/AVC/enc_avc_sei.c..((((sizeof(BufferingPeriodSei))))) != 0 && ((((sizeof(Buf"
+        },
+        {
+          "category": "avc",
+          "offset": 2533377,
+          "text": "AVC/",
+          "context": ") == 0.ÊäèÊäèÊä¼ÊäÐÊäØÊäàÊäèÊäèÊäèÊäèÊå\u0018Êå ../../../Mbp/Enc/AVC/enc_avc_command.c..../../../Mbp/Enc/AVC/enc_avc_mbl.c..../../../Mbp/Enc/"
+        },
+        {
+          "category": "avc",
+          "offset": 2533417,
+          "text": "AVC/",
+          "context": "ÊäèÊäèÊå\u0018Êå ../../../Mbp/Enc/AVC/enc_avc_command.c..../../../Mbp/Enc/AVC/enc_avc_mbl.c..../../../Mbp/Enc/AVC/enc_avc_mbl_accele.c...../../../Mbp/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha15_unpacked_unpacked\\bin\\scenario.elf",
+  "scanned_files": 1,
+  "skipped_large_files": 0,
+  "totals": {
+    "ten_bit": 0,
+    "ten_bit_formats": 0,
+    "deep_color": 0,
+    "oversampling": 0,
+    "video_size": 0,
+    "chroma": 0,
+    "codec": 0,
+    "profile": 0,
+    "format": 0,
+    "rate": 0,
+    "scenario": 5
+  },
+  "files": [
+    {
+      "path": "scenario.elf",
+      "size": 5368,
+      "hits": [
+        {
+          "category": "scenario",
+          "offset": 1423,
+          "text": "scenario",
+          "context": "t.cmdline_read_data_from_ibfile.cmdline_read_data_from_args.testcmd_run_scenario.cmdline_read_data_from_file.libpthread.so.0.libstdc++.so.6.libm.so.6.li"
+        },
+        {
+          "category": "scenario",
+          "offset": 3179,
+          "text": "scenario",
+          "context": "put\\n\\n.\t--obfile obfile\\n\t\tpayload binary filename to output\\n\\n.<options> [scenario_name] [size]:[data] ...\\n\\n\tscenario_name\\n\t\tspecified scenario name like "
+        },
+        {
+          "category": "scenario",
+          "offset": 3214,
+          "text": "scenario",
+          "context": "nary filename to output\\n\\n.<options> [scenario_name] [size]:[data] ...\\n\\n\tscenario_name\\n\t\tspecified scenario name like below\\n\t\t\t/usr/scenario/xxxx.so\\n\t\t\t "
+        },
+        {
+          "category": "scenario",
+          "offset": 3240,
+          "text": "scenario",
+          "context": "<options> [scenario_name] [size]:[data] ...\\n\\n\tscenario_name\\n\t\tspecified scenario name like below\\n\t\t\t/usr/scenario/xxxx.so\\n\t\t\t              ^^^^\\n\tsize\\n\t\t"
+        },
+        {
+          "category": "scenario",
+          "offset": 3273,
+          "text": "scenario",
+          "context": "[data] ...\\n\\n\tscenario_name\\n\t\tspecified scenario name like below\\n\t\t\t/usr/scenario/xxxx.so\\n\t\t\t              ^^^^\\n\tsize\\n\t\tb|w|d|digit\\n\\n\tdata\\n\t\tdecimal or h"
+        }
+      ]
+    }
+  ]
+}

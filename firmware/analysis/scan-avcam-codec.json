@@ -1,0 +1,877 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha3_unpacked_unpacked\\av-cam.bin",
+  "scanned_files": 1,
+  "skipped_large_files": 0,
+  "totals": {
+    "ten_bit": 0,
+    "ten_bit_formats": 0,
+    "deep_color": 13,
+    "oversampling": 0,
+    "video_size": 30,
+    "chroma": 2,
+    "codec": 30,
+    "profile": 7,
+    "format": 30,
+    "rate": 30
+  },
+  "files": [
+    {
+      "path": "av-cam.bin",
+      "size": 13386980,
+      "hits": [
+        {
+          "category": "deep_color",
+          "offset": 8906473,
+          "text": "ColorDepth",
+          "context": "kErr@%s[PP_WBShiftFilterType] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthGreen] cur:%d r"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906530,
+          "text": "ColorDepth",
+          "context": "CheckErr@%s[PP_ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthBlue] cur:%d "
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906589,
+          "text": "ColorDepth",
+          "context": "eckErr@%s[PP_ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthBlue] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthCyan] cur:%d r"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906647,
+          "text": "ColorDepth",
+          "context": "heckErr@%s[PP_ColorDepthBlue] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthCyan] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthMagenta] cur:%"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906705,
+          "text": "ColorDepth",
+          "context": "heckErr@%s[PP_ColorDepthCyan] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthMagenta] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthYellow] cur"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8906766,
+          "text": "ColorDepth",
+          "context": "kErr@%s[PP_ColorDepthMagenta] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorDepthYellow] cur:%d req:%d.LiroSeq ParamCheckErr@%s[PP_ColorSaturation] cur:%"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917056,
+          "text": "ColorDepth",
+          "context": "heckErr@%s[movie_af_drive_speed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthGreen] cur:%d req:"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917110,
+          "text": "ColorDepth",
+          "context": " ParamCheckErr@%s[ColorDepthRed] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthBlue] cur:%d req"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917166,
+          "text": "ColorDepth",
+          "context": "aramCheckErr@%s[ColorDepthGreen] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthBlue] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthCyan] cur:%d req:"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917221,
+          "text": "ColorDepth",
+          "context": "ParamCheckErr@%s[ColorDepthBlue] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthCyan] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthMagenta] cur:%d r"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917276,
+          "text": "ColorDepth",
+          "context": "ParamCheckErr@%s[ColorDepthCyan] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthMagenta] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthYellow] cur:%d"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8917334,
+          "text": "ColorDepth",
+          "context": "amCheckErr@%s[ColorDepthMagenta] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ColorDepthYellow] cur:%d req:%d.LiroSeq ParamCheckErr@%s[ss_RGBMatrixRR] cur:%d re"
+        },
+        {
+          "category": "deep_color",
+          "offset": 8921181,
+          "text": "ColorDepth",
+          "context": "CheckSetStrobeControlMode.CheckSetETelecon.CheckSetStepZoomMode.CheckSetColorDepth.CheckSetLongExpNR.CheckSetShadingCorrection.CheckSetStillColorSpace.Che"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510450,
+          "text": "1920x1080",
+          "context": " / 576@50i\\n.[%2x]Stream Property : 1280x720@24p\\n.[%2x]Stream Property : 1920x1080(1280x720,640x480)@60p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510510,
+          "text": "1920x1080",
+          "context": " Property : 1920x1080(1280x720,640x480)@60p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property :"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510551,
+          "text": "1920x1080",
+          "context": "0p/50p\\n.[%2x]Stream Property : 1920x1080@60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 19"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510592,
+          "text": "1920x1080",
+          "context": "60/50p\\n.[%2x]Stream Property : 1920x1080@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 1920x1080@60p/50p(30p/25p)\\n.[%2x]Stream Pro"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510630,
+          "text": "1920x1080",
+          "context": "80@60/50i\\n.[%2x]Stream Property : 1920x1080@24p\\n.[%2x]Stream Property : 1920x1080@60p/50p(30p/25p)\\n.[%2x]Stream Property : 1280x720@30p/25p\\n.[%2x]Stream "
+        },
+        {
+          "category": "video_size",
+          "offset": 8510771,
+          "text": "3840x2160",
+          "context": "[%2x]Stream Property : 640x480@60p/50p(30p/25p)\\n.[%2x]Stream Property : 3840x2160@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 38"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510809,
+          "text": "3840x2160",
+          "context": "(30p/25p)\\n.[%2x]Stream Property : 3840x2160@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property :"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510850,
+          "text": "3840x2160",
+          "context": "60@24p\\n.[%2x]Stream Property : 3840x2160@30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property : 1920X1080@120p/100p\\n.[%2x]Stream Propert"
+        },
+        {
+          "category": "video_size",
+          "offset": 8510891,
+          "text": "1920X1080",
+          "context": "30/25p\\n.[%2x]Stream Property : 3840x2160@60/50p\\n.[%2x]Stream Property : 1920X1080@120p/100p\\n.[%2x]Stream Property : 1280x720@240p/200p\\n.[%2x]streamProper"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523431,
+          "text": "3840x2160",
+          "context": "0_1080 \\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_24P_3840x2160_100Mbps\\n.cdcIf/ExCodecEnc.cpp.[EXCODECENC][%d][%s] setVRCS_Params = &m_"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523534,
+          "text": "3840x2160",
+          "context": "cEnc.cpp.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_24P_3840x2160_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523615,
+          "text": "3840x2160",
+          "context": "_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_3840x2160_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523697,
+          "text": "3840x2160",
+          "context": "100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_30P_3840x2160_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523778,
+          "text": "3840x2160",
+          "context": "_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_3840x2160_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523860,
+          "text": "3840x2160",
+          "context": "100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_25P_3840x2160_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P"
+        },
+        {
+          "category": "video_size",
+          "offset": 8523942,
+          "text": "1920x1080",
+          "context": "60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P_1920x1080_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524025,
+          "text": "1920x1080",
+          "context": "00Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_120P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCr"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524122,
+          "text": "1920x1080",
+          "context": "CENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCrank_120P_to_30P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCr"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524219,
+          "text": "1920x1080",
+          "context": "CENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCrank_120P_to_24P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100P"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524301,
+          "text": "1920x1080",
+          "context": "60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100P_1920x1080_100Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524384,
+          "text": "1920x1080",
+          "context": "00Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_100P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCr"
+        },
+        {
+          "category": "video_size",
+          "offset": 8524481,
+          "text": "1920x1080",
+          "context": "CENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_ouCrank_100P_to_25P_1920x1080_60Mbps\\n.[EXCODECENC][%d][%s] setVRCS_Params = &m_SetVRCS_ParamData_240P"
+        },
+        {
+          "category": "video_size",
+          "offset": 8528349,
+          "text": "1920x1080",
+          "context": "_ACT_ENC&, UInt32, const DefCdcIf::EncModeInfo_t&, UInt32).[EXCDCENCMP][1920x1080 50p][ActEnc] VInType[0x%02X]\\n.[EXCDCENCMP][1920x1080 25p][ActEnc] VInTy"
+        },
+        {
+          "category": "video_size",
+          "offset": 8528402,
+          "text": "1920x1080",
+          "context": "nt32).[EXCDCENCMP][1920x1080 50p][ActEnc] VInType[0x%02X]\\n.[EXCDCENCMP][1920x1080 25p][ActEnc] VInType[0x%02X]\\n.[EXCDCENCMP][1440x1080 50i][ActEnc] VInTy"
+        },
+        {
+          "category": "video_size",
+          "offset": 8529669,
+          "text": "1920x1080",
+          "context": "eq] idx[%d] HTick[%d] MaxNd[%d] MaxN[%d] MaxM[%d] M3s[%d]\\n.[EXCDCENCMP][1920x1080 25p][SetSeq] idx[%d] HTick[%d] MaxNd[%d] MaxN[%d] MaxM[%d] M3s[%d]\\n.[EX"
+        },
+        {
+          "category": "video_size",
+          "offset": 8529760,
+          "text": "1920x1080",
+          "context": "eq] idx[%d] HTick[%d] MaxNd[%d] MaxN[%d] MaxM[%d] M3s[%d]\\n.[EXCDCENCMP][1920x1080 50p][SetSeq] idx[%d] HTick[%d] MaxNd[%d] MaxN[%d] MaxM[%d] M3s[%d]\\n.__i"
+        },
+        {
+          "category": "video_size",
+          "offset": 8685439,
+          "text": "qfhd",
+          "context": ", VDF::SubsystemAccessorIf*, bool).VDF::VDF_ERR VDF::set_vph_input_info_qfhd(__uint32_t*, VPH_ENUM_INPUT_ASPECT, VDF::SubsystemAccessorIf*, VPH_CMD_"
+        },
+        {
+          "category": "video_size",
+          "offset": 8689912,
+          "text": "QFHD",
+          "context": "hg=%x.[VDF] can't alloc HDMI video Infra Pin err = %x.[VDF] HDMI_FORMAT_QFHD HDMI_FRAMERATE SET =%x.[VDF] HDMI_VIDEO send on/off=%x, handle=%x.     "
+        },
+        {
+          "category": "video_size",
+          "offset": 8691033,
+          "text": "Qfhd",
+          "context": "VDF24VdfNullYuvForceMuteStateE.N3VDF17YuvForceMuteStateE.N3VDF25YuvIndexQfhdMemoryManagerE.N3VDF29YuvIndexQfhdMemoryManagerImplE.N3VDF28YuvWorkMemAl"
+        },
+        {
+          "category": "video_size",
+          "offset": 8691067,
+          "text": "Qfhd",
+          "context": "DF17YuvForceMuteStateE.N3VDF25YuvIndexQfhdMemoryManagerE.N3VDF29YuvIndexQfhdMemoryManagerImplE.N3VDF28YuvWorkMemAllocOpenProcessorE.SetYuvLayoutCmdE"
+        },
+        {
+          "category": "chroma",
+          "offset": 8715585,
+          "text": "Yuv422",
+          "context": "teExecutorE.N3VDF31VdfYuvIndexVphUpdateYuvRepeaterE.N3VDF28VfxRgba8888ToYuv422ProcessorE.N3VDF21VphUpdateYuvProcessorE.N3VDF25VphUpdateYuvQfhdProcesso"
+        },
+        {
+          "category": "chroma",
+          "offset": 9198343,
+          "text": "yuv422",
+          "context": " %d.[TRK]: [STK_AUTO_SAL] MEMORY ALLOC ERROR.[TRK]: [STK] PARAM ERR - p_yuv422 : %08x.[TRK]: [STK] PARAM ERR - p_saturation_table : %08x.[TRK]: [STK] "
+        },
+        {
+          "category": "codec",
+          "offset": 8262548,
+          "text": "AVC",
+          "context": "DIAG][CTRLIF]SENS_CNFM_REL_DATA_AREA [%s]\\n.[CDIAG][CTRLIF]SENS_DBG_DIAG_AVC [%s]\\n.[CDIAG][CTRLIF]SENS_SET_DIAG_MODE [%s]\\n.[CDIAG][CTRLIF]SENS_SET_D"
+        },
+        {
+          "category": "codec",
+          "offset": 8264097,
+          "text": "Avc",
+          "context": "NULL \\n.[ERR][CDIAG][CTRLCORE]p_prm is NULL.[CDIAG][CTRLCORE]Exec DbgDiagAvc HD REC!!.[CDIAG][CTRLCORE]Exec DbgDiagAvc HD DEC!!.[CDIAG][CTRLCORE]Exe"
+        },
+        {
+          "category": "codec",
+          "offset": 8264139,
+          "text": "Avc",
+          "context": ".[CDIAG][CTRLCORE]Exec DbgDiagAvc HD REC!!.[CDIAG][CTRLCORE]Exec DbgDiagAvc HD DEC!!.[CDIAG][CTRLCORE]Exec DbgDiagAvc SD REC!!.[CDIAG][CTRLCORE]Exe"
+        },
+        {
+          "category": "codec",
+          "offset": 8264181,
+          "text": "Avc",
+          "context": ".[CDIAG][CTRLCORE]Exec DbgDiagAvc HD DEC!!.[CDIAG][CTRLCORE]Exec DbgDiagAvc SD REC!!.[CDIAG][CTRLCORE]Exec DbgDiagAvc SD DEC!!(NotSupport).[CDIAG]["
+        },
+        {
+          "category": "codec",
+          "offset": 8264223,
+          "text": "Avc",
+          "context": ".[CDIAG][CTRLCORE]Exec DbgDiagAvc SD REC!!.[CDIAG][CTRLCORE]Exec DbgDiagAvc SD DEC!!(NotSupport).[CDIAG][CTRLCORE]Exec DbgDiagAvc 4K REC!!.[CDIAG]["
+        },
+        {
+          "category": "codec",
+          "offset": 8264277,
+          "text": "Avc",
+          "context": "LCORE]Exec DbgDiagAvc SD DEC!!(NotSupport).[CDIAG][CTRLCORE]Exec DbgDiagAvc 4K REC!!.[CDIAG][CTRLCORE]Exec DbgDiagAvc 4K DEC!!.[CDIAG][CTRLCORE]No "
+        },
+        {
+          "category": "codec",
+          "offset": 8264319,
+          "text": "Avc",
+          "context": ".[CDIAG][CTRLCORE]Exec DbgDiagAvc 4K REC!!.[CDIAG][CTRLCORE]Exec DbgDiagAvc 4K DEC!!.[CDIAG][CTRLCORE]No Support EXEC MODE!!.[CDiag CdCtrlCore] [ER"
+        },
+        {
+          "category": "codec",
+          "offset": 8264487,
+          "text": "Avc",
+          "context": "t EXEC MODE!!, execMode = %x \\n.[CDiag CdCtrlCore] [ERR][%s],[%d] DbgDiagAvc Err = %x \\n.[CDIAG][CTRLCORE]ExecCmd !! ConfirmDoneCodec\\n.[CDIAG][CTRLCO"
+        },
+        {
+          "category": "codec",
+          "offset": 8270164,
+          "text": "Avc",
+          "context": "lCore::SetData(const __uint8_t*, __uint32_t).CDIAGER CdCtrlCore::DbgDiagAvc(__uint8_t, __uint8_t, __uint8_t, __uint8_t).CDIAGER CdCtrlCore::RelMemA"
+        },
+        {
+          "category": "codec",
+          "offset": 8285102,
+          "text": "avc",
+          "context": "cDiagLog.UINT32 decTestWaitAck(UINT32, UINT32, UINT32&, UINT32&).[CDiag avcTestDriver][ERR][%s],[%d]ack comp responce Error!!\\n.[CDiag avcTestDriver"
+        },
+        {
+          "category": "codec",
+          "offset": 8285164,
+          "text": "avc",
+          "context": "&).[CDiag avcTestDriver][ERR][%s],[%d]ack comp responce Error!!\\n.[CDiag avcTestDriver][ERR][%s],[%d]comp responce Error!!\\n.Scenario END.[CDiag avcT"
+        },
+        {
+          "category": "codec",
+          "offset": 8285235,
+          "text": "avc",
+          "context": " avcTestDriver][ERR][%s],[%d]comp responce Error!!\\n.Scenario END.[CDiag avcTestDriver ]Scenario End\\n.UINT32 decTestWaitComp(UINT32, UINT32, UINT32&"
+        },
+        {
+          "category": "codec",
+          "offset": 8285445,
+          "text": "Avc",
+          "context": "32&).UINT32 encTestWaitAck(UINT32, UINT32, UINT32&, UINT32&).void cdTestAvc_MovieCodecYcPinSetting().void cdTestAvc_MovieCodecSetWorkArea().void cd"
+        },
+        {
+          "category": "codec",
+          "offset": 8285485,
+          "text": "Avc",
+          "context": "2, UINT32&, UINT32&).void cdTestAvc_MovieCodecYcPinSetting().void cdTestAvc_MovieCodecSetWorkArea().void cdTestAvc_MovieCodecReleaseWorkArea().void"
+        },
+        {
+          "category": "codec",
+          "offset": 8285524,
+          "text": "Avc",
+          "context": "ieCodecYcPinSetting().void cdTestAvc_MovieCodecSetWorkArea().void cdTestAvc_MovieCodecReleaseWorkArea().void cdTestAvc_MovieCodecSetMemEsAugi().UIN"
+        },
+        {
+          "category": "codec",
+          "offset": 8285567,
+          "text": "Avc",
+          "context": "odecSetWorkArea().void cdTestAvc_MovieCodecReleaseWorkArea().void cdTestAvc_MovieCodecSetMemEsAugi().UINT32 cdTestAvc_MovieCodecSendDfmsAvbbc(UINT3"
+        },
+        {
+          "category": "codec",
+          "offset": 8285609,
+          "text": "Avc",
+          "context": "cReleaseWorkArea().void cdTestAvc_MovieCodecSetMemEsAugi().UINT32 cdTestAvc_MovieCodecSendDfmsAvbbc(UINT32).UINT32 cdTestAvc_sendYcMemOutAddress(UI"
+        },
+        {
+          "category": "codec",
+          "offset": 8285658,
+          "text": "Avc",
+          "context": "mEsAugi().UINT32 cdTestAvc_MovieCodecSendDfmsAvbbc(UINT32).UINT32 cdTestAvc_sendYcMemOutAddress(UINT32).[CodecSeq][TD] ENC_OPEN ACK : %x\\n.[CDiag td"
+        },
+        {
+          "category": "codec",
+          "offset": 8294024,
+          "text": "Avc",
+          "context": "c Send\\n.[CodecSeq][TD] AudioPinDisConectDec Send\\n.[CodecSeq]Error cdTestAvc_sendYcMemOutAddress = %d.[CDiag tdMovieCodecDebug] [ERR][%s],[%d]Error "
+        },
+        {
+          "category": "codec",
+          "offset": 8294105,
+          "text": "Avc",
+          "context": "cMemOutAddress = %d.[CDiag tdMovieCodecDebug] [ERR][%s],[%d]Error cdTestAvc_sendYcMemOutAddress = %d\\n.[CodecSeq]v_cnt %ld,%ld.[CodecSeq][TD] EncOpe"
+        },
+        {
+          "category": "codec",
+          "offset": 8295084,
+          "text": "Avc",
+          "context": "tdMovieCodecDebug ]  Host Status Table topAddress 0x%08lx \\n.[CodecSeq]  Avco Status Table topAddress 0x%08lx \\n.[CDiag tdMovieCodecDebug ]  Avco Sta"
+        },
+        {
+          "category": "codec",
+          "offset": 8295151,
+          "text": "Avc",
+          "context": "eq]  Avco Status Table topAddress 0x%08lx \\n.[CDiag tdMovieCodecDebug ]  Avco Status Table topAddress 0x%08lx \\n.[CodecSeq][TD] SEND MSG : ENC_OPEN \\n"
+        },
+        {
+          "category": "codec",
+          "offset": 8296630,
+          "text": "AvC",
+          "context": "stStatus address = %08x (nc:%08x) size = %08x \\n.[CodecSeq][DECOPEN PRM] AvConStatus address = %08x size = %08x \\n.[CDiag tdMovieCodecDebug ][DECOPEN"
+        },
+        {
+          "category": "codec",
+          "offset": 8296711,
+          "text": "AvC",
+          "context": "us address = %08x size = %08x \\n.[CDiag tdMovieCodecDebug ][DECOPEN PRM] AvConStatus address = %08x size = %08x \\n.[CodecSeq][DEC OPEN] payload Addr "
+        },
+        {
+          "category": "codec",
+          "offset": 8297727,
+          "text": "Avc",
+          "context": "ag tdMovieCodecDebug] [ERR][%s],[%d]YC Data Share Error :%x\\n.void cdTestAvc_MovieCodecAudioPinSetting().[ddl_jpeg_open][NG] mode : %d.[ddl_jpeg_ope"
+        },
+        {
+          "category": "codec",
+          "offset": 8303794,
+          "text": "AvC",
+          "context": "_t).CDIAGER CdCtrl4KRec::SetMemArea(CdCtrl4KRec::DIAGINFO*).[CDiag DummyAvCtrlMemoryManager ]Address[0x%08X] size[%d]\\n.[CDiag DummyAvCtrlMemoryMana"
+        },
+        {
+          "category": "codec",
+          "offset": 8303853,
+          "text": "AvC",
+          "context": ".[CDiag DummyAvCtrlMemoryManager ]Address[0x%08X] size[%d]\\n.[CDiag DummyAvCtrlMemoryManager ]Address[0x%08X] videoPiSizeDec[%d] * u32Size[%d] = siz"
+        },
+        {
+          "category": "codec",
+          "offset": 8303948,
+          "text": "AvC",
+          "context": "dress[0x%08X] videoPiSizeDec[%d] * u32Size[%d] = size[%d] \\n.[CDiag DummyAvCtrlMemoryManager ]Address[0x%08X] audioPiSizeDec[%d] * u32Size[%d] = siz"
+        },
+        {
+          "category": "codec",
+          "offset": 8304042,
+          "text": "AvC",
+          "context": "ddress[0x%08X] audioPiSizeDec[%d] * u32Size[%d] = size[%d]\\n.[CDiag DummyAvCtrlMemoryManager ]Address[0x%08X] videoInfoSizeDec[%d] * u32Size[%d] = s"
+        },
+        {
+          "category": "codec",
+          "offset": 8304138,
+          "text": "AvC",
+          "context": "ress[0x%08X] videoInfoSizeDec[%d] * u32Size[%d] = size[%d]\\n.[CDiag DummyAvCtrlMemoryManager ]Address[0x%08X] audioInfoSizeDec[%d] * u32Size[%d] = s"
+        },
+        {
+          "category": "profile",
+          "offset": 8894045,
+          "text": "PROFILE",
+          "context": "[%d].SET_S1AF[%d].SET_EXP_COMP[%d].SET_PRIORITY_SETUP[%d:%d].SET_PICTUREPROFILE[%d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d:"
+        },
+        {
+          "category": "profile",
+          "offset": 8894192,
+          "text": "PROFILE",
+          "context": " %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d; %d].SET_PICTUREPROFILE cont[%d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d: %d].SET_IR_LIGHT[%d].S"
+        },
+        {
+          "category": "profile",
+          "offset": 8897846,
+          "text": "PROFILE",
+          "context": "TTING_SAVE[%d] OSAL Org ID[%x].SET_SETTING_LOAD[%d] OSAL Org ID[%x].SET_PROFILE_SAVE [DstId]%x, [SEQID]%x [Data].SET_PROFILE_LOAD [DstId]%x, [SEQID]%x "
+        },
+        {
+          "category": "profile",
+          "offset": 8897891,
+          "text": "PROFILE",
+          "context": "AD[%d] OSAL Org ID[%x].SET_PROFILE_SAVE [DstId]%x, [SEQID]%x [Data].SET_PROFILE_LOAD [DstId]%x, [SEQID]%x [Data].SET_MR_PROFILE_SAVE [DstId]%x, [SEQID]"
+        },
+        {
+          "category": "profile",
+          "offset": 8897939,
+          "text": "PROFILE",
+          "context": "x, [SEQID]%x [Data].SET_PROFILE_LOAD [DstId]%x, [SEQID]%x [Data].SET_MR_PROFILE_SAVE [DstId]%x, [SEQID]%x [Data].SET_MR_PROFILE_LOAD [DstId]%x, [SEQID]"
+        },
+        {
+          "category": "profile",
+          "offset": 8897987,
+          "text": "PROFILE",
+          "context": "[SEQID]%x [Data].SET_MR_PROFILE_SAVE [DstId]%x, [SEQID]%x [Data].SET_MR_PROFILE_LOAD [DstId]%x, [SEQID]%x [Data].SET_POWER_OFF_DETECT[%d].CheckSetAeMet"
+        },
+        {
+          "category": "profile",
+          "offset": 8920788,
+          "text": "Profile",
+          "context": ".CheckSetSelfTimer.CheckSetWBShift.CheckSetPictureEffect.CheckSetPictureProfile.CheckSetContrast.CheckSetCinematoneMode.CheckSetEnterKeyOn.CheckSetChro"
+        },
+        {
+          "category": "format",
+          "offset": 8480038,
+          "text": "YUV",
+          "context": "ecOriginal        = %#x\\n.thumbnailRecVGA             = %#x\\n.thumbnailRecYUV             = %#x\\n.thumbnailRecOriginalTarget  = %#x\\n.thumbnailRecOrigi"
+        },
+        {
+          "category": "format",
+          "offset": 8482423,
+          "text": "YUV",
+          "context": "ailRecOriginal       :%#x\\n.thumbnailRecVGA            :%#x\\n.thumbnailRecYUV            :%#x\\n.thumbnailRecOriginalTarget :%#x\\n.thumbnailRecOriginalS"
+        },
+        {
+          "category": "format",
+          "offset": 8498536,
+          "text": "YUV",
+          "context": "iginal       [%d]\\n.[%x]thumbnailRecVGA            [%d]\\n.[%x]thumbnailRecYUV            [%d]\\n.[%x]thumbnailRecOriginalTarget [%d]\\n.[%x]thumbnailRecO"
+        },
+        {
+          "category": "format",
+          "offset": 8588875,
+          "text": "YUV",
+          "context": "bnailRecOriginal        %x\\n.ThumbnailRecVGA             %x\\n.ThumbnailRecYUV             %x\\n.ThumbnailRecOriginalSizeX   %x\\n.ThumbnailRecOriginalSiz"
+        },
+        {
+          "category": "format",
+          "offset": 8627245,
+          "text": "Yuv",
+          "context": "Y            : %#x \\n.[SDF] inputYRange               : %#x \\n.[SDF] inputYuvColorSpace        : %#x \\n.[SDF] decodeQuality             : %#x \\n.[SDF] "
+        },
+        {
+          "category": "format",
+          "offset": 8628350,
+          "text": "Yuv",
+          "context": "             : %#x \\n.[SDF] outputYRange             : %#x \\n.[SDF] outputYuvColorSpace      : %#x \\n.17ApiEncodeJpegBase.16ApiEncodeJpegRec.[SDF][ENC"
+        },
+        {
+          "category": "format",
+          "offset": 8630549,
+          "text": "YUV",
+          "context": "dfMsgCmdHeader.SetUInt.SetImgStateInfo.SetShareFreeSdsParam.SetFillColorYUV.SetSpicaModInfo.SetSendOsalId.12SdfDebugBase.SetImgSizeInfoAttach.//-- "
+        },
+        {
+          "category": "format",
+          "offset": 8678978,
+          "text": "Yuv",
+          "context": "-e.vdf:mm-fre-c-s.vdf:mm-fre-c-e.vdf:mm-sha-op-s.vdf:mm-sha-op-e.N3VDF20YuvIndexDoubleBufferE.N3VDF24YuvIndexDoubleBufferImplE.N3VDF28YuvWorkMemClo"
+        },
+        {
+          "category": "format",
+          "offset": 8679007,
+          "text": "Yuv",
+          "context": "c-e.vdf:mm-sha-op-s.vdf:mm-sha-op-e.N3VDF20YuvIndexDoubleBufferE.N3VDF24YuvIndexDoubleBufferImplE.N3VDF28YuvWorkMemCloseFreeProcessorE.N3VDF15LogOu"
+        },
+        {
+          "category": "format",
+          "offset": 8679040,
+          "text": "Yuv",
+          "context": "-e.N3VDF20YuvIndexDoubleBufferE.N3VDF24YuvIndexDoubleBufferImplE.N3VDF28YuvWorkMemCloseFreeProcessorE.N3VDF15LogOutputStreamE.\u001b[1;34m.\u001b[0m.RCV .SND"
+        },
+        {
+          "category": "format",
+          "offset": 8682549,
+          "text": "yuv",
+          "context": "F::CmdBaseData*).vdf.shutter.shutter mute on/off.perf.perf get/reset.updyuv.updyuv show panel/line.dim.dim rightimg add/....pnlbright.pnlbright sho"
+        },
+        {
+          "category": "format",
+          "offset": 8682556,
+          "text": "yuv",
+          "context": "aseData*).vdf.shutter.shutter mute on/off.perf.perf get/reset.updyuv.updyuv show panel/line.dim.dim rightimg add/....pnlbright.pnlbright show state"
+        },
+        {
+          "category": "format",
+          "offset": 8682646,
+          "text": "yuv",
+          "context": "e.dim.dim rightimg add/....pnlbright.pnlbright show state.vph.vph show uyuv/uosd panel/line.hdmi get hdmi/hdmi2d.osd id 0/1.trace.trace yc on/off.f"
+        },
+        {
+          "category": "format",
+          "offset": 8682793,
+          "text": "yuv",
+          "context": "ace log on/off.osd show addr.eo show status.pnl.pnl show cnt.flg on/off.yuvindex.yuvindex on/off.count show exec counter (print|clear all]).imgdsp."
+        },
+        {
+          "category": "format",
+          "offset": 8682802,
+          "text": "yuv",
+          "context": "n/off.osd show addr.eo show status.pnl.pnl show cnt.flg on/off.yuvindex.yuvindex on/off.count show exec counter (print|clear all]).imgdsp.imgdsp (s"
+        },
+        {
+          "category": "format",
+          "offset": 8683171,
+          "text": "yuv",
+          "context": "epin.pinyc.pinosd.cb.osdcmp.chkpnt.vphcmp.rightimg.add.entry.cmn.panel.uyuv.evf.uosd.lineout.panelout.N3VDF20SenserDiagCmdHandlerE.N3VDF29SenserDia"
+        },
+        {
+          "category": "format",
+          "offset": 8683687,
+          "text": "yuv",
+          "context": "ut %d %d !!!!.[VDF]adjust BigImage Panel Layout %d %d !!!!.[VDF]vph_set_yuv_mute_immediately OFF sel=%d.[VDF]vph_set_yuv_mute_immediately ON  sel=%"
+        },
+        {
+          "category": "format",
+          "offset": 8683732,
+          "text": "yuv",
+          "context": "ut %d %d !!!!.[VDF]vph_set_yuv_mute_immediately OFF sel=%d.[VDF]vph_set_yuv_mute_immediately ON  sel=%d.N3VDF25DrvCallVphLatestCmdHolderE.N3VDF29Dr"
+        },
+        {
+          "category": "format",
+          "offset": 8683942,
+          "text": "Yuv",
+          "context": "gHandlerE.N3VDF16NormalMsgHandlerE.N3VDF21OsdImageSizeProcessorE.N3VDF19YuvIndexProcessableE.[VDF][debug] %x -> %x.[VDF][debug] ExitEoIndex = EO Of"
+        },
+        {
+          "category": "format",
+          "offset": 8684214,
+          "text": "Yuv",
+          "context": "ageSizeProcessorE.N3VDF31VdfOsdImageSizeProcessorReverseE.N3VDF24PartialYuvIndexProcessorE.N3VDF17YuvIndexProcessorE.N3VDF31VdfVphPartYuvIndexProce"
+        },
+        {
+          "category": "format",
+          "offset": 8684240,
+          "text": "Yuv",
+          "context": "dfOsdImageSizeProcessorReverseE.N3VDF24PartialYuvIndexProcessorE.N3VDF17YuvIndexProcessorE.N3VDF31VdfVphPartYuvIndexProcessorNullE.N3VDF24VdfNullYu"
+        },
+        {
+          "category": "format",
+          "offset": 8684276,
+          "text": "Yuv",
+          "context": "F24PartialYuvIndexProcessorE.N3VDF17YuvIndexProcessorE.N3VDF31VdfVphPartYuvIndexProcessorNullE.N3VDF24VdfNullYuvIndexProcessorE.N3VDF26YuvIndexVphY"
+        },
+        {
+          "category": "format",
+          "offset": 8684313,
+          "text": "Yuv",
+          "context": "uvIndexProcessorE.N3VDF31VdfVphPartYuvIndexProcessorNullE.N3VDF24VdfNullYuvIndexProcessorE.N3VDF26YuvIndexVphYuvMuteFunctionE.N3VDF33VdfYuvIndexVph"
+        },
+        {
+          "category": "format",
+          "offset": 8684339,
+          "text": "Yuv",
+          "context": "dfVphPartYuvIndexProcessorNullE.N3VDF24VdfNullYuvIndexProcessorE.N3VDF26YuvIndexVphYuvMuteFunctionE.N3VDF33VdfYuvIndexVphYuvMuteFunctionNullE.N3VDF"
+        },
+        {
+          "category": "format",
+          "offset": 8684350,
+          "text": "Yuv",
+          "context": "vIndexProcessorNullE.N3VDF24VdfNullYuvIndexProcessorE.N3VDF26YuvIndexVphYuvMuteFunctionE.N3VDF33VdfYuvIndexVphYuvMuteFunctionNullE.N3VDF13VdfInputC"
+        },
+        {
+          "category": "format",
+          "offset": 8684377,
+          "text": "Yuv",
+          "context": "4VdfNullYuvIndexProcessorE.N3VDF26YuvIndexVphYuvMuteFunctionE.N3VDF33VdfYuvIndexVphYuvMuteFunctionNullE.N3VDF13VdfInputCmdIfE.N3VDF20VdfInputCmdUpd"
+        },
+        {
+          "category": "format",
+          "offset": 8684388,
+          "text": "Yuv",
+          "context": "IndexProcessorE.N3VDF26YuvIndexVphYuvMuteFunctionE.N3VDF33VdfYuvIndexVphYuvMuteFunctionNullE.N3VDF13VdfInputCmdIfE.N3VDF20VdfInputCmdUpdateOsdE.vdf"
+        },
+        {
+          "category": "format",
+          "offset": 8684846,
+          "text": "YUV",
+          "context": "(__uint32_t*, VDF::PIN_INDEX, VDF::SubsystemAccessorIf*, VPH_CMD_UPDATE_YUV*, __uint32_t).VDF::VDF_ERR VDF::VphUpdateYuvCallParallax(__uint32_t*, V"
+        },
+        {
+          "category": "format",
+          "offset": 8684891,
+          "text": "Yuv",
+          "context": "ccessorIf*, VPH_CMD_UPDATE_YUV*, __uint32_t).VDF::VDF_ERR VDF::VphUpdateYuvCallParallax(__uint32_t*, VDF::VDF_YC_PIN_INDEX, VDF::MsgAccessorIf*, VD"
+        },
+        {
+          "category": "format",
+          "offset": 8685133,
+          "text": "yuv",
+          "context": "C_IMAGE_SIZE_INFO*).VdfInputVphDrvCall.cpp.VDF::VDF_ERR VDF::vph_update_yuv_prm_gen(VDF::MsgAccessorIf*, __uint32_t*, VDF::SubsystemAccessorIf*, VD"
+        },
+        {
+          "category": "rate",
+          "offset": 8308666,
+          "text": "Gop",
+          "context": "%x->%x), vfc24 %x, ti %x.vfcCounter24pHoldOff %x\\n.- ReadCompleteUserDataGop\\n.- InactChip\\n.virtual UInt32 ExCodec::Handle(DefCdcIf::VideoMode_t).vir"
+        },
+        {
+          "category": "rate",
+          "offset": 8316681,
+          "text": "FrameRate",
+          "context": " = %x \\n.[MCMSGCORE ]Trans Clk... [%d]->[%d], Set[%d]\\n.[MCMSGCORE ]ERROR:FrameRate is unknown!!\\n.[MCMSGCORE ]File:%s, Func:%s() ,Line:%d \\n.[MCMSGCORE ][%s"
+        },
+        {
+          "category": "rate",
+          "offset": 8343460,
+          "text": "FRAMERATE",
+          "context": "cCommon::MC_OBJECT_SERIAL_NUM, McAvcEncSeqCtrl*, DefMcAvcCommon::MC_AVC_FRAMERATE).void McSyncSetMode::Lock().void McSyncSetMode::UnLock().[SYNCSETMODE]M"
+        },
+        {
+          "category": "rate",
+          "offset": 8346962,
+          "text": "gOp",
+          "context": "[%x]AvscBgmWrapper cmdId Error cmdId[%x]h\\n.[AvscBgmWrapper]CloseCmdDuringOpenProc :%s, Func:%s() ,Line:%d \\n.pub_Error::ErrCd AvscBgmWrapper::BGMPer"
+        },
+        {
+          "category": "rate",
+          "offset": 8347570,
+          "text": "Gop",
+          "context": "meStart = %08x, m_movieEncInfoTimeStop = %08x\\n.[%06x_%04x][%s][%d]%s(recGopNum = %d)\\n.[%06x_%04x][%s][%d]IsOuCrank:%x, FrameRate:%x, SamplingRate:%"
+        },
+        {
+          "category": "rate",
+          "offset": 8347617,
+          "text": "FrameRate",
+          "context": "[%06x_%04x][%s][%d]%s(recGopNum = %d)\\n.[%06x_%04x][%s][%d]IsOuCrank:%x, FrameRate:%x, SamplingRate:%x, GopNum:%x \\n.[%06x_%04x][%s][%d]OU StopInfo(NrmlTer"
+        },
+        {
+          "category": "rate",
+          "offset": 8347648,
+          "text": "Gop",
+          "context": " = %d)\\n.[%06x_%04x][%s][%d]IsOuCrank:%x, FrameRate:%x, SamplingRate:%x, GopNum:%x \\n.[%06x_%04x][%s][%d]OU StopInfo(NrmlTerm:%x,OuTerm:%x=((%x+%x)*s"
+        },
+        {
+          "category": "rate",
+          "offset": 8347978,
+          "text": "gop",
+          "context": "0x%08x])\\n.[%06x_%04x][%s][%d]StopVfcHs:0x%06X->0x%06X,StartVfcHs:0x%06X,gopPicNum:0x%X,vfcMain:0x%06X(fld:%d),vfcPreseudo:0x%06X(fld:%d,Cnt:%d)\\n.[%"
+        },
+        {
+          "category": "rate",
+          "offset": 8348780,
+          "text": "FRAMERATE",
+          "context": " McAvCtrlCore::CalcSuperSandQRecTime(__uint32_t, DefMcAvcCommon::MC_AVC_FRAMERATE, __uint32_t).McAvCtrlIf::RESULT McAvCtrlIf::SendYcPin(const McAvCtrlIf:"
+        },
+        {
+          "category": "rate",
+          "offset": 8361003,
+          "text": "FrameRate",
+          "context": " \\n.[DECAUDSTAT]N:LPCM StopAdr = %x StopSample = %x ,\\n.[DECAUDSTAT]ERROR:FrameRate is unknown!!\\n.[DECAUDSTAT]BuffOutOff: Pts Offset = %d \\n.[DECAUDSTAT]Beg"
+        },
+        {
+          "category": "rate",
+          "offset": 8362084,
+          "text": "FrameRate",
+          "context": "asePts = %x, PtsOffset = %x, buffOut %d, basePts %x \\n.[DECAUDEDIT]ERROR:FrameRate is unknown!!\\n.[DECAUDEDIT]BuffOutOff: Pts Offset = %d \\n.[DECAUDEDIT]Can"
+        },
+        {
+          "category": "rate",
+          "offset": 8363836,
+          "text": "FrameRate",
+          "context": " %x \\n.25McAvcDecAudioSeqStateStub.UInt32 McAvcDecParam::SetVOutSyncParamFrameRate(DefMcAvcCommon::MC_AVC_VOUT_SYNC).[DECVIDPARM][%s][%s][%d] vOutSync=%#x"
+        },
+        {
+          "category": "rate",
+          "offset": 8363969,
+          "text": "FrameRate",
+          "context": "%s][%d] vOutSync=%#x\\n.seqctrl/mcAvcDecParam.cpp.[DECVIDPARM]Set Unknown FrameRate !!! \\n.UInt32 McAvcDecParam::SetVOutSyncParamVOutSize(DefMcAvcCommon::MC"
+        },
+        {
+          "category": "rate",
+          "offset": 8364594,
+          "text": "FrameRate",
+          "context": "d chipMode=%#x\\n.[DECSEQCTRL]Cpu Switch Finished: %x \\n.[DECSEQCTRL]ERROR:FrameRate is unknown!!\\n.[DECSEQCTRL]BuffOutOff: Pts Offset = %d \\n.15McAvcDecSeqCt"
+        },
+        {
+          "category": "rate",
+          "offset": 8368419,
+          "text": "FRAMERATE",
+          "context": "DEO_OPEN_COMP*).UInt32 McAvcDecVDecIf::ChangeClk(DefMcAvcCommon::MC_AVC_FRAMERATE).UInt32 McAvcDecVDecIf::AvcDecSpsNotify(const PARAM_AVC_DEC_VIDEO_SPS_N"
+        },
+        {
+          "category": "rate",
+          "offset": 8369115,
+          "text": "FrameRate",
+          "context": "hannelNum(DefMcAvcCommon::MC_AVC_VIEW_NUM).UInt8 McAvcDecVDecIf::ConvertFrameRateForResource(DefMcAvcCommon::MC_AVC_FRAMERATE).[DECVIDIF  ][ERR]File:%s, "
+        },
+        {
+          "category": "rate",
+          "offset": 8369159,
+          "text": "FRAMERATE",
+          "context": "Int8 McAvcDecVDecIf::ConvertFrameRateForResource(DefMcAvcCommon::MC_AVC_FRAMERATE).[DECVIDIF  ][ERR]File:%s, Func:%s() ,Line:%d \\n.seqctrl/video/mcAvcDecV"
+        },
+        {
+          "category": "rate",
+          "offset": 8369811,
+          "text": "GOP",
+          "context": "cVDec iOnly other] Forced Flush \\n.[DECVIDIF  ][ERR][McAvcDecVDec iOnly 1GOP] Forced Flush \\n.[DECVIDIF  ][ERR]I Pic Format Change: Forced Flush \\n.[D"
+        },
+        {
+          "category": "rate",
+          "offset": 8369952,
+          "text": "GOP",
+          "context": "h \\n.[DECVIDIF  ]DN Comp 0x%x\\n.[DECVIDIF  ][ERR][McAvcDecVDec FullFrame 1GOP] Forced Flush \\n.[DECVIDIF  ][ERR]File:%s, Func:%s() ,Line:%d, compErr=%"
+        },
+        {
+          "category": "rate",
+          "offset": 8370518,
+          "text": "FrameRate",
+          "context": "=%x \\n.[DECVIDIF  ][ERR]es steam is unsuppoted format \\n.[DECVIDIF  ][ERR]FrameRate Changed %x->%x \\n.[DECVIDIF  ][ERR]Add Usage Queue, err:%d, File:%s, Fun"
+        },
+        {
+          "category": "rate",
+          "offset": 8371949,
+          "text": "FRAMERATE",
+          "context": "E_COMP*).UInt32 McAvcDecVDecIf::KickAugiEsCtrl().DefMcAvcCommon::MC_AVC_FRAMERATE McAvcDecVDecIf::ConvertFrameRate(UInt8).NALSEP_TARGET McAvcDecVDecIf::C"
+        },
+        {
+          "category": "rate",
+          "offset": 8371982,
+          "text": "FrameRate",
+          "context": "ickAugiEsCtrl().DefMcAvcCommon::MC_AVC_FRAMERATE McAvcDecVDecIf::ConvertFrameRate(UInt8).NALSEP_TARGET McAvcDecVDecIf::ConvertTargetChannelNalSep(DefMcAv"
+        },
+        {
+          "category": "rate",
+          "offset": 8379248,
+          "text": "GOP",
+          "context": "ENC \\n.[ENCMODEMGR]CMD_ID_STILL_ENC \\n.[ENCMODEMGR]CMD_ID_APPLY_USER_DATA_GOP \\n.[ENCMODEMGR]CMD_ID_APPLY_USER_DATA_PIC \\n.[ENCMODEMGR]CMD_ID_MUTE_AUDI"
+        },
+        {
+          "category": "rate",
+          "offset": 8380303,
+          "text": "FrameRate",
+          "context": "ncModeReady.void McAvcEncModeReady::BeginEncCallBack(Int32).[ENCAUDSMPL]FrameRate Unknown... \\n.void McAvcEncAudioSeqCtrlIf::SetState(DefMcAvcAudioSeqCtrl"
+        },
+        {
+          "category": "rate",
+          "offset": 8381409,
+          "text": "FrameRate",
+          "context": "cAudioSeqCtrlStateNotInit.cpp.[ENCAUDOUCR]IsOuCrank = %x, Sampling = %x,FrameRate = %x ImagingRate = %d \\n.32McAvcEncAudioSeqCtrlStateNotInit.bool McAvcEn"
+        },
+        {
+          "category": "rate",
+          "offset": 8381576,
+          "text": "FRAMERATE",
+          "context": "tateNotInit::IsOuCrankMuteMode(bool, __uint32_t, DefMcAvcCommon::MC_AVC_FRAMERATE, __uint16_t).40McAvcEncAudioSeqCtrlStateOuCrankEncoding.seqCtrl/audio/m"
+        },
+        {
+          "category": "rate",
+          "offset": 8381782,
+          "text": "Gop",
+          "context": "CR]TermEnc(vfc24:%x,vfc32:%x,cnt:%x):NormalTerm = %x ,OuCrankTerm = %x, GopNum = %x \\n.[ENCAUDOUCR]FrameRate Unknown... \\n.[ENCAUDOUCR]Current Sample"
+        },
+        {
+          "category": "rate",
+          "offset": 8381808,
+          "text": "FrameRate",
+          "context": "%x,cnt:%x):NormalTerm = %x ,OuCrankTerm = %x, GopNum = %x \\n.[ENCAUDOUCR]FrameRate Unknown... \\n.[ENCAUDOUCR]Current Sample = %x, TotalEncodeTerm = %x \\n.vi"
+        },
+        {
+          "category": "rate",
+          "offset": 8383639,
+          "text": "FrameRate",
+          "context": "[O/U Crank] Table[%d] fR[0x%x] sR[0x%x].[ENCSEQCTRL]OuCrank Config Err: FrameRate = %x,SamplingRate = %x \\n.[ENCSEQCTRL][state]0x%x -> 0x%x \\n.[ENCSEQCTRL]"
+        },
+        {
+          "category": "rate",
+          "offset": 8386803,
+          "text": "Gop",
+          "context": "imingForSysHS(UInt32, UInt8).Int32 McAvcEncSeqCtrl::ExecSeqApllyUserDataGop(const DefCodecIf2McAvcCmd::CMD_APPLY_USER_DATA_GOP*).Int32 McAvcEncSeqC"
+        }
+      ]
+    }
+  ]
+}

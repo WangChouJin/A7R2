@@ -1,0 +1,43 @@
+{
+  "root": "firmware\\private\\unpacked-dat-a\\firmware.tar_unpacked\\0700_part_image\\dev\\nflasha15_unpacked_unpacked\\sabin\\sa_avce_quality_zma.bin",
+  "scanned_files": 1,
+  "skipped_large_files": 0,
+  "totals": {
+    "ten_bit": 0,
+    "ten_bit_formats": 0,
+    "deep_color": 0,
+    "oversampling": 0,
+    "video_size": 0,
+    "chroma": 0,
+    "codec": 3,
+    "profile": 0,
+    "format": 0,
+    "rate": 0
+  },
+  "files": [
+    {
+      "path": "sa_avce_quality_zma.bin",
+      "size": 231044,
+      "hits": [
+        {
+          "category": "codec",
+          "offset": 23,
+          "text": "AVC",
+          "context": "ª\\n\u0013\u0004..\u0002\u0001Á.\u0002.\u0001.....ZM_AVCEQ0x00..\u0001\u0001\u0001..\u0001\u0001..PP...\u0002..Z_AVCEQ00x00¢\u0002.Z_AVCEQ10x00.................."
+        },
+        {
+          "category": "codec",
+          "offset": 54,
+          "text": "AVC",
+          "context": "ª\\n\u0013\u0004..\u0002\u0001Á.\u0002.\u0001.....ZM_AVCEQ0x00..\u0001\u0001\u0001..\u0001\u0001..PP...\u0002..Z_AVCEQ00x00¢\u0002.Z_AVCEQ10x00................................\u0001...............\u0001"
+        },
+        {
+          "category": "codec",
+          "offset": 70,
+          "text": "AVC",
+          "context": "ª\\n\u0013\u0004..\u0002\u0001Á.\u0002.\u0001.....ZM_AVCEQ0x00..\u0001\u0001\u0001..\u0001\u0001..PP...\u0002..Z_AVCEQ00x00¢\u0002.Z_AVCEQ10x00................................\u0001...............\u0001\u0001\u0001.\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001"
+        }
+      ]
+    }
+  ]
+}

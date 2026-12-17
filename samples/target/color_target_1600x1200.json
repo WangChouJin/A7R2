@@ -1,0 +1,221 @@
+{
+  "width": 1600,
+  "height": 1200,
+  "rows": 4,
+  "cols": 6,
+  "frame_margin": 0.04,
+  "grid_margin": 0.075,
+  "frame_corners_pixels": [
+    [
+      64.0,
+      48.0
+    ],
+    [
+      1536.0,
+      48.0
+    ],
+    [
+      1536.0,
+      1152.0
+    ],
+    [
+      64.0,
+      1152.0
+    ]
+  ],
+  "corners_order": "top_left, top_right, bottom_right, bottom_left",
+  "patches": [
+    {
+      "name": "dark_skin",
+      "srgb": [
+        115,
+        82,
+        68
+      ]
+    },
+    {
+      "name": "light_skin",
+      "srgb": [
+        194,
+        150,
+        130
+      ]
+    },
+    {
+      "name": "blue_sky",
+      "srgb": [
+        98,
+        122,
+        157
+      ]
+    },
+    {
+      "name": "foliage",
+      "srgb": [
+        87,
+        108,
+        67
+      ]
+    },
+    {
+      "name": "blue_flower",
+      "srgb": [
+        133,
+        128,
+        177
+      ]
+    },
+    {
+      "name": "bluish_green",
+      "srgb": [
+        103,
+        189,
+        170
+      ]
+    },
+    {
+      "name": "orange",
+      "srgb": [
+        214,
+        126,
+        44
+      ]
+    },
+    {
+      "name": "purplish_blue",
+      "srgb": [
+        80,
+        91,
+        166
+      ]
+    },
+    {
+      "name": "moderate_red",
+      "srgb": [
+        193,
+        90,
+        99
+      ]
+    },
+    {
+      "name": "purple",
+      "srgb": [
+        94,
+        60,
+        108
+      ]
+    },
+    {
+      "name": "yellow_green",
+      "srgb": [
+        157,
+        188,
+        64
+      ]
+    },
+    {
+      "name": "orange_yellow",
+      "srgb": [
+        224,
+        163,
+        46
+      ]
+    },
+    {
+      "name": "blue",
+      "srgb": [
+        56,
+        61,
+        150
+      ]
+    },
+    {
+      "name": "green",
+      "srgb": [
+        70,
+        148,
+        73
+      ]
+    },
+    {
+      "name": "red",
+      "srgb": [
+        175,
+        54,
+        60
+      ]
+    },
+    {
+      "name": "yellow",
+      "srgb": [
+        231,
+        199,
+        31
+      ]
+    },
+    {
+      "name": "magenta",
+      "srgb": [
+        187,
+        86,
+        149
+      ]
+    },
+    {
+      "name": "cyan",
+      "srgb": [
+        8,
+        133,
+        161
+      ]
+    },
+    {
+      "name": "white",
+      "srgb": [
+        243,
+        243,
+        242
+      ]
+    },
+    {
+      "name": "neutral_8",
+      "srgb": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "name": "neutral_6_5",
+      "srgb": [
+        160,
+        160,
+        160
+      ]
+    },
+    {
+      "name": "neutral_5",
+      "srgb": [
+        122,
+        122,
+        121
+      ]
+    },
+    {
+      "name": "neutral_3_5",
+      "srgb": [
+        85,
+        85,
+        85
+      ]
+    },
+    {
+      "name": "black",
+      "srgb": [
+        52,
+        52,
+        52
+      ]
+    }
+  ]
+}
