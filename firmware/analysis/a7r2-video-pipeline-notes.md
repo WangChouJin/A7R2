@@ -325,5 +325,6 @@
 
 - `0x435f4e5c`（`McAvcEncVfm` 区）与 `0x435f6768`（日志前缀 `SeqCtrlBaseNormal`）在计算输出尺寸时存在显式 1080P 覆写：当 `FUN_43aeeb6c(...)==4` 或 `0xc`（以及尺寸等于某常量）时写 `sizeX=0x780, sizeY=0x438`（1920×1080）；否则从 stream 信息取通用尺寸。常量 `DAT_435f50b0` 及 `FUN_43aeeb6c` 的字段语义尚未解析，不能直接当作 4K/1080P 开关。
 - 已定位 `McAvcEncVfm::SetYcPinData`/`ReleaseYcData`、`McVioCtrlEnc::SetYcPinInfo` 与 `McAvcCtrlIf::SendYcPin`，但“文件格式/记录设置 → 传感器模式（是否升级 0x0b→0x37）→ VDF/VPH/ADF → 编码器输入尺寸”的端到端链路仍未闭合。
+- `+0x4ee8` 写入者定位：`FUN_4388dea8(param_1, param_2)` 按 `+0x4ed8`、`+0x7f0==2`、`+0x1f0` 位掩码（`0x4388dfa8`）、`+0x79a`、`thunk_FUN_43858f4c` 与全局字节计算 0..3；`+0x4ed8` 由 `FUN_43873d90` 从 `iVar5+8` 等状态写入（另见 `0x43872556`/`0x43873df2`/`0x4387f9ea`/`0x43bb31ce` 等 STR 点，部分所在函数未完整反编译）。目前未见到它们直接读取 4K/1080P 文件格式；`+0x4ee8` 与 4K/1080P 的对应关系仍待证实。
 - 本轮新增私有反编译 `decomp-vmode.c`、`decomp-vmode2.c`、`decomp-vmode3.c`、`decomp-encfmt.c`、`decomp-outsize.c`、`decomp-recsize.c`、`decomp-mcmsg.c`（部分函数 Ghidra ContextChangeException 未成功，需 Capstone 复核）；新增只读辅助 `firmware/private/dumpcode.py`、`findrefs.py`。所有记录均为离线/只读，**G-static 维持 NO-GO**。
 
