@@ -248,7 +248,13 @@
   - op=5：`9990(x)==0 → 0x68`，否则 → 0x6c；
   - op=6：`9990(x)==0 → 0x69`，否则 → 0x6d。
   - `9990` 真集 `{0x37,0x38,0x50,0x51,0x6b..0x6e}`，`99ac` 真集 `{0x35,0x36,0x38,0x4f,0x51,0x6a,0x6e}`。
-- 关键含义：**单 pass（op=4）时全画幅 `+0x4e0`→0x67/0x6b/0x6f 不在 6 项表内 → `+0xa8` 不做任何虚拟模式参数应用；多 pass（op=5/6）时全画幅得到 0x68/0x69（或 0x6c/0x6d），会经 `+0xa8` 应用虚拟模式 class 参数**；S35 单 pass 得 0x6a/0x6e（同样应用）。这与“1080P 单 pass 可能不启用高分辨率读出，而多 pass/4K 启用”的假设一致，但 pass 数与录制格式（4K/1080P、帧率、码率）的实际对应仍未解码验证。
+- **pass 数表已解码（2026-12-18）**：`FUN_4370d3e4(mode)` 为 Thumb `tbh` 跳转表（表基址 `0x4370d3f2`，`cmp r0,#0x5e`）；普通 case 以 `ldr r0,[pc,#imm]; add r0,pc; bx lr` 返回记录指针 P，`FUN_43b88004` 取 `Q=*(u32*)(P+0xc)`，pass 数 `= *(u16*)(Q+0x2c)`：
+  - 全画幅 `0x0b/0x37` → P=`0x441b944c`、Q=`0x43c7f54c`、pass=**2**；`0x4e` → P=`0x441b94dc`、Q=`0x43c7f5ac`、pass=**2**；
+  - S35 `0x35/0x38` → P=`0x441b9434`、Q=`0x43c7f51c`、pass=**1**；`0x4f` → P=`0x441b9554`、Q=`0x43c7f770`、pass=**1**；
+  - 虚拟模式 `0x68/0x6c` → Q=`0x43c7f8d8`、`0x69/0x6d` → Q=`0x43c7f908`、`0x6a/0x6e` → Q=`0x43c7f67c`，pass 均为 **1**；
+  - `0x52/0x53/0x6b` 共享 case `0x4370d54c`（依赖 r1/全局，未解）；`0x6f` 跳到 `0x43716446`（未解）。
+  - Q 记录为 0x30 字节步长的时序类记录：FF `0x43c7f54c` 含 `0x1f3c/0x1f48/0x1f60`(7996/8008/8032)、`0x14c8/0x14d4`(5320/5332)、`0x0f98`(3992≈半宽)；S35 `0x43c7f51c` 含 `0x1440/0x1448/0x1460`(5184/5192/5216)、`0x0d88`(3464≈3448+16)、`0x0a28`(2600≈半宽)；虚拟 `0x68/0x69/0x6a` 为同类时序记录的不同取值。语义（像素/时钟/行数）待解。
+  - **结论修正**：FF 模式（`0x0b/0x37/0x4e`）均为 **2 pass**，会依次 `op=5→0x68`（或变体 0x6c）、`op=6→0x69`（或 0x6d），都经 `+0xa8` 应用虚拟模式；S35 为 **1 pass**，`op=4→0x6a/0x6e`。此前“1080P 单 pass 不启用虚拟模式”的假设不成立。若 FF 4K 与 FF 1080P 都走同一 `+0x4e0`（已证实其选择不含输出分辨率），则两者传感器虚拟模式相同，画质差异更可能来自输出格式相关的 VDF/VPH/ISP 缩放分支（待定位）。
 - 分发器在 `FUN_43881694` 返回后恢复原 `+0x4e0/+0x718`；传给 `FUN_43881694` 的 flag 为 `0x104/0x106/0x114`（可 `|0x40`），均无 bit0，因此该调用不触发 SetMode，只走 bit4 虚拟模式路径与其它位路径。
 
 ### 10.4 `+0x4e0` 写入点与选择常量
@@ -262,7 +268,7 @@
   - 否则若 `FUN_43bb9972()!=0` → `0x0b`；若为 0 → `FUN_4388c7dc(+0x1f0,+0x724,+0x7f0)`；
   - 随后 `*(u8*)(*(0x441ff784)+0x86)!=0` 时用该字节覆盖；`+0x718=FUN_43ba066a(+0x4e0)`；`+0x72c` 经 `FUN_43b8b238` 写入。
   - `FUN_4388c7dc`：`+0x1f0==5→0xc`；`+0x1f0==0x1b→0x1b`；`+0x7f0==2` 时 crop 0→0x4e、1→0x4f；否则 crop 0→0x0b、1→0x35、2→0x17。该函数依赖静音快门/裁切字段，**是否用于录像仍未证明**（Ghidra 唯一 caller `FUN_43bd3e30` 但 BL 扫描未命中，可能经尾跳/指针调用）。
-- `FUN_4388c628` 的转换门控（0b→37、35→38、4e→50、4f→51）：需同时满足 `*(u32*)(*(0x441fc930)+0x38)!=1`、`(*(u8*)(*(0x441ff784)+0x78)&0x40)==0`、非(`+0x4ed8==0 && +0x3c==0`)、`+0x1f0≤0x1c` 且 `(1<<+0x1f0)&0x10800009!=0`（即 `+0x1f0∈{0,3,0x1b,0x1c}`）、`+0x79a==0`、`+0x4ee8==0`、`*(u8*)(*(0x441ff784)+0x86)==0`、`+0x7f0!=2`；满足则 `+0x7d8=1`、`+0x718=FUN_43ba066a(+0x4e0)`。
+- `FUN_4388c628` 的转换门控（0b→37、35→38、4e→50、4f→51；以下为反编译取反修正后的**升级条件**）：需同时满足 `*(u32*)(*(0x441fc930)+0x38)==1` 或 `(*(u8*)(*(0x441ff784)+0x78)&0x40)!=0`、`+0x4ed8!=0` 或 `+0x3c!=0`、`+0x1f0≤0x1c` 且 `(1<<+0x1f0)&0x10800009!=0`（即 `+0x1f0∈{0,3,0x1b,0x1c}`）、`+0x79a==0`、`+0x4ee8==0`、`*(u8*)(*(0x441ff784)+0x86)==0`、`+0x7f0!=2`；满足则 `+0x7d8=1`、`+0x718=FUN_43ba066a(+0x4e0)`。
 - 运行时全局对象指针：`0x441fc930→0x44031f08`、`0x441ff784→0x44033290`；字段初值均为 0（`.bss` 类），运行期写入者未定位。
 
 ### 10.5 SetMode 成功路径中的 6 模式覆写表
@@ -274,7 +280,50 @@
 ### 10.6 本轮结论
 
 - 编码器 YC 输入侧已从“只有类名/日志”推进到可定位的实现入口（`McAvcEncVfm::SetYcPinData/ReleaseYcData`、`McVioCtrlEnc::SetYcPinInfo` 及其虚方法调用框架、`McAvcCtrlIf::SendYcPin` 发送侧），并确认 VIO/McVioCtrl/McYcPinCtrl 消息族与 `inputWidth/inputHeight` 校验日志；尚未与 VDF/VPH 的 QFHD resize 输出及 ADF sender 直接对接。
-- 录像相关 `+0x4e0` 虚拟模式路径（`+0xa8` → `0x437149fc` → `0x437179d0`，6 项表 `0x441bac44`，6×0x1c 记录表 `0x43c8f430`）已定位；关键新假设是“全画幅单 pass 不应用虚拟模式参数、多 pass 才应用”，其与 4K/1080P 格式及实际读出分辨率的对应仍需解析 pass 数记录表（`FUN_4370d3e4` 跳转表）与虚拟模式 class 参数落点来验证。
+- 录像相关 `+0x4e0` 虚拟模式路径（`+0xa8` → `0x437149fc` → `0x437179d0`，6 项表 `0x441bac44`，6×0x1c 记录表 `0x43c8f430`）已定位；pass 数表已解码：FF 模式 2 pass（依次应用虚拟 0x68→0x69 或变体 0x6c→0x6d），S35 1 pass（0x6a/0x6e）。因此若 FF 4K/1080P 共用同一 `+0x4e0`，传感器侧虚拟模式相同；1080P 偏软更可能源于输出格式相关的 VDF/VPH/ISP 缩放配置，或尚未追踪到的输出分辨率分支。下一步：解 `0x437179d0` class 2/3 参数落点与 `0x43c7f5xx` 记录字段语义，并追 VDF/VPH 对 4K/1080P 输出格式的配置差异。
 - `FUN_4388c844/FUN_4388c7dc/FUN_4388c628/FUN_4388c6f0/FUN_4388c738` 的选择逻辑与常量已补全；`FUN_43ba0572` 的 pass 数表、`0x43f05500+0x74` 与 `0x44033290+0x86/+0x78` 等运行期状态语义未闭合。
 - G-static 仍 **NO-GO**；不进入任何真机写入或 RAM 试验。
+
+## 11. 2026-12-18 继续：虚拟模式参数落点（IMX251 寄存器级）与 ADB 只读边界
+
+本轮先以用户已装 OpenMemories-Tweak 的 ADB 做**只读**真机侦察，再离线继续静态；未做任何写入。详细命令输出保存在私有目录 `firmware/private/adb/`。
+
+### 11.1 ADB 只读侦察边界（非 root，无法访问录像进程内存）
+
+- 设备 `10.202.57.105:5555`，`adb devices` 为 `device`；`adb shell id` 为 `uid=2000(shell) gid=2000(shell)`。
+- 进程：PID 1 `/usr/bin/launch_shell.elf`(root)、PID 142 `/usr/bin/bootin.elf`(root)、**PID 153 `im.elf`(root，VSIZE 531424 KB，RSS 50992 KB)**、PID 155 `/bin/ash --login`(root，PPID 1)、PID 2129 `/data/lib/com.github.ma1co.openmemories.tweak/lib/libadbd.so`(shell)。Tweak 应用为 `u0_a28`。
+- 只读探测结果：
+  - `/proc/153/maps`、`/proc/155/fd`、`/proc/1/root/usr/bin` 均 `Permission denied`；`/proc/153/status` 可读（Name `im.elf`），`environ` 为 root-only。无法从 shell 读 `im.elf` 的映射基址/内存。
+  - shell（Android init）命名空间中 `/usr`、`/setting`、`/tmp`、`/log` 均不存在（`/proc/mounts` 仍显示 init 命名空间的 `/dev/dnflasha15 /usr`、`/dev/nflasha2 /setting` 等挂载）；`/dev/block/*` 全部 `brw------- root root`；`/proc/net/tcp` 仅 0:5555 一个监听（uid 2000），无 telnet；`/dev/tty` 666 但 `/dev/console`、`/dev/ttyAM0` 为 root 600。
+  - 结论：**当前 Tweak ADB（uid 2000）不能读取或写入 `im.elf` 的 RAM，也不能读 `/usr` 内的原生模块或原生 `/log`/`/setting`**；本轮不做任何提权尝试，不写 `/data`、`/setting` 或任何持久区。后续真机 RAM 试验须另有明确的受支持特权入口/用户批准，否则停留在离线静态。
+
+### 11.2 虚拟模式 `+0xa8` 的实际参数应用（寄存器级）
+
+- `FUN_43b8b2f0(param_1)` 调 imager vtable `+0xa8` 即 `0x437149fc(this, mode)`（`r0=this, r1=mode`）：
+  - `r4=this+0x1c`；先以 `0x43b8b914(r4, mode)` 判断 `mode-0x67<9`，不在 `0x67..0x6f` 直接返回 1。
+  - 在 6 项表 `0x441bac44 = [0x68,0x69,0x6c,0x6d,0x6a,0x6e]` 中查得 idx（`0x43b8b8f2`，表指针经 GOT cell `0x44201d14` 取得）。
+  - 调用 `0x437179d0(r4, idx, this[0x2fc])`；`this[0x2fc]` 只用于传参/告警（为 1 时打印告警），不是模式值。
+- `0x437179d0` 读取 6×0x1c 记录表 `0x43c8f430`：
+  - idx 0/1/4（`0x68/0x69/0x6a`）：`class=2, flags=0x01000101, +0x14=0, +0x18=0x3f`；其余字段 0；
+  - idx 2/3/5（`0x6c/0x6d/0x6e`）：`class=3, flags=0x01000102, +0x14=0, +0x18=0x3f`；其余字段 0。
+  - 以 `0x3f`（12 个使能位）调 `0x43717954` 在 `this+0x5a` 构造 12 对 `{phase_bit,label}`；`0x43b8ba5c` 汇总有效位掩码写到 `this+0x9c`（并复制 `this+0x98→this+0xa0`），调用 `0x4371c0d8(mask&0xfff)` 写 `*(u32*)0xf292b008`，再按 `this+0xa0` 写 `0x10000` 到 `0xf292b008`（flag==0）或 `0xf292b004`（flag!=0）。
+  - 按 `class` 调 `0x4371a880(this+0x1c, val, sel)`：`sel==0` 写 `*(u32*)0xf3122000=val`，`sel==1` 写 `*(u32*)0xf3123000=val`。class2→(`val=2,sel=1`)，class3→(`val=1,sel=1`)，即 class2/3 均写 `0xf3123000`（值 2/1）；class0/1 才会写 `0xf3122000`（本表未用）。
+  - 随后 `0x43b8b9a2` 把 12 对中有效项压缩并以 `(0,0x0b)` 补齐，调 `0x43b8c5de(this+0x1e, ...)`；后者按 class 2/3 依次调用 `0x4371a8b8`、`0x4371aa94`、`0x43545ee0`、`0x4371ad34`，最后按 class 写 class 专用寄存器 bit0：
+    - class2 → `0xf3123300+0x28`（各 helper 亦操作 `0xf3123300` 块，一类 setter 如 `0x4371b7cc→0xf3123300`）；
+    - class3 → `0xf3123200+0x20`（helper 操作 `0xf3123200` 块，setter `0x4371b9b8→0xf3123200`）；
+    - 其余 class 映射：0→`0xf3122300`，1→`0xf3122200`，4→`0xfc0a3100`，5→`0xfc0a4100`。
+  - 这些地址（`0xf312xxxx`、`0xfc0axxxx`、`0xf292bxxx`）为寄存器类目标，写入即直接改底层状态；不是可随意试验的普通 RAM 变量，真机试验须另行评估风险与恢复方式。
+- 与录像 2-pass 组合（结合 `0x4388c738` 与 `9990/99ac`）：
+  - `9990` 假且 `99ac` 假：op4→`0x67`，op5→`0x68`，op6→`0x69`；
+  - `9990` 假且 `99ac` 真：op4→`0x6a`，op5→`0x68`，op6→`0x69`；
+  - `9990` 真且 `99ac` 假：op4→`0x6b`，op5→`0x6c`，op6→`0x6d`；
+  - `9990` 真且 `99ac` 真：op4→`0x6e`，op5→`0x6c`，op6→`0x6d`。
+  - 因此：FF `0x0b/0x4e`（2-pass）→ `0x68→0x69` = **class2**（`0xf3123300`）；FF 升级码 `0x37/0x50` → `0x6c→0x6d` = **class3**（`0xf3123200`）。S35 `0x35/0x4f`（1-pass）→ `0x6a`（class2）；升级码 `0x38/0x51` → `0x6e`（class3）。`0x67/0x6b/0x6f` 不在 6 项表，`+0xa8` 无操作。
+  - **新线索**：`0x4388c628` 的升级（`0x0b→0x37` 等）会把 FF 虚拟模式从 class2 切到 class3（寄存器块 0xf3123300→0xf3123200）。若该升级在运行期与 4K/1080P 文件格式相关，则传感器侧虚拟寄存器配置并不相同；其门控中 `+0x4ee8/+0x4ed8/+0x3c/+0x79a/+0x7f0` 与运行期写者尚未闭合，不能下结论。
+
+### 11.3 编码器输出尺寸线索（待与文件格式/传感器模式闭合）
+
+- `0x435f4e5c`（`McAvcEncVfm` 区）与 `0x435f6768`（日志前缀 `SeqCtrlBaseNormal`）在计算输出尺寸时存在显式 1080P 覆写：当 `FUN_43aeeb6c(...)==4` 或 `0xc`（以及尺寸等于某常量）时写 `sizeX=0x780, sizeY=0x438`（1920×1080）；否则从 stream 信息取通用尺寸。常量 `DAT_435f50b0` 及 `FUN_43aeeb6c` 的字段语义尚未解析，不能直接当作 4K/1080P 开关。
+- 已定位 `McAvcEncVfm::SetYcPinData`/`ReleaseYcData`、`McVioCtrlEnc::SetYcPinInfo` 与 `McAvcCtrlIf::SendYcPin`，但“文件格式/记录设置 → 传感器模式（是否升级 0x0b→0x37）→ VDF/VPH/ADF → 编码器输入尺寸”的端到端链路仍未闭合。
+- 本轮新增私有反编译 `decomp-vmode.c`、`decomp-vmode2.c`、`decomp-vmode3.c`、`decomp-encfmt.c`、`decomp-outsize.c`、`decomp-recsize.c`、`decomp-mcmsg.c`（部分函数 Ghidra ContextChangeException 未成功，需 Capstone 复核）；新增只读辅助 `firmware/private/dumpcode.py`、`findrefs.py`。所有记录均为离线/只读，**G-static 维持 NO-GO**。
 

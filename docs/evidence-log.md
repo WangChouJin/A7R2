@@ -222,3 +222,16 @@ G3 下一关：对 `FUN_8012910c`、`FUN_801280b8`、`FUN_80127cf0`、`FUN_80135
   - 补全 `FUN_4388c844`/`FUN_4388c7dc`/`FUN_4388c628`/`FUN_4388c6f0`/`FUN_4388c738` 细节：`+0x4e0` 源选择常量、`+0x1f0∈{0,3,0x1b,0x1c}` 等门控；SetMode 成功路径对 `{0x0b,0x37,0x4e,0x35,0x38,0x4f}` 应用 15 项 `{u8* field; u8 valA; u8 valB}` 覆写表（`0x441baa7c`，选择逻辑依赖 `0x43f05500+0x74` 字节）；全二进制 STR `0x4e0` 的 17 处写入点已分类。
   - G-static 仍 **NO-GO**；未连接相机、未安装、未做任何 RAM/flash 写入。详见 `firmware/analysis/a7r2-video-pipeline-notes.md` 第 10 节与新增私有反编译 `firmware/private/decomp-yc-enc.c`、`decomp-moviesel.c`、`decomp-81694.c`、`decomp-imager-api.c`。
 
+## 2026-12-18：ADB 只读边界 + 虚拟模式寄存器落点
+
+- 用户已在备用机通过 PMCA/OpenMemories-Tweak 启用 ADB（`10.202.57.105:5555`，adb devices 为 device；`id` 为 uid=2000(shell)）。本轮仅只读侦察并离线静态，未做任何写入。
+  - `ps`：PID 153 `im.elf`（root，VSIZE 531424 KB，RSS 50992 KB）为原生录像/成像进程；PID 1 `launch_shell.elf`、PID 142 `bootin.elf`、PID 155 `/bin/ash --login` 为 root；`libadbd.so` 以 shell uid 运行。
+  - `cat /proc/153/maps`、`ls /proc/155/fd`、`ls /proc/1/root/usr/bin` 均 Permission denied；`/proc/153/status` 可读。shell 命名空间下 `/usr`、`/setting`、`/tmp`、`/log` 不存在（`/proc/mounts` 显示这些分区挂在 init 命名空间）；`/dev/block/*` 均 root 0600；`/proc/net/tcp` 仅 5555 监听（uid 2000），无 telnet；`/dev/tty` 为 666、`/dev/console` 与 `/dev/ttyAM0` 为 root 0600。
+  - 结论：当前 Tweak ADB 不能读/写 `im.elf` 内存或原生模块/日志；未做提权尝试，不写 `/data`、`/setting` 等任何位置。只读采集保存在 `firmware/private/adb/`（ps.txt、maps-153.txt、fs-list.txt）。
+- 静态继续（Ghidra headless 经 subst ASCII 盘符成功运行）：
+  - 解析 `0x437149fc`（imager vtable `+0xa8`）→ 6 项表 `0x441bac44=[0x68,0x69,0x6c,0x6d,0x6a,0x6e]` → `0x437179d0(this+0x1c, idx, this[0x2fc])`；记录表 `0x43c8f430` 的 6×0x1c 项为 class2（0x68/0x69/0x6a）或 class3（0x6c/0x6d/0x6e），`+0x18=0x3f`、`+0x14=0`。
+  - 解出寄存器级落点：class2 写 `0xf3123300` 块（setter `0x4371b7cc` 等）与 `*(u32*)0xf3123000=2`；class3 写 `0xf3123200` 块（setter `0x4371b9b8` 等）与 `0xf3123000=1`；`0x43b8ba5c` 通过 `0x4371c0d8` 写 `0xf292b008` 并在 `0xf292b008`/`0xf292b004` 写 `0x10000`。class 0/1/4/5 对应 `0xf3122300/0xf3122200/0xfc0a3100/0xfc0a4100`。
+  - `0x4388c738` 组合：9990/99ac 组合给出 op4/op5/op6 → 0x67/6a/6b/6e、0x68、0x69、0x6c、0x6d；FF 基码 0x0b/0x4e（2-pass）→0x68→0x69（class2），升级码 0x37/0x50→0x6c→0x6d（class3）；S35 0x35/0x4f→0x6a（class2），升级 0x38/0x51→0x6e（class3）。修正 `0x4388c628` 升级门控反编译极性（需 `*(0x441fc930)+0x38)==1 || (+0x78&0x40)!=0`、`+0x4ed8!=0 || +0x3c!=0` 等）。若升级与 4K/1080P 相关，虚拟寄存器块会从 class2(0xf3123300) 变 class3(0xf3123200)，尚待证实。
+  - 编码器输出尺寸线索：`0x435f4e5c`/`0x435f6768` 中在特定 stream 条件下将尺寸覆写为 0x780×0x438（1920×1080）；条件常量/字段语义未闭合。新增私有反编译 `decomp-vmode*.c`、`decomp-encfmt.c`、`decomp-outsize.c`、`decomp-recsize.c`、`decomp-mcmsg.c`（部分）及只读辅助 `dumpcode.py`、`findrefs.py`。
+  - G-static 维持 **NO-GO**；全部为离线/只读，无 RAM/flash 写入。详见 `firmware/analysis/a7r2-video-pipeline-notes.md` 第 11 节、`a7r2-imx251-notes.md` 与 `docs/plan.md`。
+

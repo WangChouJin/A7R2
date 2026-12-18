@@ -82,3 +82,4 @@ G0-G2 基线与 `tools/color_calibrate.py` 保留；本地工具仅作为测量�
   - 剩余缺口：录像状态下 IMX251 实际驱动模式下发链路、VDF QFHD 输出到编码器输入的最终路由、RAM 候选改动点/恢复点、原生菜单属性表编码与 hook 实施细节；**G-static 尚未通过**。
 - 详细记录见 `firmware/analysis/a7r2-video-pipeline-notes.md`、`firmware/analysis/a7r2-imx251-notes.md`、`firmware/analysis/a7r2-native-menu-hook-notes.md` 与 `docs/evidence-log.md`。
 - 未连接相机、未安装应用、未写入任何 RAM/flash；真机步骤均需另行批准。
+- **2026-12-18**：用户已在备用机启用 OpenMemories-Tweak ADB（`10.202.57.105:5555`，shell uid 2000 非 root）。只读侦察确认 `im.elf`(PID153,root) 的 `/proc/153/maps` 等不可读、`/usr`/`/setting`/`/tmp`/`/log` 不在 shell 命名空间、块设备 root 0600、无 telnet/其它监听；当前 ADB 无法访问原生进程内存或 `/usr`，未做任何写入。静态方面：解出虚拟模式 `0x437179d0` 的 class2/3 寄存器落点（`0xf3123300`/`0xf3123200` 块及 `0xf3123000`、`0xf292b008/b004`），修正 `4388c628` 升级门控极性；确认 FF `0x0b→0x37` 升级会切换虚拟 class2→class3；新增编码器输出尺寸 1080P 覆写线索（`0x435f4e5c`/`0x435f6768`）。**G-static 维持 NO-GO**，下一步仍需闭合文件格式→`+0x4ee8/+0x4ed8`→虚拟 class 与编码器输入尺寸链路，并取得可用的只读/特权真机入口。
